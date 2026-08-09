@@ -1,8 +1,10 @@
 # 生成レポート
 
-生成: 2026-08-09T18:59:47.751Z
 version: `f41b572b3ad0c648516f13084ead18df`（入力のハッシュ。**版が上がっても card_id は変わらない**）
-calima: calima-msa-r13 / kb_version: `bf27c04a847019cffab607bd8e47627c`
+calima: calima-msa-r13
+
+⚠️ 生成時刻を書いていない。書くと入力が何も変わっていなくても毎回差分が出て、
+`make vocab` が意味のないコミットを積む。いつ生成したかは git の履歴が持っている。
 
 このファイルは `scripts/build-vocab/build.mjs`（arabic リポジトリ、MIT）が自動生成する。
 手で書き換えない。
