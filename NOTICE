@@ -1,0 +1,58 @@
+darasa-vocab-cards
+==================
+
+darasa.jp（https://darasa.jp）の語彙学習カード。
+
+このリポジトリの `cards.json` / `roots.json` / `REPORT.md` は、形態素データベース
+calima-msa-r13 から機械的に導出したものである。calima-msa-r13 は
+**GNU General Public License version 2**（"or later" ではなく version 2 のみ）で
+配布されているため、**その派生物である本リポジトリの内容も GPL v2 で配布する。**
+全文は `LICENSE` にある。
+
+
+著作権の系譜
+------------
+
+calima-msa-r13 — GPL v2
+
+    CAMeL Lab (New York University Abu Dhabi)
+      ← Aramorph 1.2.1 / Linguistic Data Consortium
+          3600 Market Street, Suite 810, Philadelphia, PA 19104-2653, USA
+      ← Portions (c) 2002 QAMUS LLC (www.qamus.org)
+      ← Portions (c) 2002 Trustees of the University of Pennsylvania
+      ← Portions (c) 2006 Jon Dehdari
+
+calima-msa-r13 に同梱の LICENSE は次のように述べている。
+
+    This program is free software; you can redistribute it and/or
+    modify it under the terms of the GNU General Public License
+    as published by the Free Software Foundation version 2.
+
+
+日本語訳について
+----------------
+
+`cards.json` の `gloss_ja` は darasa-gloss-ja（GPL v2）に由来する。
+
+    https://github.com/shigetaichi/darasa-gloss-ja
+
+`vocab:` で始まる card_id を持つカードの `gloss_ja` だけは例外で、
+darasa.jp の教材 MDX に書かれた訳語である。これらは calima の素材を含まない。
+
+
+含まれていないもの
+------------------
+
+**CAMeL Arabic Frequency Lists（CC BY-SA 4.0）は、このリポジトリの内容の
+派生元に含まれていない。**
+
+頻度データは「どの語を、どの順で入れるか」を決めるためだけに生成器の内部で使われ、
+`freq` / `freq_rank` / `rank` のいずれも成果物には書き出されていない。
+CC BY-SA 4.0 の GPL 互換は GPLv3 に対する一方向であり GPLv2 は対象外であるため、
+両方の派生物になると単一のライセンスで配布できなくなる。これを避けている。
+
+
+対応するソース
+--------------
+
+生成器と入力の入手手順は `README.md` に書いてある。
