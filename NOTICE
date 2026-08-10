@@ -63,17 +63,13 @@ CC BY-SA 4.0 の GPL 互換は GPLv3 に対する一方向であり GPLv2 は対
 calima-msa-r13 の派生物なので GPL v2 である。ライセンスが違うのは
 配布物の単位が違うためであり、どちらか一方が誤っているのではない。
 
-入力は4つで、3つは公開されたリポジトリにある。
+生成に必要な入力は次のとおり。
 
     vocab-source.tsv / overrides.tsv   本リポジトリ
-    lexicon.tsv / lemma-freq.tsv       darasa-morph の `make handoff` が作る
-                                       https://github.com/shigetaichi/darasa-morph
-    ja/lemma.tsv                       https://github.com/shigetaichi/darasa-gloss-ja
+    語彙台帳（lexicon / lemma-freq）    https://github.com/shigetaichi/darasa-morph
+    日本語訳（ja/lemma.tsv）            https://github.com/shigetaichi/darasa-gloss-ja
 
-形態素データベース calima-msa-r13 は CAMeL Lab が配布しているものを
-`make fetch-db` で取得する。本リポジトリにも darasa-morph にも同梱していない。
+形態素データベース calima-msa-r13 は CAMeL Lab が配布しているものを取得する。
+本リポジトリでは再配布していない。
 
-darasa.jp のサイト本体（教材）は非公開だが、そこから書き出した
-`vocab-source.tsv` が本リポジトリにあるため、再現には必要ない。
-
-手順の詳細は `README.md` の「「対応するソース」の入手方法」にある。
+再現手順は生成器の README にある。
