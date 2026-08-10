@@ -121,14 +121,27 @@ git clone https://github.com/shigetaichi/darasa-gloss-ja.git ../darasa-gloss-ja
 ### 3. 生成器を回す（MIT）
 
 ```sh
-git clone https://github.com/shigetaichi/arabic.git ../arabic
-cd ../arabic
-make vocab         # 生成 → 検証 → このリポジトリへコミット
+git clone https://github.com/shigetaichi/darasa-vocab-builder.git ../darasa-vocab-builder
+cd ../darasa-vocab-builder
+npm ci
+make build        # 生成 → 検証 → このリポジトリへコミット
 ```
 
-`~/projects/` の下に `arabic` / `darasa-morph` / `darasa-gloss-ja` /
-`darasa-vocab-cards` が並んでいることを前提にしています。
-生成器の実体は `arabic/scripts/build-vocab/` です。
+`~/projects/` のような同じ親ディレクトリの下に `darasa-vocab-builder` /
+`darasa-morph` / `darasa-gloss-ja` / `darasa-vocab-cards` が
+並んでいることを前提にしています（生成器の `config.mjs` がそう解決します）。
+
+生成器が読む入力は4つで、**すべてこの手順で揃うもの**です。
+
+| 入力 | どこから |
+|---|---|
+| `vocab-source.tsv` | このリポジトリ（教材語彙。下記「ファイル」） |
+| `overrides.tsv` | このリポジトリ（同音語の割り当て） |
+| `lexicon.tsv` / `lemma-freq.tsv` | `darasa-morph` の `make handoff` |
+| `ja/lemma.tsv` | `darasa-gloss-ja` |
+
+教材（darasa.jp の語彙ページ本体）は公開していませんが、**そこから書き出した
+`vocab-source.tsv` がこのリポジトリにあるので、再現には要りません。**
 
 ---
 
@@ -239,9 +252,11 @@ GPLv3 や CC BY-SA との混在はできません。
 
 | | 中身 | ライセンス |
 |---|---|---|
+| [darasa-vocab-builder](https://github.com/shigetaichi/darasa-vocab-builder) | **このデータの生成器**（＝「対応するソース」） | MIT |
 | [darasa-morph](https://github.com/shigetaichi/darasa-morph) | アラビア語形態素解析器と台帳の生成器（Go・依存ゼロ） | MIT |
 | [darasa-gloss-ja](https://github.com/shigetaichi/darasa-gloss-ja) | レンマ・語根・型の日本語訳 | GPL v2 |
-| [arabic](https://github.com/shigetaichi/arabic) | darasa.jp 本体とカード生成器 | — |
+
+darasa.jp のサイト本体（教材）は非公開です。カードの再現には要りません。
 
 ---
 
