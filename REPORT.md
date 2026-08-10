@@ -6,8 +6,8 @@ calima: calima-msa-r13
 ⚠️ 生成時刻を書いていない。書くと入力が何も変わっていなくても毎回差分が出て、
 `make vocab` が意味のないコミットを積む。いつ生成したかは git の履歴が持っている。
 
-このファイルは `scripts/build-vocab/build.mjs`（arabic リポジトリ、MIT）が自動生成する。
-手で書き換えない。
+このファイルは `darasa-vocab-builder`（生成器。MIT）が自動生成する。手で書き換えない。
+生成器は MIT、生成物（このリポジトリ）は GPL v2 である。
 
 ## 1. カード
 
@@ -29,13 +29,14 @@ calima: calima-msa-r13
 
 | 項目 | 値 |
 | --- | ---: |
-| MDX ファイル（`docs/vocabulary/`） | 30 |
+| 教材ファイル（`vocab-source.tsv` の `#mdx` 行） | 30 |
 | `<Flashcards>` / `<WordMatch>` の項目 | 534 |
 | 括弧・スラッシュを処理した見出し | 588 |
 | ユニークな見出し | 380 |
 | うち複数語（解析対象外） | 33 |
 | 解析してもレンマIDが付かなかった語 | 2 |
 
+生成器は教材 MDX を読まない。`vocab-source.tsv`（教材側が書き出した生成物）だけを読む。
 **元の MDX は読むだけで、一切書き換えていない**（CLAUDE.md A-5）。
 `QuestionId.ts` が問題文の内容ハッシュで ID を作っているため、
 編集すると過去の回答が失効し `WordMatch` の出題が壊れる。

@@ -1,0 +1,633 @@
+# vocab-source.tsv — 教材語彙。darasa.jp の教材から書き出したもの。
+#
+# **生成物である。手で編集しない。** 正本は非公開の教材（MDX）で、
+# `arabic` の `make vocab-source` が書き出す。読むのは darasa-vocab-builder。
+#
+# 列: surface <TAB> gloss_ja <TAB> vocab_path <TAB> theme <TAB> note
+#
+# ⚠️ 行を並べ替えない・重複行を潰さない。カードの card_id（利用者の学習履歴の
+#    結合キー）が「課ごとの初出順」で決まるので、順序と重複がそのまま識別子になる。
+#
+# ⚠️ #items と #mdx は**コメントではなくデータである。**
+#    #mdx は教材ファイルの sha256 で、cards.json の version の材料になる。
+#    行を落とすと version が変わる（読み込み側が失敗させる）。
+#    #items は括弧・スラッシュを分ける前の項目数。レポートの数字に使う。
+#items	534
+#mdx	parts-of-speech/01-basic-verbs	60bb081c4dbc8e8685bb9b9a1d693ec226ecf4c97b2ac12b262dc05266efa0a8
+#mdx	parts-of-speech/02-basic-adjectives	5e2aaf4de85a988f3a700a3c3abf820cbc9c4804748d7c829df446719a4d0847
+#mdx	parts-of-speech/03-basic-nouns	babb9937abe833eef06ec6cf5389c79a67db4e3a1797a7dfac1dd8f83a08083c
+#mdx	parts-of-speech/04-prepositions	400c37a87b1afd89a8157e613a3945ce238edfa4bb747324b7cdc5f09e7162af
+#mdx	parts-of-speech/05-conjunctions-adverbs	92fe065712de276e37ad4e76b80cb5e1088cf52aeaea0a44459aadac21fca02a
+#mdx	parts-of-speech/06-interrogatives	c635e935fed2d0cc0f92917775e3f1c1a5d897294ab5fa2b6b050b954c3e3b06
+#mdx	parts-of-speech/07-nouns-of-place	c049b6a44d462b1cdddb24fbbad2d2cc89aedebc8e07aa39bf000eaead5139e8
+#mdx	parts-of-speech/08-nouns-of-instrument	cdb00d32f77f7e0c6b9960f0e6f20d75edb659f93fd620bed172bfd3fb6bce8f
+#mdx	parts-of-speech/09-abstract-nouns	14803cad3499c2f296585fbcff8c8e40ddadc729b3d0ee083b492eefa927b630
+#mdx	parts-of-speech/10-collective-nouns	bef4828e15e7f55bd322c22482ddaaf4b457bfa56f27701ecca10b1661b1a25c
+#mdx	scenes/01-airport	f7ce89e1b7de88337a7da70d41d253024405e575ed84af39782f481a12dc339a
+#mdx	scenes/02-restaurant	8edbeecfbfc6d1b108d47b8daeb898a4d66b3cb48b9dd0bf64f344f8ab938a71
+#mdx	scenes/03-hotel	a212caf18f07de558484f0842e7c441b943491f1ebebcb3c6b0d3fc218aa43d1
+#mdx	scenes/04-shopping	a7b50fcf6641733c9694aa597c10e93cb28f9c956cc1692e58c1f3bdc1abc44f
+#mdx	scenes/05-hospital	e221272bde46e3d4a03defd0f0f593b0c1510f4f1f2d72c6352138de0ccb447b
+#mdx	scenes/06-taxi	9c768f500cbf9bffcb5d362b3b22da53ce17a146767f014c664127898eed5ea1
+#mdx	scenes/07-school	d2dc23ea4b3c193649d59bb90a552cd02b3548b95643252e0ea5ab3295729e62
+#mdx	scenes/08-bank	08de88804de64dacdde8cb4d95a5d6a8a19224be139df3192426b877fdd1ae9d
+#mdx	scenes/09-post-office	8ed18e101b0bf73b92932c03e07153fe5bfccfdc874a173959e1d568808da2e6
+#mdx	scenes/10-business-meeting	d2e0609545f62ce0c63647e50358c713ac76a2e882efd9e3d871fe71cc6dc565
+#mdx	topics/01-family	ed78fc05c52074ff1c092717f8a40402a819661b49bafc24f1685e2420e51807
+#mdx	topics/02-food-drinks	f18e6fe9b58504b9677b3656ca6ba5dd38127bc1a5b3e9e3809c351fe399b211
+#mdx	topics/03-professions	9aa6c74439c7732a67207a1ac79f1c2b92561c1339bfb1eb360ce2c14cf0fe14
+#mdx	topics/04-animals	d6402ae9e842ee114b1b8ee3d3a54fc977c47570a8a02d5c975f94117d5a0722
+#mdx	topics/05-nature-universe	16782076f0f72e874ccb3f282404c99ef41e206256993f1976a42a65e0a0c901
+#mdx	topics/06-body	2d0b93ebb0de2ac5013306739ded209ca35f414112fbc95fc45b76fc08557b80
+#mdx	topics/07-colors	021685eaad1dbd902e0b7a70f2fee2cc0222c808b589166022a86e49efeb86b9
+#mdx	topics/08-countries-nationalities	bd283be15763bac6f7a21fe34b5887ff497f8ac9429e983b7cb2d258c094c1db
+#mdx	topics/09-time-dates	9c9b75203e4d37ea794ff49ac17d1a4f84edfa32a2cb1468e89a6ea58cb2e2e0
+#mdx	topics/10-feelings-emotions	b230eec505a6787dde8007032ba05fa96796fcb0f4acb27cac1d9b4d291c393b
+فَعَلَ	する	parts-of-speech/01-basic-verbs	basic-verbs	
+ذَهَبَ	行く	parts-of-speech/01-basic-verbs	basic-verbs	
+جَاءَ	来る	parts-of-speech/01-basic-verbs	basic-verbs	
+قَالَ	言う	parts-of-speech/01-basic-verbs	basic-verbs	
+رَأَى	見る	parts-of-speech/01-basic-verbs	basic-verbs	
+سَمِعَ	聞く	parts-of-speech/01-basic-verbs	basic-verbs	
+كَتَبَ	書く	parts-of-speech/01-basic-verbs	basic-verbs	
+قَرَأَ	読む	parts-of-speech/01-basic-verbs	basic-verbs	
+أَكَلَ	食べる	parts-of-speech/01-basic-verbs	basic-verbs	
+شَرِبَ	飲む	parts-of-speech/01-basic-verbs	basic-verbs	
+عَرَفَ	知る	parts-of-speech/01-basic-verbs	basic-verbs	
+عَلِمَ	知る	parts-of-speech/01-basic-verbs	basic-verbs	
+ظَنَّ	思う	parts-of-speech/01-basic-verbs	basic-verbs	
+فَعَلَ	する	parts-of-speech/01-basic-verbs	basic-verbs	
+ذَهَبَ	行く	parts-of-speech/01-basic-verbs	basic-verbs	
+جَاءَ	来る	parts-of-speech/01-basic-verbs	basic-verbs	
+قَالَ	言う	parts-of-speech/01-basic-verbs	basic-verbs	
+رَأَى	見る	parts-of-speech/01-basic-verbs	basic-verbs	
+سَمِعَ	聞く	parts-of-speech/01-basic-verbs	basic-verbs	
+كَبِيرٌ	大きい	parts-of-speech/02-basic-adjectives	basic-adjectives	
+صَغِيرٌ	小さい	parts-of-speech/02-basic-adjectives	basic-adjectives	
+جَدِيدٌ	新しい	parts-of-speech/02-basic-adjectives	basic-adjectives	
+قَدِيمٌ	古い	parts-of-speech/02-basic-adjectives	basic-adjectives	
+جَمِيلٌ	美しい	parts-of-speech/02-basic-adjectives	basic-adjectives	
+قَبِيحٌ	醜い	parts-of-speech/02-basic-adjectives	basic-adjectives	
+جَيِّدٌ	良い	parts-of-speech/02-basic-adjectives	basic-adjectives	
+حَسَنٌ	良い	parts-of-speech/02-basic-adjectives	basic-adjectives	
+سَيِّئٌ	悪い	parts-of-speech/02-basic-adjectives	basic-adjectives	
+طَوِيلٌ	長い/背が高い	parts-of-speech/02-basic-adjectives	basic-adjectives	
+قَصِيرٌ	短い/背が低い	parts-of-speech/02-basic-adjectives	basic-adjectives	
+كَثِيرٌ	多い	parts-of-speech/02-basic-adjectives	basic-adjectives	
+قَلِيلٌ	少ない	parts-of-speech/02-basic-adjectives	basic-adjectives	
+كَبِيرٌ	大きい	parts-of-speech/02-basic-adjectives	basic-adjectives	
+صَغِيرٌ	小さい	parts-of-speech/02-basic-adjectives	basic-adjectives	
+جَدِيدٌ	新しい	parts-of-speech/02-basic-adjectives	basic-adjectives	
+قَدِيمٌ	古い	parts-of-speech/02-basic-adjectives	basic-adjectives	
+جَمِيلٌ	美しい	parts-of-speech/02-basic-adjectives	basic-adjectives	
+قَبِيحٌ	醜い	parts-of-speech/02-basic-adjectives	basic-adjectives	
+شَيْءٌ	物	parts-of-speech/03-basic-nouns	basic-nouns	
+شَخْصٌ	人	parts-of-speech/03-basic-nouns	basic-nouns	
+إِنْسَانٌ	人	parts-of-speech/03-basic-nouns	basic-nouns	
+رَجُلٌ	男性	parts-of-speech/03-basic-nouns	basic-nouns	
+اِمْرَأَةٌ	女性	parts-of-speech/03-basic-nouns	basic-nouns	
+طِفْلٌ	子供	parts-of-speech/03-basic-nouns	basic-nouns	
+بَيْتٌ	家	parts-of-speech/03-basic-nouns	basic-nouns	
+سَيَّارَةٌ	車	parts-of-speech/03-basic-nouns	basic-nouns	
+كِتَابٌ	本	parts-of-speech/03-basic-nouns	basic-nouns	
+مَاءٌ	水	parts-of-speech/03-basic-nouns	basic-nouns	
+مَالٌ	お金	parts-of-speech/03-basic-nouns	basic-nouns	
+نُقُودٌ	お金	parts-of-speech/03-basic-nouns	basic-nouns	
+عَمَلٌ	仕事	parts-of-speech/03-basic-nouns	basic-nouns	
+شُغْلٌ	仕事	parts-of-speech/03-basic-nouns	basic-nouns	
+يَوْمٌ	日	parts-of-speech/03-basic-nouns	basic-nouns	
+شَيْءٌ	物	parts-of-speech/03-basic-nouns	basic-nouns	
+شَخْصٌ	人	parts-of-speech/03-basic-nouns	basic-nouns	
+رَجُلٌ	男性	parts-of-speech/03-basic-nouns	basic-nouns	
+اِمْرَأَةٌ	女性	parts-of-speech/03-basic-nouns	basic-nouns	
+طِفْلٌ	子供	parts-of-speech/03-basic-nouns	basic-nouns	
+بَيْتٌ	家	parts-of-speech/03-basic-nouns	basic-nouns	
+فِي	〜に、〜の中に	parts-of-speech/04-prepositions	prepositions	
+عَلَى	〜の上に	parts-of-speech/04-prepositions	prepositions	
+مِنْ	〜から	parts-of-speech/04-prepositions	prepositions	
+إِلَى	〜へ	parts-of-speech/04-prepositions	prepositions	
+بِـ	〜で、〜と共に	parts-of-speech/04-prepositions	prepositions	
+لِـ	〜のために、〜の	parts-of-speech/04-prepositions	prepositions	
+كَـ	〜のように	parts-of-speech/04-prepositions	prepositions	
+مَعَ	〜と一緒に	parts-of-speech/04-prepositions	prepositions	
+عَنْ	〜について	parts-of-speech/04-prepositions	prepositions	
+قَبْلَ	〜の前に	parts-of-speech/04-prepositions	prepositions	
+بَعْدَ	〜の後に	parts-of-speech/04-prepositions	prepositions	
+تَحْتَ	〜の下に	parts-of-speech/04-prepositions	prepositions	
+فِي	〜に、〜の中に	parts-of-speech/04-prepositions	prepositions	
+عَلَى	〜の上に	parts-of-speech/04-prepositions	prepositions	
+مِنْ	〜から	parts-of-speech/04-prepositions	prepositions	
+إِلَى	〜へ	parts-of-speech/04-prepositions	prepositions	
+بِـ	〜で、〜と共に	parts-of-speech/04-prepositions	prepositions	
+لِـ	〜のために、〜の	parts-of-speech/04-prepositions	prepositions	
+وَ	そして	parts-of-speech/05-conjunctions-adverbs	conjunctions-adverbs	
+ثُمَّ	それから	parts-of-speech/05-conjunctions-adverbs	conjunctions-adverbs	
+فَـ	それから	parts-of-speech/05-conjunctions-adverbs	conjunctions-adverbs	
+أَوْ	または	parts-of-speech/05-conjunctions-adverbs	conjunctions-adverbs	
+لَٰكِنْ	しかし	parts-of-speech/05-conjunctions-adverbs	conjunctions-adverbs	
+وَلَٰكِنَّ	しかし	parts-of-speech/05-conjunctions-adverbs	conjunctions-adverbs	
+لِأَنَّ	なぜなら	parts-of-speech/05-conjunctions-adverbs	conjunctions-adverbs	
+إِذَا	もし〜ならば	parts-of-speech/05-conjunctions-adverbs	conjunctions-adverbs	
+إِنْ	もし〜ならば	parts-of-speech/05-conjunctions-adverbs	conjunctions-adverbs	
+لَوْ	もし〜ならば	parts-of-speech/05-conjunctions-adverbs	conjunctions-adverbs	
+عِنْدَمَا	〜のとき	parts-of-speech/05-conjunctions-adverbs	conjunctions-adverbs	
+هُنَا	ここに	parts-of-speech/05-conjunctions-adverbs	conjunctions-adverbs	
+هُنَاكَ	そこに	parts-of-speech/05-conjunctions-adverbs	conjunctions-adverbs	
+اَلْآنَ	今	parts-of-speech/05-conjunctions-adverbs	conjunctions-adverbs	
+اَلْيَوْمَ	今日	parts-of-speech/05-conjunctions-adverbs	conjunctions-adverbs	
+غَدًا	明日	parts-of-speech/05-conjunctions-adverbs	conjunctions-adverbs	
+وَ	そして	parts-of-speech/05-conjunctions-adverbs	conjunctions-adverbs	
+ثُمَّ	それから	parts-of-speech/05-conjunctions-adverbs	conjunctions-adverbs	
+أَوْ	または	parts-of-speech/05-conjunctions-adverbs	conjunctions-adverbs	
+لَٰكِنْ	しかし	parts-of-speech/05-conjunctions-adverbs	conjunctions-adverbs	
+لِأَنَّ	なぜなら	parts-of-speech/05-conjunctions-adverbs	conjunctions-adverbs	
+إِذَا	もし〜ならば	parts-of-speech/05-conjunctions-adverbs	conjunctions-adverbs	
+مَا	何	parts-of-speech/06-interrogatives	interrogatives	
+مَاذَا	何	parts-of-speech/06-interrogatives	interrogatives	
+مَنْ	誰	parts-of-speech/06-interrogatives	interrogatives	
+مَتَى	いつ	parts-of-speech/06-interrogatives	interrogatives	
+أَيْنَ	どこ	parts-of-speech/06-interrogatives	interrogatives	
+لِمَاذَا	なぜ	parts-of-speech/06-interrogatives	interrogatives	
+كَيْفَ	どのように	parts-of-speech/06-interrogatives	interrogatives	
+كَمْ	いくつ	parts-of-speech/06-interrogatives	interrogatives	
+أَيُّ	どちら	parts-of-speech/06-interrogatives	interrogatives	
+أَيَّةُ	どちら	parts-of-speech/06-interrogatives	interrogatives	
+هَلْ	〜ですか？ (Yes/No)	parts-of-speech/06-interrogatives	interrogatives	
+أَ	〜ですか？ (Yes/No)	parts-of-speech/06-interrogatives	interrogatives	
+مَا	何	parts-of-speech/06-interrogatives	interrogatives	
+مَنْ	誰	parts-of-speech/06-interrogatives	interrogatives	
+مَتَى	いつ	parts-of-speech/06-interrogatives	interrogatives	
+أَيْنَ	どこ	parts-of-speech/06-interrogatives	interrogatives	
+لِمَاذَا	なぜ	parts-of-speech/06-interrogatives	interrogatives	
+كَيْفَ	どのように	parts-of-speech/06-interrogatives	interrogatives	
+مَكْتَبٌ	書く場所、事務所	parts-of-speech/07-nouns-of-place	nouns-of-place	
+مَلْعَبٌ	遊ぶ場所、競技場	parts-of-speech/07-nouns-of-place	nouns-of-place	
+مَطْبَخٌ	料理する場所、台所	parts-of-speech/07-nouns-of-place	nouns-of-place	
+مَطْعَمٌ	食べる場所、レストラン	parts-of-speech/07-nouns-of-place	nouns-of-place	
+مَقْعَدٌ	座る場所、議席	parts-of-speech/07-nouns-of-place	nouns-of-place	
+مَدْخَلٌ	入る場所、入り口	parts-of-speech/07-nouns-of-place	nouns-of-place	
+مَخْرَجٌ	出る場所、出口	parts-of-speech/07-nouns-of-place	nouns-of-place	
+مَسْكَنٌ	住む場所、住居	parts-of-speech/07-nouns-of-place	nouns-of-place	
+مَوْقِفٌ	降りる場所、バス停	parts-of-speech/07-nouns-of-place	nouns-of-place	
+مَوْعِدٌ	約束の場所	parts-of-speech/07-nouns-of-place	nouns-of-place	
+مَدْرَسَةٌ	学校	parts-of-speech/07-nouns-of-place	nouns-of-place	
+مَكْتَبَةٌ	図書館	parts-of-speech/07-nouns-of-place	nouns-of-place	
+مَكْتَبٌ	書く場所、事務所	parts-of-speech/07-nouns-of-place	nouns-of-place	
+مَلْعَبٌ	遊ぶ場所、競技場	parts-of-speech/07-nouns-of-place	nouns-of-place	
+مَطْبَخٌ	料理する場所、台所	parts-of-speech/07-nouns-of-place	nouns-of-place	
+مَطْعَمٌ	食べる場所、レストラン	parts-of-speech/07-nouns-of-place	nouns-of-place	
+مَقْعَدٌ	座る場所、議席	parts-of-speech/07-nouns-of-place	nouns-of-place	
+مَدْخَلٌ	入る場所、入り口	parts-of-speech/07-nouns-of-place	nouns-of-place	
+مِفْتَاحٌ	鍵	parts-of-speech/08-nouns-of-instrument	nouns-of-instrument	
+مِنْشَارٌ	のこぎり	parts-of-speech/08-nouns-of-instrument	nouns-of-instrument	
+مِيزَانٌ	天秤	parts-of-speech/08-nouns-of-instrument	nouns-of-instrument	
+مِثْقَبٌ	鑿 (のみ)	parts-of-speech/08-nouns-of-instrument	nouns-of-instrument	
+مِقَصٌّ	はさみ	parts-of-speech/08-nouns-of-instrument	nouns-of-instrument	
+مِلْعَقَةٌ	スプーン	parts-of-speech/08-nouns-of-instrument	nouns-of-instrument	
+مِكْنَسَةٌ	ほうき	parts-of-speech/08-nouns-of-instrument	nouns-of-instrument	
+مِطْرَقَةٌ	ハンマー	parts-of-speech/08-nouns-of-instrument	nouns-of-instrument	
+مِسْطَرَةٌ	定規	parts-of-speech/08-nouns-of-instrument	nouns-of-instrument	
+ثَلَّاجَةٌ	冷蔵庫	parts-of-speech/08-nouns-of-instrument	nouns-of-instrument	
+غَسَّالَةٌ	洗濯機	parts-of-speech/08-nouns-of-instrument	nouns-of-instrument	
+سَيَّارَةٌ	車	parts-of-speech/08-nouns-of-instrument	nouns-of-instrument	
+مِفْتَاحٌ	鍵	parts-of-speech/08-nouns-of-instrument	nouns-of-instrument	
+مِنْشَارٌ	のこぎり	parts-of-speech/08-nouns-of-instrument	nouns-of-instrument	
+مِيزَانٌ	天秤	parts-of-speech/08-nouns-of-instrument	nouns-of-instrument	
+مِثْقَبٌ	鑿	parts-of-speech/08-nouns-of-instrument	nouns-of-instrument	
+مِقَصٌّ	はさみ	parts-of-speech/08-nouns-of-instrument	nouns-of-instrument	
+مِلْعَقَةٌ	スプーン	parts-of-speech/08-nouns-of-instrument	nouns-of-instrument	
+حُبٌّ	愛	parts-of-speech/09-abstract-nouns	abstract-nouns	
+سَلَامٌ	平和	parts-of-speech/09-abstract-nouns	abstract-nouns	
+حَرْبٌ	戦争	parts-of-speech/09-abstract-nouns	abstract-nouns	
+حُرِّيَّةٌ	自由	parts-of-speech/09-abstract-nouns	abstract-nouns	
+عَدَالَةٌ	正義	parts-of-speech/09-abstract-nouns	abstract-nouns	
+عَدْلٌ	正義	parts-of-speech/09-abstract-nouns	abstract-nouns	
+جَمَالٌ	美	parts-of-speech/09-abstract-nouns	abstract-nouns	
+عِلْمٌ	知識	parts-of-speech/09-abstract-nouns	abstract-nouns	
+مَعْرِفَةٌ	知識	parts-of-speech/09-abstract-nouns	abstract-nouns	
+قُوَّةٌ	力	parts-of-speech/09-abstract-nouns	abstract-nouns	
+حَيَاةٌ	人生	parts-of-speech/09-abstract-nouns	abstract-nouns	
+مَوْتٌ	死	parts-of-speech/09-abstract-nouns	abstract-nouns	
+أَمَلٌ	希望	parts-of-speech/09-abstract-nouns	abstract-nouns	
+حُلْمٌ	夢	parts-of-speech/09-abstract-nouns	abstract-nouns	
+حُبٌّ	愛	parts-of-speech/09-abstract-nouns	abstract-nouns	
+سَلَامٌ	平和	parts-of-speech/09-abstract-nouns	abstract-nouns	
+حَرْبٌ	戦争	parts-of-speech/09-abstract-nouns	abstract-nouns	
+حُرِّيَّةٌ	自由	parts-of-speech/09-abstract-nouns	abstract-nouns	
+عَدَالَةٌ	正義	parts-of-speech/09-abstract-nouns	abstract-nouns	
+جَمَالٌ	美	parts-of-speech/09-abstract-nouns	abstract-nouns	
+شَجَرٌ	木々	parts-of-speech/10-collective-nouns	collective-nouns	
+سَمَكٌ	魚 (全体)	parts-of-speech/10-collective-nouns	collective-nouns	
+بَقَرٌ	牛 (群れ)	parts-of-speech/10-collective-nouns	collective-nouns	
+نَمْلٌ	蟻 (全体)	parts-of-speech/10-collective-nouns	collective-nouns	
+دَجَاجٌ	鶏 (全体)	parts-of-speech/10-collective-nouns	collective-nouns	
+حَمَامٌ	鳩 (群れ)	parts-of-speech/10-collective-nouns	collective-nouns	
+عَرَبٌ	アラブ人	parts-of-speech/10-collective-nouns	collective-nouns	
+تُرْكٌ	トルコ人	parts-of-speech/10-collective-nouns	collective-nouns	
+يَهُودٌ	ユダヤ人	parts-of-speech/10-collective-nouns	collective-nouns	
+جُنْدٌ	兵士 (全体)	parts-of-speech/10-collective-nouns	collective-nouns	
+مَوْزٌ	バナナ	parts-of-speech/10-collective-nouns	collective-nouns	
+تُفَّاحٌ	リンゴ	parts-of-speech/10-collective-nouns	collective-nouns	
+شَجَرٌ	木々	parts-of-speech/10-collective-nouns	collective-nouns	
+سَمَكٌ	魚	parts-of-speech/10-collective-nouns	collective-nouns	
+بَقَرٌ	牛	parts-of-speech/10-collective-nouns	collective-nouns	
+نَمْلٌ	蟻	parts-of-speech/10-collective-nouns	collective-nouns	
+دَجَاجٌ	鶏	parts-of-speech/10-collective-nouns	collective-nouns	
+حَمَامٌ	鳩	parts-of-speech/10-collective-nouns	collective-nouns	
+مَطَارٌ	空港	scenes/01-airport	airport	
+طَائِرَةٌ	飛行機	scenes/01-airport	airport	
+جَوَازُ سَفَرٍ	パスポート	scenes/01-airport	airport	
+تَذْكِرَةٌ	チケット	scenes/01-airport	airport	
+بِطَاقَةُ صُعُودٍ	搭乗券	scenes/01-airport	airport	
+أَمْتِعَةٌ	荷物	scenes/01-airport	airport	
+حَقِيبَةُ سَفَرٍ	スーツケース	scenes/01-airport	airport	
+بَوَّابَةٌ	ゲート	scenes/01-airport	airport	
+مُغَادَرَةٌ	出発	scenes/01-airport	airport	
+وُصُولٌ	到着	scenes/01-airport	airport	
+رِحْلَةٌ جَوِّيَّةٌ	フライト	scenes/01-airport	airport	
+جُمْرُكٌ	税関	scenes/01-airport	airport	
+مَطَارٌ	空港	scenes/01-airport	airport	
+طَائِرَةٌ	飛行機	scenes/01-airport	airport	
+جَوَازُ سَفَرٍ	パスポート	scenes/01-airport	airport	
+تَذْكِرَةٌ	チケット	scenes/01-airport	airport	
+بِطَاقَةُ صُعُودٍ	搭乗券	scenes/01-airport	airport	
+أَمْتِعَةٌ	荷物	scenes/01-airport	airport	
+مَطْعَمٌ	レストラン	scenes/02-restaurant	restaurant	
+قَائِمَةُ الطَّعَامِ	メニュー	scenes/02-restaurant	restaurant	
+نَادِلٌ	ウェイター	scenes/02-restaurant	restaurant	
+نَادِلَةٌ	ウェイトレス	scenes/02-restaurant	restaurant	
+طَلَبٌ	注文	scenes/02-restaurant	restaurant	
+حَجْزٌ	予約	scenes/02-restaurant	restaurant	
+طَاوِلَةٌ	テーブル	scenes/02-restaurant	restaurant	
+مَائِدَةٌ	テーブル	scenes/02-restaurant	restaurant	
+كُرْسِيٌّ	椅子	scenes/02-restaurant	restaurant	
+طَبَقٌ	皿	scenes/02-restaurant	restaurant	
+صَحْنٌ	皿	scenes/02-restaurant	restaurant	
+شَوْكَةٌ	フォーク	scenes/02-restaurant	restaurant	
+مِلْعَقَةٌ	スプーン	scenes/02-restaurant	restaurant	
+سِكِّينٌ	ナイフ	scenes/02-restaurant	restaurant	
+مَطْعَمٌ	レストラン	scenes/02-restaurant	restaurant	
+قَائِمَةُ الطَّعَامِ	メニュー	scenes/02-restaurant	restaurant	
+نَادِلٌ	ウェイター	scenes/02-restaurant	restaurant	
+نَادِلَةٌ	ウェイトレス	scenes/02-restaurant	restaurant	
+طَلَبٌ	注文	scenes/02-restaurant	restaurant	
+حَجْزٌ	予約	scenes/02-restaurant	restaurant	
+فُنْدُقٌ	ホテル	scenes/03-hotel	hotel	
+حَجْزٌ	予約	scenes/03-hotel	hotel	
+مَكْتَبُ الاِسْتِقْبَالِ	受付 (フロント)	scenes/03-hotel	hotel	
+غُرْفَةٌ	部屋	scenes/03-hotel	hotel	
+مِفْتَاحٌ	鍵	scenes/03-hotel	hotel	
+غُرْفَةٌ لِشَخْصٍ وَاحِدٍ	シングルルーム	scenes/03-hotel	hotel	
+غُرْفَةٌ مُزْدَوِجَةٌ	ダブルルーム	scenes/03-hotel	hotel	
+سَرِيرٌ	ベッド	scenes/03-hotel	hotel	
+حَمَّامٌ	浴室 (バスルーム)	scenes/03-hotel	hotel	
+مِنْشَفَةٌ	タオル	scenes/03-hotel	hotel	
+تَسْجِيلُ الْوُصُولِ	チェックイン	scenes/03-hotel	hotel	
+تَسْجِيلُ الْمُغَادَرَةِ	チェックアウト	scenes/03-hotel	hotel	
+فُنْدُقٌ	ホテル	scenes/03-hotel	hotel	
+حَجْزٌ	予約	scenes/03-hotel	hotel	
+مَكْتَبُ الاِسْتِقْبَالِ	受付	scenes/03-hotel	hotel	
+غُرْفَةٌ	部屋	scenes/03-hotel	hotel	
+مِفْتَاحٌ	鍵	scenes/03-hotel	hotel	
+غُرْفَةٌ لِشَخْصٍ وَاحِدٍ	シングルルーム	scenes/03-hotel	hotel	
+سُوقٌ	市場	scenes/04-shopping	shopping	
+مَحَلٌّ	店	scenes/04-shopping	shopping	
+دُكَّانٌ	店	scenes/04-shopping	shopping	
+مَرْكَزُ تَسَوُّقٍ	ショッピングモール	scenes/04-shopping	shopping	
+سِعْرٌ	価格	scenes/04-shopping	shopping	
+ثَمَنٌ	価格	scenes/04-shopping	shopping	
+نُقُودٌ	お金	scenes/04-shopping	shopping	
+مَالٌ	お金	scenes/04-shopping	shopping	
+بِطَاقَةُ ائْتِمَانٍ	クレジットカード	scenes/04-shopping	shopping	
+نَقْدًا	現金	scenes/04-shopping	shopping	
+غَالٍ	高い	scenes/04-shopping	shopping	
+رَخِيصٌ	安い	scenes/04-shopping	shopping	
+خَصْمٌ	割引	scenes/04-shopping	shopping	
+تَخْفِيضٌ	割引	scenes/04-shopping	shopping	
+إِيصَالٌ	領収書 (レシート)	scenes/04-shopping	shopping	
+فَاتُورَةٌ	領収書 (レシート)	scenes/04-shopping	shopping	
+غُرْفَةُ الْقِيَاسِ	試着室	scenes/04-shopping	shopping	
+سُوقٌ	市場	scenes/04-shopping	shopping	
+مَحَلٌّ	店	scenes/04-shopping	shopping	
+مَرْكَزُ تَسَوُّقٍ	ショッピングモール	scenes/04-shopping	shopping	
+سِعْرٌ	価格	scenes/04-shopping	shopping	
+نُقُودٌ	お金	scenes/04-shopping	shopping	
+بِطَاقَةُ ائْتِمَانٍ	クレジットカード	scenes/04-shopping	shopping	
+مُسْتَشْفَى	病院	scenes/05-hospital	hospital	
+طَبِيبٌ	医者	scenes/05-hospital	hospital	
+دُكْتُورٌ	医者	scenes/05-hospital	hospital	
+مُمَرِّضٌ	看護師	scenes/05-hospital	hospital	
+مُمَرِّضَةٌ	看護師	scenes/05-hospital	hospital	
+مَرِيضٌ	患者	scenes/05-hospital	hospital	
+مَرَضٌ	病気	scenes/05-hospital	hospital	
+أَلَمٌ	痛み	scenes/05-hospital	hospital	
+صُدَاعٌ	頭痛	scenes/05-hospital	hospital	
+حُمَّى	熱	scenes/05-hospital	hospital	
+حَرَارَةٌ	熱	scenes/05-hospital	hospital	
+دَوَاءٌ	薬	scenes/05-hospital	hospital	
+صَيْدَلِيَّةٌ	薬局	scenes/05-hospital	hospital	
+وَصْفَةٌ طِبِّيَّةٌ	処方箋	scenes/05-hospital	hospital	
+مَوْعِدٌ	予約	scenes/05-hospital	hospital	
+مُسْتَشْفَى	病院	scenes/05-hospital	hospital	
+طَبِيبٌ	医者	scenes/05-hospital	hospital	
+مُمَرِّضٌ	看護師	scenes/05-hospital	hospital	
+مَرِيضٌ	患者	scenes/05-hospital	hospital	
+مَرَضٌ	病気	scenes/05-hospital	hospital	
+أَلَمٌ	痛み	scenes/05-hospital	hospital	
+سَيَّارَةُ أُجْرَةٍ	タクシー	scenes/06-taxi	taxi	
+تَكْسِي	タクシー	scenes/06-taxi	taxi	
+سَائِقٌ	運転手	scenes/06-taxi	taxi	
+عُنْوَانٌ	住所	scenes/06-taxi	taxi	
+عَدَّادٌ	メーター	scenes/06-taxi	taxi	
+أُجْرَةٌ	料金	scenes/06-taxi	taxi	
+مَطَارٌ	空港	scenes/06-taxi	taxi	
+مَحَطَّةٌ	駅	scenes/06-taxi	taxi	
+فُنْدُقٌ	ホテル	scenes/06-taxi	taxi	
+يَمِينٌ	右	scenes/06-taxi	taxi	
+يَسَارٌ	左	scenes/06-taxi	taxi	
+شِمَالٌ	左	scenes/06-taxi	taxi	
+مُسْتَقِيمٌ	まっすぐ	scenes/06-taxi	taxi	
+عَلَى طُولٍ	まっすぐ	scenes/06-taxi	taxi	
+قِفْ هُنَا مِنْ فَضْلِكَ	ここで止まってください	scenes/06-taxi	taxi	
+سَيَّارَةُ أُجْرَةٍ	タクシー	scenes/06-taxi	taxi	
+سَائِقٌ	運転手	scenes/06-taxi	taxi	
+عُنْوَانٌ	住所	scenes/06-taxi	taxi	
+عَدَّادٌ	メーター	scenes/06-taxi	taxi	
+أُجْرَةٌ	料金	scenes/06-taxi	taxi	
+مَطَارٌ	空港	scenes/06-taxi	taxi	
+مَدْرَسَةٌ	学校	scenes/07-school	school	
+جَامِعَةٌ	大学	scenes/07-school	school	
+فَصْلٌ	教室	scenes/07-school	school	
+قَاعَةُ دَرْسٍ	教室	scenes/07-school	school	
+طَالِبٌ	学生	scenes/07-school	school	
+طَالِبَةٌ	学生	scenes/07-school	school	
+مُعَلِّمٌ	先生 (学校)	scenes/07-school	school	
+مُعَلِّمَةٌ	先生 (学校)	scenes/07-school	school	
+أُسْتَاذٌ	教授 (大学)	scenes/07-school	school	
+أُسْتَاذَةٌ	教授 (大学)	scenes/07-school	school	
+دَرْسٌ	授業	scenes/07-school	school	
+حِصَّةٌ	授業	scenes/07-school	school	
+مُحَاضَرَةٌ	講義	scenes/07-school	school	
+اِمْتِحَانٌ	試験	scenes/07-school	school	
+وَاجِبٌ مَنْزِلِيٌّ	宿題	scenes/07-school	school	
+مَكْتَبَةٌ	図書館	scenes/07-school	school	
+كِتَابٌ	本	scenes/07-school	school	
+مَدْرَسَةٌ	学校	scenes/07-school	school	
+جَامِعَةٌ	大学	scenes/07-school	school	
+فَصْلٌ	教室	scenes/07-school	school	
+طَالِبٌ	学生	scenes/07-school	school	
+مُعَلِّمٌ	先生	scenes/07-school	school	
+أُسْتَاذٌ	教授	scenes/07-school	school	
+بَنْكٌ	銀行	scenes/08-bank	bank	
+مَصْرِفٌ	銀行	scenes/08-bank	bank	
+حِسَابٌ	口座	scenes/08-bank	bank	
+حِسَابٌ جَارٍ	普通預金口座	scenes/08-bank	bank	
+حِسَابُ تَوْفِيرٍ	定期預金口座	scenes/08-bank	bank	
+مَالٌ	お金	scenes/08-bank	bank	
+فُلُوسٌ	お金	scenes/08-bank	bank	
+نَقْدٌ	現金	scenes/08-bank	bank	
+شِيكٌ	小切手	scenes/08-bank	bank	
+بِطَاقَةُ ائْتِمَانٍ	クレジットカード	scenes/08-bank	bank	
+صَرَّافٌ آلِيٌّ	ATM	scenes/08-bank	bank	
+إِيدَاعٌ	預金 (する)	scenes/08-bank	bank	
+سَحْبٌ	引き出し (する)	scenes/08-bank	bank	
+صِرَافَةٌ	両替	scenes/08-bank	bank	
+تَغْيِيرُ عُمْلَةٍ	両替	scenes/08-bank	bank	
+بَنْكٌ	銀行	scenes/08-bank	bank	
+حِسَابٌ	口座	scenes/08-bank	bank	
+حِسَابٌ جَارٍ	普通預金口座	scenes/08-bank	bank	
+حِسَابُ تَوْفِيرٍ	定期預金口座	scenes/08-bank	bank	
+مَالٌ	お金	scenes/08-bank	bank	
+نَقْدٌ	現金	scenes/08-bank	bank	
+مَكْتَبُ الْبَرِيدِ	郵便局	scenes/09-post-office	post-office	
+رِسَالَةٌ	手紙	scenes/09-post-office	post-office	
+خِطَابٌ	手紙	scenes/09-post-office	post-office	
+طَرْدٌ	小包	scenes/09-post-office	post-office	
+طَابَعٌ بَرِيدِيٌّ	切手	scenes/09-post-office	post-office	
+ظَرْفٌ	封筒	scenes/09-post-office	post-office	
+مَظْرُوفٌ	封筒	scenes/09-post-office	post-office	
+بِطَاقَةٌ بَرِيدِيَّةٌ	はがき	scenes/09-post-office	post-office	
+عُنْوَانٌ	住所	scenes/09-post-office	post-office	
+مُرْسِلٌ	差出人	scenes/09-post-office	post-office	
+مُرْسَلٌ إِلَيْهِ	受取人	scenes/09-post-office	post-office	
+اَلرَّمْزُ الْبَرِيدِيُّ	郵便番号	scenes/09-post-office	post-office	
+بَرِيدٌ جَوِّيٌّ	航空便	scenes/09-post-office	post-office	
+بَرِيدٌ بَحْرِيٌّ	船便	scenes/09-post-office	post-office	
+مَكْتَبُ الْبَرِيدِ	郵便局	scenes/09-post-office	post-office	
+رِسَالَةٌ	手紙	scenes/09-post-office	post-office	
+طَرْدٌ	小包	scenes/09-post-office	post-office	
+طَابَعٌ بَرِيدِيٌّ	切手	scenes/09-post-office	post-office	
+ظَرْفٌ	封筒	scenes/09-post-office	post-office	
+بِطَاقَةٌ بَرِيدِيَّةٌ	はがき	scenes/09-post-office	post-office	
+اِجْتِمَاعٌ	会議	scenes/10-business-meeting	business-meeting	
+شَرِكَةٌ	会社	scenes/10-business-meeting	business-meeting	
+جَدْوَلُ الْأَعْمَالِ	議題	scenes/10-business-meeting	business-meeting	
+حَاضِرٌ	出席者	scenes/10-business-meeting	business-meeting	
+مُشَارِكٌ	出席者	scenes/10-business-meeting	business-meeting	
+مُدِيرٌ	マネージャー/部長	scenes/10-business-meeting	business-meeting	
+مُوَظَّفٌ	従業員	scenes/10-business-meeting	business-meeting	
+زَمِيلٌ	同僚	scenes/10-business-meeting	business-meeting	
+اِقْتِرَاحٌ	提案	scenes/10-business-meeting	business-meeting	
+قَرَارٌ	決定	scenes/10-business-meeting	business-meeting	
+اِتِّفَاقٌ	合意/契約	scenes/10-business-meeting	business-meeting	
+عَقْدٌ	合意/契約	scenes/10-business-meeting	business-meeting	
+تَقْرِيرٌ	報告書	scenes/10-business-meeting	business-meeting	
+عَرْضٌ تَقْدِيمِيٌّ	プレゼンテーション	scenes/10-business-meeting	business-meeting	
+اِجْتِمَاعٌ	会議	scenes/10-business-meeting	business-meeting	
+شَرِكَةٌ	会社	scenes/10-business-meeting	business-meeting	
+جَدْوَلُ الْأَعْمَالِ	議題	scenes/10-business-meeting	business-meeting	
+حَاضِرٌ	出席者	scenes/10-business-meeting	business-meeting	
+مُدِيرٌ	マネージャー/部長	scenes/10-business-meeting	business-meeting	
+مُوَظَّفٌ	従業員	scenes/10-business-meeting	business-meeting	
+أَبٌ	父	topics/01-family	family	
+أُمٌّ	母	topics/01-family	family	
+وَالِدَانِ	両親	topics/01-family	family	
+اِبْنٌ	息子	topics/01-family	family	
+اِبْنَةٌ	娘	topics/01-family	family	
+أَخٌ	兄弟	topics/01-family	family	
+أُخْتٌ	姉妹	topics/01-family	family	
+زَوْجٌ	夫	topics/01-family	family	
+زَوْجَةٌ	妻	topics/01-family	family	
+أَبٌ	父	topics/01-family	family	
+أُمٌّ	母	topics/01-family	family	
+اِبْنٌ	息子	topics/01-family	family	
+اِبْنَةٌ	娘	topics/01-family	family	
+أَخٌ	兄弟	topics/01-family	family	
+أُخْتٌ	姉妹	topics/01-family	family	
+طَعَامٌ	食べ物	topics/02-food-drinks	food-drinks	
+أَكْلٌ	食べ物	topics/02-food-drinks	food-drinks	
+مَشْرُوبَاتٌ	飲み物	topics/02-food-drinks	food-drinks	
+خُبْزٌ	パン	topics/02-food-drinks	food-drinks	
+أَرُزٌّ	米	topics/02-food-drinks	food-drinks	
+لَحْمٌ	肉	topics/02-food-drinks	food-drinks	
+دَجَاجٌ	鶏肉	topics/02-food-drinks	food-drinks	
+سَمَكٌ	魚	topics/02-food-drinks	food-drinks	
+خُضْرَوَاتٌ	野菜	topics/02-food-drinks	food-drinks	
+فَوَاكِهُ	果物	topics/02-food-drinks	food-drinks	
+مَاءٌ	水	topics/02-food-drinks	food-drinks	
+عَصِيرٌ	ジュース	topics/02-food-drinks	food-drinks	
+قَهْوَةٌ	コーヒー	topics/02-food-drinks	food-drinks	
+طَعَامٌ	食べ物	topics/02-food-drinks	food-drinks	
+مَشْرُوبَاتٌ	飲み物	topics/02-food-drinks	food-drinks	
+خُبْزٌ	パン	topics/02-food-drinks	food-drinks	
+أَرُزٌّ	米	topics/02-food-drinks	food-drinks	
+لَحْمٌ	肉	topics/02-food-drinks	food-drinks	
+دَجَاجٌ	鶏肉	topics/02-food-drinks	food-drinks	
+طَبِيبٌ	医者	topics/03-professions	professions	
+مُهَنْدِسٌ	エンジニア	topics/03-professions	professions	
+مُعَلِّمٌ	教師	topics/03-professions	professions	
+مُدَرِّسٌ	教師	topics/03-professions	professions	
+طَالِبٌ	学生	topics/03-professions	professions	
+مُحَامٍ	弁護士	topics/03-professions	professions	
+سَائِقٌ	運転手	topics/03-professions	professions	
+طَبَّاخٌ	料理人 (シェフ)	topics/03-professions	professions	
+صَحَفِيٌّ	ジャーナリスト	topics/03-professions	professions	
+مُوَظَّفٌ	会社員	topics/03-professions	professions	
+شُرْطِيٌّ	警察官	topics/03-professions	professions	
+جُنْدِيٌّ	兵士	topics/03-professions	professions	
+فَنَّانٌ	芸術家	topics/03-professions	professions	
+طَبِيبٌ	医者	topics/03-professions	professions	
+مُهَنْدِسٌ	エンジニア	topics/03-professions	professions	
+مُعَلِّمٌ	教師	topics/03-professions	professions	
+طَالِبٌ	学生	topics/03-professions	professions	
+مُحَامٍ	弁護士	topics/03-professions	professions	
+سَائِقٌ	運転手	topics/03-professions	professions	
+حَيَوَانٌ	動物	topics/04-animals	animals	
+قِطٌّ	猫	topics/04-animals	animals	
+قِطَّةٌ	猫	topics/04-animals	animals	
+كَلْبٌ	犬	topics/04-animals	animals	
+طَائِرٌ	鳥	topics/04-animals	animals	
+عُصْفُورٌ	鳥	topics/04-animals	animals	
+سَمَكَةٌ	魚	topics/04-animals	animals	
+حِصَانٌ	馬	topics/04-animals	animals	
+أَسَدٌ	ライオン	topics/04-animals	animals	
+فِيلٌ	象	topics/04-animals	animals	
+قِرْدٌ	猿	topics/04-animals	animals	
+ثُعْبَانٌ	蛇	topics/04-animals	animals	
+حَيَّةٌ	蛇	topics/04-animals	animals	
+دُبٌّ	熊	topics/04-animals	animals	
+نَمِرٌ	虎	topics/04-animals	animals	
+حَيَوَانٌ	動物	topics/04-animals	animals	
+قِطٌّ	猫	topics/04-animals	animals	
+كَلْبٌ	犬	topics/04-animals	animals	
+طَائِرٌ	鳥	topics/04-animals	animals	
+سَمَكَةٌ	魚	topics/04-animals	animals	
+حِصَانٌ	馬	topics/04-animals	animals	
+طَبِيعَةٌ	自然	topics/05-nature-universe	nature-universe	
+سَمَاءٌ	空	topics/05-nature-universe	nature-universe	
+شَمْسٌ	太陽	topics/05-nature-universe	nature-universe	
+قَمَرٌ	月	topics/05-nature-universe	nature-universe	
+نَجْمٌ	星	topics/05-nature-universe	nature-universe	複数形: نُجُومٌ
+أَرْضٌ	地球/地面	topics/05-nature-universe	nature-universe	
+بَحْرٌ	海	topics/05-nature-universe	nature-universe	
+نَهْرٌ	川	topics/05-nature-universe	nature-universe	
+جَبَلٌ	山	topics/05-nature-universe	nature-universe	
+غَابَةٌ	森	topics/05-nature-universe	nature-universe	
+صَحْرَاءُ	砂漠	topics/05-nature-universe	nature-universe	
+شَجَرَةٌ	木	topics/05-nature-universe	nature-universe	
+طَبِيعَةٌ	自然	topics/05-nature-universe	nature-universe	
+سَمَاءٌ	空	topics/05-nature-universe	nature-universe	
+شَمْسٌ	太陽	topics/05-nature-universe	nature-universe	
+قَمَرٌ	月	topics/05-nature-universe	nature-universe	
+نَجْمٌ	星	topics/05-nature-universe	nature-universe	複数形: نُجُومٌ
+أَرْضٌ	地球/地面	topics/05-nature-universe	nature-universe	
+جِسْمٌ	体	topics/06-body	body	
+جَسَدٌ	体	topics/06-body	body	
+رَأْسٌ	頭	topics/06-body	body	
+وَجْهٌ	顔	topics/06-body	body	
+شَعْرٌ	髪	topics/06-body	body	
+عَيْنٌ	目	topics/06-body	body	複数形: عُيُونٌ
+أُذُنٌ	耳	topics/06-body	body	複数形: آذَانٌ
+أَنْفٌ	鼻	topics/06-body	body	
+فَمٌ	口	topics/06-body	body	
+سِنٌّ	歯	topics/06-body	body	複数形: أَسْنَانٌ
+لِسَانٌ	舌	topics/06-body	body	
+عُنُقٌ	首	topics/06-body	body	
+رَقَبَةٌ	首	topics/06-body	body	
+كَتِفٌ	肩	topics/06-body	body	
+جِسْمٌ	体	topics/06-body	body	
+رَأْسٌ	頭	topics/06-body	body	
+وَجْهٌ	顔	topics/06-body	body	
+شَعْرٌ	髪	topics/06-body	body	
+عَيْنٌ	目	topics/06-body	body	複数形: عُيُونٌ
+أُذُنٌ	耳	topics/06-body	body	複数形: آذَانٌ
+لَوْنٌ	色	topics/07-colors	colors	
+أَبْيَضُ	白	topics/07-colors	colors	
+أَسْوَدُ	黒	topics/07-colors	colors	
+أَحْمَرُ	赤	topics/07-colors	colors	
+أَزْرَقُ	青	topics/07-colors	colors	
+أَخْضَرُ	緑	topics/07-colors	colors	
+أَصْفَرُ	黄	topics/07-colors	colors	
+بُنِّيٌّ	茶	topics/07-colors	colors	
+بُرْتُقَالِيٌّ	オレンジ	topics/07-colors	colors	
+وَرْدِيٌّ	ピンク	topics/07-colors	colors	
+زَهْرِيٌّ	ピンク	topics/07-colors	colors	
+بَنَفْسَجِيٌّ	紫	topics/07-colors	colors	
+رَمَادِيٌّ	灰色	topics/07-colors	colors	
+لَوْنٌ	色	topics/07-colors	colors	
+أَبْيَضُ	白	topics/07-colors	colors	
+أَسْوَدُ	黒	topics/07-colors	colors	
+أَحْمَرُ	赤	topics/07-colors	colors	
+أَزْرَقُ	青	topics/07-colors	colors	
+أَخْضَرُ	緑	topics/07-colors	colors	
+اَلْيَابَانُ	日本	topics/08-countries-nationalities	countries-nationalities	
+مِصْرُ	エジプト	topics/08-countries-nationalities	countries-nationalities	
+اَلسُّعُودِيَّةُ	サウジアラビア	topics/08-countries-nationalities	countries-nationalities	
+أَمْرِيكَا	アメリカ	topics/08-countries-nationalities	countries-nationalities	
+اَلصِّينُ	中国	topics/08-countries-nationalities	countries-nationalities	
+كُورِيَا	韓国	topics/08-countries-nationalities	countries-nationalities	
+اَلْهِنْدُ	インド	topics/08-countries-nationalities	countries-nationalities	
+بَرِيطَانِيَا	イギリス	topics/08-countries-nationalities	countries-nationalities	
+فَرَنْسَا	フランス	topics/08-countries-nationalities	countries-nationalities	
+أَلْمَانِيَا	ドイツ	topics/08-countries-nationalities	countries-nationalities	
+إِيطَالِيَا	イタリア	topics/08-countries-nationalities	countries-nationalities	
+إِسْبَانِيَا	スペイン	topics/08-countries-nationalities	countries-nationalities	
+اَلْيَابَانُ	日本	topics/08-countries-nationalities	countries-nationalities	
+مِصْرُ	エジプト	topics/08-countries-nationalities	countries-nationalities	
+اَلسُّعُودِيَّةُ	サウジアラビア	topics/08-countries-nationalities	countries-nationalities	
+أَمْرِيكَا	アメリカ	topics/08-countries-nationalities	countries-nationalities	
+اَلصِّينُ	中国	topics/08-countries-nationalities	countries-nationalities	
+كُورِيَا	韓国	topics/08-countries-nationalities	countries-nationalities	
+وَقْتٌ	時間	topics/09-time-dates	time-dates	
+زَمَنٌ	時間	topics/09-time-dates	time-dates	
+سَاعَةٌ	時 (hour)	topics/09-time-dates	time-dates	
+دَقِيقَةٌ	分	topics/09-time-dates	time-dates	
+ثَانِيَةٌ	秒	topics/09-time-dates	time-dates	
+يَوْمٌ	日	topics/09-time-dates	time-dates	
+أُسْبُوعٌ	週	topics/09-time-dates	time-dates	
+شَهْرٌ	月 (month)	topics/09-time-dates	time-dates	
+سَنَةٌ	年	topics/09-time-dates	time-dates	
+عَامٌ	年	topics/09-time-dates	time-dates	
+اَلْيَوْمَ	今日	topics/09-time-dates	time-dates	
+أَمْسِ	昨日	topics/09-time-dates	time-dates	
+غَدًا	明日	topics/09-time-dates	time-dates	
+صَبَاحٌ	朝	topics/09-time-dates	time-dates	
+وَقْتٌ	時間	topics/09-time-dates	time-dates	
+سَاعَةٌ	時	topics/09-time-dates	time-dates	
+دَقِيقَةٌ	分	topics/09-time-dates	time-dates	
+ثَانِيَةٌ	秒	topics/09-time-dates	time-dates	
+يَوْمٌ	日	topics/09-time-dates	time-dates	
+أُسْبُوعٌ	週	topics/09-time-dates	time-dates	
+سَعِيدٌ	幸せな	topics/10-feelings-emotions	feelings-emotions	
+حَزِينٌ	悲しい	topics/10-feelings-emotions	feelings-emotions	
+غَاضِبٌ	怒っている	topics/10-feelings-emotions	feelings-emotions	
+خَائِفٌ	恐れている	topics/10-feelings-emotions	feelings-emotions	
+مُنْدَهِشٌ	驚いている	topics/10-feelings-emotions	feelings-emotions	
+مُتَفَاجِئٌ	驚いている	topics/10-feelings-emotions	feelings-emotions	
+مُتْعَبٌ	疲れている	topics/10-feelings-emotions	feelings-emotions	
+تَعْبَانٌ	疲れている	topics/10-feelings-emotions	feelings-emotions	
+مَرِيضٌ	病気の	topics/10-feelings-emotions	feelings-emotions	
+جَائِعٌ	空腹の	topics/10-feelings-emotions	feelings-emotions	
+جَوْعَانُ	空腹の	topics/10-feelings-emotions	feelings-emotions	
+عَطْشَانُ	喉が渇いた	topics/10-feelings-emotions	feelings-emotions	
+مَسْرُورٌ	嬉しい (happy/pleased)	topics/10-feelings-emotions	feelings-emotions	
+فَرِحٌ	嬉しい (happy/pleased)	topics/10-feelings-emotions	feelings-emotions	
+مُمِلٌّ	退屈な	topics/10-feelings-emotions	feelings-emotions	
+شَاعِرٌ بِالْمَلَلِ	退屈な	topics/10-feelings-emotions	feelings-emotions	
+قَلِقٌ	心配な	topics/10-feelings-emotions	feelings-emotions	
+سَعِيدٌ	幸せな	topics/10-feelings-emotions	feelings-emotions	
+حَزِينٌ	悲しい	topics/10-feelings-emotions	feelings-emotions	
+غَاضِبٌ	怒っている	topics/10-feelings-emotions	feelings-emotions	
+خَائِفٌ	恐れている	topics/10-feelings-emotions	feelings-emotions	
+مُنْدَهِشٌ	驚いている	topics/10-feelings-emotions	feelings-emotions	
+مُتْعَبٌ	疲れている	topics/10-feelings-emotions	feelings-emotions	
