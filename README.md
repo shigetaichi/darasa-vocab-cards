@@ -65,8 +65,13 @@ darasa.jp は文字の読み方から上級文法までを扱う学習サイト�
 | `REPORT.md` | 生成レポート（枚数・表記の衝突・語根の充足率） |
 | `vocab-source.tsv` | 教材に出てくる語の見出しと訳。生成の入力 |
 | `overrides.tsv` | 同音語の割り当て。生成の入力（→ [下記](#overridestsv)） |
+| `include.tsv` | 頻度の範囲外から手で拾うレンマ。生成の入力 |
+| `manual-cards.tsv` | calima に無い語（固有名詞など）。生成の入力 |
 
-`overrides.tsv` 以外は自動生成です。**手で編集しないでください。**
+`overrides.tsv` `include.tsv` `manual-cards.tsv` は**人が書く**入力です。
+それ以外は自動生成なので、**手で編集しないでください。**
+（`include.tsv` と `manual-cards.tsv` は現在**空**です。列の意味は各ファイルの
+先頭に書いてあります。生成器がこの2つを読むようにするのはこれからです。）
 `vocab-source.tsv` は行の順序そのものが識別子の一部なので、
 並べ替えたり重複行を取り除いたりすると `card_id` が変わります。
 
