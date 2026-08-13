@@ -1,5 +1,5 @@
 {
-  "version": "48177c49f30cc080de5e884b27686504",
+  "version": "63bdec8f48feec53b3c77da6512672f3",
   "order": "vocab-first-then-frequency",
   "sources": {
     "calima": "calima-msa-r13",
@@ -60,9 +60,9 @@
     },
     {
       "card_id": "lex:راوَنْد_1",
-      "surface_diac": "راوَنْد",
-      "surface_bare": "راوند",
-      "key": "راوند",
+      "surface_diac": "رَأَى",
+      "surface_bare": "رأى",
+      "key": "راي",
       "gloss_ja": "見る",
       "note": null,
       "pos": "verb",
