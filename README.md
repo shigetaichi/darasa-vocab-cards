@@ -65,10 +65,11 @@ darasa.jp は文字の読み方から上級文法までを扱う学習サイト�
 | `REPORT.md` | 生成レポート（枚数・表記の衝突・語根の充足率） |
 | `vocab-source.tsv` | 教材に出てくる語の見出しと訳。生成の入力 |
 | `overrides.tsv` | 同音語の割り当て。生成の入力（→ [下記](#overridestsv)） |
+| `surface-overrides.tsv` | 見出しの差し替え。生成の入力（→ [下記](#surface-overridestsv)） |
 | `include.tsv` | 頻度の範囲外から手で拾うレンマ。生成の入力 |
 | `manual-cards.tsv` | calima に無い語（固有名詞など）。生成の入力 |
 
-`overrides.tsv` `include.tsv` `manual-cards.tsv` は**人が書く**入力です。
+`overrides.tsv` `surface-overrides.tsv` `include.tsv` `manual-cards.tsv` は**人が書く**入力です。
 それ以外は自動生成なので、**手で編集しないでください。**
 （`include.tsv` と `manual-cards.tsv` は現在**空**です。列の意味は各ファイルの
 先頭に書いてあります。生成器がこの2つを読むようにするのはこれからです。）
@@ -136,6 +137,25 @@ darasa.jp は文字の読み方から上級文法までを扱う学習サイト�
 
 ⚠️ 書き換えると `card_id` の対応が変わるため、**学習履歴が別のカードに移ります。**
 変更するときは影響を確認してください。
+
+---
+
+## `surface-overrides.tsv`
+
+カードの見出しを人が直す表です。**生成器の入力であり、生成物ではありません。**
+
+```
+lemma_id \t 差し替える見出し（母音記号つき） \t 理由
+```
+
+calima には、**別々の語がひとつの lex キーに同居している行**があります。
+`راوَنْد_1` は名詞 راوَنْد（rhubarb）と動詞 رَأَى（see;think;believe）の語形を同じキーに持ち、
+台帳の見出しは lex キーそのものなので、このレンマのカードは
+**裏が「見る」なのに表が「ルバーブ」**になります。訳語ではなく見出しの側が壊れています。
+
+こちらは**見出しだけ**を直します。`lemma_id` は動かさないので、
+`overrides.tsv` と違って **`card_id` は変わらず、学習履歴も動きません。**
+適用結果は `REPORT.md` の「6. 見出しの差し替え」に出ます。
 
 ---
 
