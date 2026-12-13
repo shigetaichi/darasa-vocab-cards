@@ -9,12 +9,13 @@
 
 | | |
 |---|---:|
-| カード | **4,520 枚** |
-| ├ 教材に出てくる語 | 370 |
-| └ 頻度順で補った語 | 4,150 |
-| 語根の索引 | 913 語根 |
-| 語根が引けるカード | 2,746（60.8%） |
-| 日本語訳が付いているカード | **370**（→ [訳語の整備状況](#訳語の整備状況)） |
+| カード | **4,495 枚** |
+| ├ 教材に出てくる語 | 371 |
+| ├ 手で前に出した語 | 11 |
+| └ 頻度順で補った語 | 4,113 |
+| 語根の索引 | 912 語根 |
+| 語根が引けるカード | 2,736（60.9%） |
+| 日本語訳が付いているカード | **1,101**（→ [訳語の整備状況](#訳語の整備状況)） |
 
 ---
 
@@ -40,7 +41,7 @@ darasa.jp は文字の読み方から上級文法までを扱う学習サイト�
 
 ### 訳語の整備状況
 
-**現在、日本語訳が付いているのは 4,520 枚中 370 枚です。**
+**現在、日本語訳が付いているのは 4,495 枚中 1,101 枚です。**
 
 残りのカードは `gloss_ja` が `null` で、**出題されません。**
 機械翻訳による下訳は
@@ -66,13 +67,13 @@ darasa.jp は文字の読み方から上級文法までを扱う学習サイト�
 | `vocab-source.tsv` | 教材に出てくる語の見出しと訳。生成の入力 |
 | `overrides.tsv` | 同音語の割り当て。生成の入力（→ [下記](#overridestsv)） |
 | `surface-overrides.tsv` | 見出しの差し替え。生成の入力（→ [下記](#surface-overridestsv)） |
-| `include.tsv` | 頻度の範囲外から手で拾うレンマ。生成の入力 |
+| `include.tsv` | 手で拾う／前に出すレンマ。生成の入力（→ [下記](#includetsv-と-excludetsv)） |
+| `exclude.tsv` | 頻度補充から外すレンマ。生成の入力（→ [下記](#includetsv-と-excludetsv)） |
 | `manual-cards.tsv` | calima に無い語（固有名詞など）。生成の入力 |
 
-`overrides.tsv` `surface-overrides.tsv` `include.tsv` `manual-cards.tsv` は**人が書く**入力です。
+`overrides.tsv` `surface-overrides.tsv` `include.tsv` `exclude.tsv` `manual-cards.tsv` は**人が書く**入力です。
 それ以外は自動生成なので、**手で編集しないでください。**
-（`include.tsv` と `manual-cards.tsv` は現在**空**です。列の意味は各ファイルの
-先頭に書いてあります。生成器がこの2つを読むようにするのはこれからです。）
+（`manual-cards.tsv` は現在**空**です。列の意味は各ファイルの先頭に書いてあります。）
 `vocab-source.tsv` は行の順序そのものが識別子の一部なので、
 並べ替えたり重複行を取り除いたりすると `card_id` が変わります。
 
@@ -95,7 +96,7 @@ darasa.jp は文字の読み方から上級文法までを扱う学習サイト�
       "note":         null,              // "複数形: آذَان" など
       "pos":          "noun",
       "root_id":      "ك.ت.ب",           // null がおよそ4割。正常である
-      "source":       "vocab",           // "vocab"（教材）| "frequency"（頻度順）
+      "source":       "vocab",           // "vocab"（教材）| "include"（手で前に出した語）| "frequency"（頻度順）
       "vocab_path":   "topics/07-colors",// 教材のどのページ由来か。null がある
       "theme":        "colors"           // 同上
     }
@@ -103,7 +104,7 @@ darasa.jp は文字の読み方から上級文法までを扱う学習サイト�
 }
 ```
 
-品詞の内訳は名詞 2,883 / 動詞 797 / 形容詞 750 / 固有名詞 18 / 前置詞 10 ほか。
+品詞の内訳は名詞 2,869 / 動詞 791 / 形容詞 745 / 固有名詞 14 / 前置詞 11 ほか。
 `card_id` が `vocab:` で始まる 35 枚は、calima にレンマが無かった語（複合表現など）です。
 
 ### 知っておくべきこと
@@ -159,6 +160,30 @@ calima には、**別々の語がひとつの lex キーに同居している行
 
 ---
 
+## `include.tsv` と `exclude.tsv`
+
+頻度順の並びを人が直す2つの表です。**どちらも生成器の入力です。**
+
+```
+lemma_id \t 理由
+```
+
+頻度台帳は、曖昧な語形の頻度を最尤のレンマへ全部寄せます。そのため、
+ありふれた語の頻度が綴りの同じ珍しい語に吸われることがあります。
+`ليس`（〜でない）の頻度で `لَيِس-a_1`（勇敢である）が 103 位に入り、
+本来の `لَيْسَ_1` は 2,340 位にいました。
+
+- **`exclude.tsv`** — そうして入った語と、母音を付けても見出しが同じになる組の片方を
+  頻度補充から外します。外せるのは頻度補充だけで、教材の語を書くと生成器が止まります
+- **`include.tsv`** — 頻度の範囲外の語を拾うほか、範囲内の語を**前に出します。**
+  ここのカードは教材の直後・頻度順の前に並び、サイトは新しいカードを
+  `cards.json` の順に導入するからです。`card_id` は変わりません
+
+⚠️ `exclude.tsv` は `card_id` を減らす操作です。外したカードの学習記録は消えず、
+サイトが保持して集計から外します。適用結果は `REPORT.md` の「1.1」に出ます。
+
+---
+
 ## ライセンス — GPL v2
 
 **このリポジトリの内容は GNU General Public License version 2 で配布されます。**
@@ -194,7 +219,7 @@ GPL v2 が求める「対応するソース」は、このデータを作る**�
 ### → **[darasa-vocab-builder](https://github.com/shigetaichi/darasa-vocab-builder)**（MIT）
 
 再現手順はそちらの README にあります。必要な入力は、このリポジトリの
-`vocab-source.tsv` / `overrides.tsv`、
+`vocab-source.tsv` と人が書く5つの表（`overrides.tsv` ほか）、
 [darasa-morph](https://github.com/shigetaichi/darasa-morph) が作る語彙台帳、
 [darasa-gloss-ja](https://github.com/shigetaichi/darasa-gloss-ja) の日本語訳です。
 calima-msa-r13 そのものは CAMeL Lab が配布しているものを取得します
@@ -234,7 +259,7 @@ GPLv3 や CC BY-SA との混在はできません。
 
 **Arabic (MSA) vocabulary flashcards for Japanese speakers**, used by the spaced
 repetition feature at [darasa.jp/vocab](https://darasa.jp/vocab).
-4,520 cards keyed by lemma, with root and part-of-speech, plus a root index of 913 roots.
+4,495 cards keyed by lemma, with root and part-of-speech, plus a root index of 912 roots.
 
 **License: GPL v2.** This dataset is derived from the **calima-msa-r13**
 morphological database by CAMeL Lab (NYU Abu Dhabi), which is distributed under
@@ -251,6 +276,6 @@ The "corresponding source" required by GPL v2 is the generator,
 [darasa-vocab-builder](https://github.com/shigetaichi/darasa-vocab-builder) (MIT);
 reproduction steps are in its README. Japanese glosses come from
 [darasa-gloss-ja](https://github.com/shigetaichi/darasa-gloss-ja) and are currently
-present on 370 of 4,520 cards — machine-translated drafts exist for the rest but are
+present on 1,101 of 4,495 cards — machine-translated drafts exist for the rest but are
 withheld until reviewed by a human, because spaced repetition entrenches wrong
 translations just as efficiently as right ones.
