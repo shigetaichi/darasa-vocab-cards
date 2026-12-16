@@ -15,7 +15,7 @@
 | └ 頻度順で補った語 | 4,113 |
 | 語根の索引 | 912 語根 |
 | 語根が引けるカード | 2,736（60.9%） |
-| 日本語訳が付いているカード | **1,104**（→ [訳語の整備状況](#訳語の整備状況)） |
+| 日本語訳が付いているカード | **1,112**（→ [訳語の整備状況](#訳語の整備状況)） |
 
 ---
 
@@ -41,7 +41,7 @@ darasa.jp は文字の読み方から上級文法までを扱う学習サイト�
 
 ### 訳語の整備状況
 
-**現在、日本語訳が付いているのは 4,495 枚中 1,104 枚です。**
+**現在、日本語訳が付いているのは 4,495 枚中 1,112 枚です。**
 
 残りのカードは `gloss_ja` が `null` で、**出題されません。**
 機械翻訳による下訳は
@@ -276,6 +276,6 @@ The "corresponding source" required by GPL v2 is the generator,
 [darasa-vocab-builder](https://github.com/shigetaichi/darasa-vocab-builder) (MIT);
 reproduction steps are in its README. Japanese glosses come from
 [darasa-gloss-ja](https://github.com/shigetaichi/darasa-gloss-ja) and are currently
-present on 1,104 of 4,495 cards — machine-translated drafts exist for the rest but are
+present on 1,112 of 4,495 cards — machine-translated drafts exist for the rest but are
 withheld until reviewed by a human, because spaced repetition entrenches wrong
 translations just as efficiently as right ones.
