@@ -1,5 +1,5 @@
 {
-  "version": "88244ba961758e0073a1c5799daef5f8",
+  "version": "f4ec3885d001067c90b90f0e2127666d",
   "order": "vocab-first-then-frequency",
   "sources": {
     "calima": "calima-msa-r13",
@@ -5549,7 +5549,7 @@
       "surface_diac": "سَعُودِيّ",
       "surface_bare": "سعودي",
       "key": "سعودي",
-      "gloss_ja": null,
+      "gloss_ja": "サウジアラビアの",
       "note": null,
       "pos": "adj",
       "root_id": "س.ع.د",
@@ -9891,7 +9891,7 @@
       "surface_diac": "شَمال",
       "surface_bare": "شمال",
       "key": "شمال",
-      "gloss_ja": null,
+      "gloss_ja": "北",
       "note": null,
       "pos": "noun",
       "root_id": "ش.م.ل",
@@ -15117,7 +15117,7 @@
       "surface_diac": "كَمّ",
       "surface_bare": "كم",
       "key": "كم",
-      "gloss_ja": null,
+      "gloss_ja": "量、数量",
       "note": null,
       "pos": "noun",
       "root_id": "ك.م.م",
