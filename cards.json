@@ -1,5 +1,5 @@
 {
-  "version": "0857dcb962b2264ecef14d80eee24c79",
+  "version": "db8111498ae565e2e1098d7d9f98e446",
   "order": "vocab-first-then-frequency",
   "sources": {
     "calima": "calima-msa-r13",
