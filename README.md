@@ -167,6 +167,11 @@ calima には、**別々の語がひとつの lex キーに同居している行
 `overrides.tsv` と違って **`card_id` は変わらず、学習履歴も動きません。**
 適用結果は `REPORT.md` の「6. 見出しの差し替え」に出ます。
 
+**動詞の語末の母音はこの表に書きません。** 生成器が規則で、動詞の見出しを
+完了形3人称男性単数（`ذَهَب` → `ذَهَبَ`）にします。教材と同じ姿にするためと、
+同じ綴りの名詞（`ذَهَب`「金」）と表が同じにならないようにするためです
+（[darasa-vocab-builder の README](https://github.com/shigetaichi/darasa-vocab-builder#動詞の見出し規則で直す)）。
+
 ---
 
 ## `include.tsv` と `exclude.tsv`

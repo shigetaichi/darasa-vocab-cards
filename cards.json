@@ -1,5 +1,5 @@
 {
-  "version": "5707cc67d6a750b4dcbc75bc0eee5d71",
+  "version": "609a0a2ad156f1e6a7222dfd9dfe44d1",
   "order": "vocab-first-then-frequency",
   "sources": {
     "calima": "calima-msa-r13",
@@ -8,7 +8,7 @@
   "cards": [
     {
       "card_id": "lex:فَعَل-a_1",
-      "surface_diac": "فَعَل",
+      "surface_diac": "فَعَلَ",
       "surface_bare": "فعل",
       "key": "فعل",
       "gloss_ja": "する",
@@ -22,7 +22,7 @@
     },
     {
       "card_id": "lex:ذَهَب-a_1",
-      "surface_diac": "ذَهَب",
+      "surface_diac": "ذَهَبَ",
       "surface_bare": "ذهب",
       "key": "ذهب",
       "gloss_ja": "行く",
@@ -36,7 +36,7 @@
     },
     {
       "card_id": "lex:جاء_1",
-      "surface_diac": "جاء",
+      "surface_diac": "جاءَ",
       "surface_bare": "جاء",
       "key": "جاء",
       "gloss_ja": "来る",
@@ -50,7 +50,7 @@
     },
     {
       "card_id": "lex:قال-u_1",
-      "surface_diac": "قال",
+      "surface_diac": "قالَ",
       "surface_bare": "قال",
       "key": "قال",
       "gloss_ja": "言う",
@@ -78,7 +78,7 @@
     },
     {
       "card_id": "lex:سَمِع-a_1",
-      "surface_diac": "سَمِع",
+      "surface_diac": "سَمِعَ",
       "surface_bare": "سمع",
       "key": "سمع",
       "gloss_ja": "聞く",
@@ -92,7 +92,7 @@
     },
     {
       "card_id": "lex:كَتَب-u_1",
-      "surface_diac": "كَتَب",
+      "surface_diac": "كَتَبَ",
       "surface_bare": "كتب",
       "key": "كتب",
       "gloss_ja": "書く",
@@ -106,7 +106,7 @@
     },
     {
       "card_id": "lex:قَرَأ-a_1",
-      "surface_diac": "قَرَأ",
+      "surface_diac": "قَرَأَ",
       "surface_bare": "قرأ",
       "key": "قرا",
       "gloss_ja": "読む",
@@ -120,7 +120,7 @@
     },
     {
       "card_id": "lex:أَكَل-u_1",
-      "surface_diac": "أَكَل",
+      "surface_diac": "أَكَلَ",
       "surface_bare": "أكل",
       "key": "اكل",
       "gloss_ja": "食べる",
@@ -134,7 +134,7 @@
     },
     {
       "card_id": "lex:شَرِب-a_1",
-      "surface_diac": "شَرِب",
+      "surface_diac": "شَرِبَ",
       "surface_bare": "شرب",
       "key": "شرب",
       "gloss_ja": "飲む",
@@ -148,7 +148,7 @@
     },
     {
       "card_id": "lex:عَرَف-i_1",
-      "surface_diac": "عَرَف",
+      "surface_diac": "عَرَفَ",
       "surface_bare": "عرف",
       "key": "عرف",
       "gloss_ja": "知る",
@@ -162,7 +162,7 @@
     },
     {
       "card_id": "lex:عَلِم-a_1",
-      "surface_diac": "عَلِم",
+      "surface_diac": "عَلِمَ",
       "surface_bare": "علم",
       "key": "علم",
       "gloss_ja": "知る",
@@ -176,7 +176,7 @@
     },
     {
       "card_id": "lex:ظَنّ-u_1",
-      "surface_diac": "ظَنّ",
+      "surface_diac": "ظَنَّ",
       "surface_bare": "ظن",
       "key": "ظن",
       "gloss_ja": "思う",
@@ -5510,7 +5510,7 @@
     },
     {
       "card_id": "lex:عاش_1",
-      "surface_diac": "عاش",
+      "surface_diac": "عاشَ",
       "surface_bare": "عاش",
       "key": "عاش",
       "gloss_ja": "生きる、暮らす",
@@ -5594,7 +5594,7 @@
     },
     {
       "card_id": "lex:تَناوَل_1",
-      "surface_diac": "تَناوَل",
+      "surface_diac": "تَناوَلَ",
       "surface_bare": "تناول",
       "key": "تناول",
       "gloss_ja": "取り上げる、（食事を）とる",
@@ -6910,7 +6910,7 @@
     },
     {
       "card_id": "lex:كان_1",
-      "surface_diac": "كان",
+      "surface_diac": "كانَ",
       "surface_bare": "كان",
       "key": "كان",
       "gloss_ja": "〜である、〜だった",
@@ -6924,7 +6924,7 @@
     },
     {
       "card_id": "lex:تَمّ-i_1",
-      "surface_diac": "تَمّ",
+      "surface_diac": "تَمَّ",
       "surface_bare": "تم",
       "key": "تم",
       "gloss_ja": "完了する、行われる",
@@ -6938,7 +6938,7 @@
     },
     {
       "card_id": "lex:قام-u_1",
-      "surface_diac": "قام",
+      "surface_diac": "قامَ",
       "surface_bare": "قام",
       "key": "قام",
       "gloss_ja": "行う、実行する",
@@ -6952,7 +6952,7 @@
     },
     {
       "card_id": "lex:أَمْكَن_1",
-      "surface_diac": "أَمْكَن",
+      "surface_diac": "أَمْكَنَ",
       "surface_bare": "أمكن",
       "key": "امكن",
       "gloss_ja": "可能である、可能にする",
@@ -6966,7 +6966,7 @@
     },
     {
       "card_id": "lex:عاد-u_1",
-      "surface_diac": "عاد",
+      "surface_diac": "عادَ",
       "surface_bare": "عاد",
       "key": "عاد",
       "gloss_ja": "戻る、帰る",
@@ -6980,7 +6980,7 @@
     },
     {
       "card_id": "lex:وَجَد-i_1",
-      "surface_diac": "وَجَد",
+      "surface_diac": "وَجَدَ",
       "surface_bare": "وجد",
       "key": "وجد",
       "gloss_ja": "見つける、見出す",
@@ -6994,7 +6994,7 @@
     },
     {
       "card_id": "lex:سَلَّم_1",
-      "surface_diac": "سَلَّم",
+      "surface_diac": "سَلَّمَ",
       "surface_bare": "سلم",
       "key": "سلم",
       "gloss_ja": "手渡す、引き渡す、挨拶する",
@@ -7008,7 +7008,7 @@
     },
     {
       "card_id": "lex:وَجَب-i_1",
-      "surface_diac": "وَجَب",
+      "surface_diac": "وَجَبَ",
       "surface_bare": "وجب",
       "key": "وجب",
       "gloss_ja": "必要である、義務である",
@@ -7022,7 +7022,7 @@
     },
     {
       "card_id": "lex:جَمَع-a_1",
-      "surface_diac": "جَمَع",
+      "surface_diac": "جَمَعَ",
       "surface_bare": "جمع",
       "key": "جمع",
       "gloss_ja": "集める",
@@ -7036,7 +7036,7 @@
     },
     {
       "card_id": "lex:جَعَل-a_1",
-      "surface_diac": "جَعَل",
+      "surface_diac": "جَعَلَ",
       "surface_bare": "جعل",
       "key": "جعل",
       "gloss_ja": "〜にする、〜させる",
@@ -7050,7 +7050,7 @@
     },
     {
       "card_id": "lex:أَصْبَح_1",
-      "surface_diac": "أَصْبَح",
+      "surface_diac": "أَصْبَحَ",
       "surface_bare": "أصبح",
       "key": "اصبح",
       "gloss_ja": "〜になる",
@@ -7078,7 +7078,7 @@
     },
     {
       "card_id": "lex:زال-a_1",
-      "surface_diac": "زال",
+      "surface_diac": "زالَ",
       "surface_bare": "زال",
       "key": "زال",
       "gloss_ja": "（否定辞とともに）まだ〜である",
@@ -7092,7 +7092,7 @@
     },
     {
       "card_id": "lex:بَقِي-a_1",
-      "surface_diac": "بَقِي",
+      "surface_diac": "بَقِيَ",
       "surface_bare": "بقي",
       "key": "بقي",
       "gloss_ja": "残る、〜のままである",
@@ -7106,7 +7106,7 @@
     },
     {
       "card_id": "lex:ٱِسْتَطاع_1",
-      "surface_diac": "ٱِسْتَطاع",
+      "surface_diac": "ٱِسْتَطاعَ",
       "surface_bare": "ٱستطاع",
       "key": "استطاع",
       "gloss_ja": "〜できる",
@@ -7120,7 +7120,7 @@
     },
     {
       "card_id": "lex:أَخَذ-u_1",
-      "surface_diac": "أَخَذ",
+      "surface_diac": "أَخَذَ",
       "surface_bare": "أخذ",
       "key": "اخذ",
       "gloss_ja": "取る、受け取る",
@@ -7148,7 +7148,7 @@
     },
     {
       "card_id": "lex:ٱِحْتاج_1",
-      "surface_diac": "ٱِحْتاج",
+      "surface_diac": "ٱِحْتاجَ",
       "surface_bare": "ٱحتاج",
       "key": "احتاج",
       "gloss_ja": "必要とする",
@@ -7162,7 +7162,7 @@
     },
     {
       "card_id": "lex:وَضَع_1",
-      "surface_diac": "وَضَع",
+      "surface_diac": "وَضَعَ",
       "surface_bare": "وضع",
       "key": "وضع",
       "gloss_ja": "置く、定める",
@@ -7190,7 +7190,7 @@
     },
     {
       "card_id": "lex:مَنَح-a_1",
-      "surface_diac": "مَنَح",
+      "surface_diac": "مَنَحَ",
       "surface_bare": "منح",
       "key": "منح",
       "gloss_ja": "与える、授与する",
@@ -7204,7 +7204,7 @@
     },
     {
       "card_id": "lex:تَرَك-u_1",
-      "surface_diac": "تَرَك",
+      "surface_diac": "تَرَكَ",
       "surface_bare": "ترك",
       "key": "ترك",
       "gloss_ja": "残す、去る、やめる",
@@ -7708,7 +7708,7 @@
     },
     {
       "card_id": "lex:ٱِتَّصَل_1",
-      "surface_diac": "ٱِتَّصَل",
+      "surface_diac": "ٱِتَّصَلَ",
       "surface_bare": "ٱتصل",
       "key": "اتصل",
       "gloss_ja": "連絡する、電話する",
@@ -7890,7 +7890,7 @@
     },
     {
       "card_id": "lex:أَضاف_1",
-      "surface_diac": "أَضاف",
+      "surface_diac": "أَضافَ",
       "surface_bare": "أضاف",
       "key": "اضاف",
       "gloss_ja": "加える、追加する",
@@ -7904,7 +7904,7 @@
     },
     {
       "card_id": "lex:أَكَّد_1",
-      "surface_diac": "أَكَّد",
+      "surface_diac": "أَكَّدَ",
       "surface_bare": "أكد",
       "key": "اكد",
       "gloss_ja": "確認する、強調する",
@@ -7918,7 +7918,7 @@
     },
     {
       "card_id": "lex:ذَكَر-u_1",
-      "surface_diac": "ذَكَر",
+      "surface_diac": "ذَكَرَ",
       "surface_bare": "ذكر",
       "key": "ذكر",
       "gloss_ja": "述べる、言及する",
@@ -7960,7 +7960,7 @@
     },
     {
       "card_id": "lex:أَعْلَن_1",
-      "surface_diac": "أَعْلَن",
+      "surface_diac": "أَعْلَنَ",
       "surface_bare": "أعلن",
       "key": "اعلن",
       "gloss_ja": "発表する、宣言する",
@@ -7988,7 +7988,7 @@
     },
     {
       "card_id": "lex:أَشار_1",
-      "surface_diac": "أَشار",
+      "surface_diac": "أَشارَ",
       "surface_bare": "أشار",
       "key": "اشار",
       "gloss_ja": "指し示す、言及する",
@@ -8016,7 +8016,7 @@
     },
     {
       "card_id": "lex:نَشَر-u_1",
-      "surface_diac": "نَشَر",
+      "surface_diac": "نَشَرَ",
       "surface_bare": "نشر",
       "key": "نشر",
       "gloss_ja": "公表する、掲載する、広める",
@@ -8044,7 +8044,7 @@
     },
     {
       "card_id": "lex:كَشَف-i_1",
-      "surface_diac": "كَشَف",
+      "surface_diac": "كَشَفَ",
       "surface_bare": "كشف",
       "key": "كشف",
       "gloss_ja": "明らかにする、暴く、診察する",
@@ -8100,7 +8100,7 @@
     },
     {
       "card_id": "lex:أَظْهَر_1",
-      "surface_diac": "أَظْهَر",
+      "surface_diac": "أَظْهَرَ",
       "surface_bare": "أظهر",
       "key": "اظهر",
       "gloss_ja": "示す、明らかにする",
@@ -8156,7 +8156,7 @@
     },
     {
       "card_id": "lex:أَفاد_1",
-      "surface_diac": "أَفاد",
+      "surface_diac": "أَفادَ",
       "surface_bare": "أفاد",
       "key": "افاد",
       "gloss_ja": "伝える、報じる、役立つ",
@@ -8170,7 +8170,7 @@
     },
     {
       "card_id": "lex:أَصْدَر_1",
-      "surface_diac": "أَصْدَر",
+      "surface_diac": "أَصْدَرَ",
       "surface_bare": "أصدر",
       "key": "اصدر",
       "gloss_ja": "発行する、発する",
@@ -8548,7 +8548,7 @@
     },
     {
       "card_id": "lex:وَصَف_1",
-      "surface_diac": "وَصَف",
+      "surface_diac": "وَصَفَ",
       "surface_bare": "وصف",
       "key": "وصف",
       "gloss_ja": "描写する、形容する、処方する",
@@ -8604,7 +8604,7 @@
     },
     {
       "card_id": "lex:تَحَدَّث_1",
-      "surface_diac": "تَحَدَّث",
+      "surface_diac": "تَحَدَّثَ",
       "surface_bare": "تحدث",
       "key": "تحدث",
       "gloss_ja": "話す、語る",
@@ -8632,7 +8632,7 @@
     },
     {
       "card_id": "lex:سَأَل-a_1",
-      "surface_diac": "سَأَل",
+      "surface_diac": "سَأَلَ",
       "surface_bare": "سأل",
       "key": "سال",
       "gloss_ja": "尋ねる、問う",
@@ -8926,7 +8926,7 @@
     },
     {
       "card_id": "lex:عَقَد-i_1",
-      "surface_diac": "عَقَد",
+      "surface_diac": "عَقَدَ",
       "surface_bare": "عقد",
       "key": "عقد",
       "gloss_ja": "開催する、結ぶ",
@@ -9290,7 +9290,7 @@
     },
     {
       "card_id": "lex:مَثَّل_1",
-      "surface_diac": "مَثَّل",
+      "surface_diac": "مَثَّلَ",
       "surface_bare": "مثل",
       "key": "مثل",
       "gloss_ja": "代表する、演じる",
@@ -9570,7 +9570,7 @@
     },
     {
       "card_id": "lex:أَصاب_1",
-      "surface_diac": "أَصاب",
+      "surface_diac": "أَصابَ",
       "surface_bare": "أصاب",
       "key": "اصاب",
       "gloss_ja": "命中する、（病などが）襲う、言い当てる",
@@ -9654,7 +9654,7 @@
     },
     {
       "card_id": "lex:ٱِسْتَخْدَم_1",
-      "surface_diac": "ٱِسْتَخْدَم",
+      "surface_diac": "ٱِسْتَخْدَمَ",
       "surface_bare": "ٱستخدم",
       "key": "استخدم",
       "gloss_ja": "使う、用いる",
@@ -9738,7 +9738,7 @@
     },
     {
       "card_id": "lex:بَحَث-a_1",
-      "surface_diac": "بَحَث",
+      "surface_diac": "بَحَثَ",
       "surface_bare": "بحث",
       "key": "بحث",
       "gloss_ja": "探す、論じる",
@@ -9836,7 +9836,7 @@
     },
     {
       "card_id": "lex:بَدَأ-a_1",
-      "surface_diac": "بَدَأ",
+      "surface_diac": "بَدَأَ",
       "surface_bare": "بدأ",
       "key": "بدا",
       "gloss_ja": "始める、始まる",
@@ -9906,7 +9906,7 @@
     },
     {
       "card_id": "lex:وَلِي-i_1",
-      "surface_diac": "وَلِي",
+      "surface_diac": "وَلِيَ",
       "surface_bare": "ولي",
       "key": "ولي",
       "gloss_ja": "続く、後に来る",
@@ -10060,7 +10060,7 @@
     },
     {
       "card_id": "lex:ٱِسْتَمَرّ_1",
-      "surface_diac": "ٱِسْتَمَرّ",
+      "surface_diac": "ٱِسْتَمَرَّ",
       "surface_bare": "ٱستمر",
       "key": "استمر",
       "gloss_ja": "続く、継続する",
@@ -10284,7 +10284,7 @@
     },
     {
       "card_id": "lex:سَجَّل_1",
-      "surface_diac": "سَجَّل",
+      "surface_diac": "سَجَّلَ",
       "surface_bare": "سجل",
       "key": "سجل",
       "gloss_ja": "記録する、登録する、得点する",
@@ -11166,7 +11166,7 @@
     },
     {
       "card_id": "lex:عَمِل-a_1",
-      "surface_diac": "عَمِل",
+      "surface_diac": "عَمِلَ",
       "surface_bare": "عمل",
       "key": "عمل",
       "gloss_ja": "働く、行う",
@@ -11362,7 +11362,7 @@
     },
     {
       "card_id": "lex:أَنْشَأ_1",
-      "surface_diac": "أَنْشَأ",
+      "surface_diac": "أَنْشَأَ",
       "surface_bare": "أنشأ",
       "key": "انشا",
       "gloss_ja": "設立する、作成する",
@@ -11572,7 +11572,7 @@
     },
     {
       "card_id": "lex:حَصَل-u_1",
-      "surface_diac": "حَصَل",
+      "surface_diac": "حَصَلَ",
       "surface_bare": "حصل",
       "key": "حصل",
       "gloss_ja": "得る、手に入れる",
@@ -11628,7 +11628,7 @@
     },
     {
       "card_id": "lex:حاوَل_1",
-      "surface_diac": "حاوَل",
+      "surface_diac": "حاوَلَ",
       "surface_bare": "حاول",
       "key": "حاول",
       "gloss_ja": "試みる",
@@ -11656,7 +11656,7 @@
     },
     {
       "card_id": "lex:حَقَّق_1",
-      "surface_diac": "حَقَّق",
+      "surface_diac": "حَقَّقَ",
       "surface_bare": "حقق",
       "key": "حقق",
       "gloss_ja": "達成する、実現する",
@@ -11684,7 +11684,7 @@
     },
     {
       "card_id": "lex:سَهَّل_1",
-      "surface_diac": "سَهَّل",
+      "surface_diac": "سَهَّلَ",
       "surface_bare": "سهل",
       "key": "سهل",
       "gloss_ja": "容易にする",
@@ -11838,7 +11838,7 @@
     },
     {
       "card_id": "lex:طالَب_1",
-      "surface_diac": "طالَب",
+      "surface_diac": "طالَبَ",
       "surface_bare": "طالب",
       "key": "طالب",
       "gloss_ja": "要求する",
@@ -11950,7 +11950,7 @@
     },
     {
       "card_id": "lex:أَقَرّ_1",
-      "surface_diac": "أَقَرّ",
+      "surface_diac": "أَقَرَّ",
       "surface_bare": "أقر",
       "key": "اقر",
       "gloss_ja": "承認する、認める",
@@ -12132,7 +12132,7 @@
     },
     {
       "card_id": "lex:شارَك_1",
-      "surface_diac": "شارَك",
+      "surface_diac": "شارَكَ",
       "surface_bare": "شارك",
       "key": "شارك",
       "gloss_ja": "参加する、共有する",
@@ -12202,7 +12202,7 @@
     },
     {
       "card_id": "lex:ساعَد_1",
-      "surface_diac": "ساعَد",
+      "surface_diac": "ساعَدَ",
       "surface_bare": "ساعد",
       "key": "ساعد",
       "gloss_ja": "助ける",
@@ -12258,7 +12258,7 @@
     },
     {
       "card_id": "lex:نَظَّم_1",
-      "surface_diac": "نَظَّم",
+      "surface_diac": "نَظَّمَ",
       "surface_bare": "نظم",
       "key": "نظم",
       "gloss_ja": "組織する、整える",
@@ -12384,7 +12384,7 @@
     },
     {
       "card_id": "lex:وَقَع-a_1",
-      "surface_diac": "وَقَع",
+      "surface_diac": "وَقَعَ",
       "surface_bare": "وقع",
       "key": "وقع",
       "gloss_ja": "起こる、落ちる、位置する",
@@ -12426,7 +12426,7 @@
     },
     {
       "card_id": "lex:ضَمِن-a_1",
-      "surface_diac": "ضَمِن",
+      "surface_diac": "ضَمِنَ",
       "surface_bare": "ضمن",
       "key": "ضمن",
       "gloss_ja": "保証する、含む",
@@ -12454,7 +12454,7 @@
     },
     {
       "card_id": "lex:شَهِد-a_1",
-      "surface_diac": "شَهِد",
+      "surface_diac": "شَهِدَ",
       "surface_bare": "شهد",
       "key": "شهد",
       "gloss_ja": "目撃する、証言する",
@@ -12538,7 +12538,7 @@
     },
     {
       "card_id": "lex:تَعَرَّض_1",
-      "surface_diac": "تَعَرَّض",
+      "surface_diac": "تَعَرَّضَ",
       "surface_bare": "تعرض",
       "key": "تعرض",
       "gloss_ja": "〜にさらされる、遭う",
@@ -12594,7 +12594,7 @@
     },
     {
       "card_id": "lex:حَكَم-u_1",
-      "surface_diac": "حَكَم",
+      "surface_diac": "حَكَمَ",
       "surface_bare": "حكم",
       "key": "حكم",
       "gloss_ja": "裁く、判決を下す",
@@ -12636,7 +12636,7 @@
     },
     {
       "card_id": "lex:سَمَح-a_1",
-      "surface_diac": "سَمَح",
+      "surface_diac": "سَمَحَ",
       "surface_bare": "سمح",
       "key": "سمح",
       "gloss_ja": "許す、許可する",
@@ -12650,7 +12650,7 @@
     },
     {
       "card_id": "lex:فَرَض_1",
-      "surface_diac": "فَرَض",
+      "surface_diac": "فَرَضَ",
       "surface_bare": "فرض",
       "key": "فرض",
       "gloss_ja": "課す、義務づける",
@@ -12678,7 +12678,7 @@
     },
     {
       "card_id": "lex:قَبِل-a_1",
-      "surface_diac": "قَبِل",
+      "surface_diac": "قَبِلَ",
       "surface_bare": "قبل",
       "key": "قبل",
       "gloss_ja": "受け入れる、承諾する",
@@ -12706,7 +12706,7 @@
     },
     {
       "card_id": "lex:فَضَّل_1",
-      "surface_diac": "فَضَّل",
+      "surface_diac": "فَضَّلَ",
       "surface_bare": "فضل",
       "key": "فضل",
       "gloss_ja": "〜のほうを好む",
@@ -12720,7 +12720,7 @@
     },
     {
       "card_id": "lex:أَراد_1",
-      "surface_diac": "أَراد",
+      "surface_diac": "أَرادَ",
       "surface_bare": "أراد",
       "key": "اراد",
       "gloss_ja": "望む、〜しようとする",
@@ -12762,7 +12762,7 @@
     },
     {
       "card_id": "lex:ٱِعْتَبَر_1",
-      "surface_diac": "ٱِعْتَبَر",
+      "surface_diac": "ٱِعْتَبَرَ",
       "surface_bare": "ٱعتبر",
       "key": "اعتبر",
       "gloss_ja": "〜とみなす、〜と考える",
@@ -12790,7 +12790,7 @@
     },
     {
       "card_id": "lex:شَعَر-u_1",
-      "surface_diac": "شَعَر",
+      "surface_diac": "شَعَرَ",
       "surface_bare": "شعر",
       "key": "شعر",
       "gloss_ja": "感じる、気づく",
@@ -12818,7 +12818,7 @@
     },
     {
       "card_id": "lex:رَفَض-u_1",
-      "surface_diac": "رَفَض",
+      "surface_diac": "رَفَضَ",
       "surface_bare": "رفض",
       "key": "رفض",
       "gloss_ja": "拒否する、断る",
@@ -12846,7 +12846,7 @@
     },
     {
       "card_id": "lex:رَغِب-a_1",
-      "surface_diac": "رَغِب",
+      "surface_diac": "رَغِبَ",
       "surface_bare": "رغب",
       "key": "رغب",
       "gloss_ja": "望む",
@@ -12860,7 +12860,7 @@
     },
     {
       "card_id": "lex:قَرَّر_1",
-      "surface_diac": "قَرَّر",
+      "surface_diac": "قَرَّرَ",
       "surface_bare": "قرر",
       "key": "قرر",
       "gloss_ja": "決定する",
@@ -12902,7 +12902,7 @@
     },
     {
       "card_id": "lex:أَحَبّ_1",
-      "surface_diac": "أَحَبّ",
+      "surface_diac": "أَحَبَّ",
       "surface_bare": "أحب",
       "key": "احب",
       "gloss_ja": "愛する、好む",
@@ -13098,7 +13098,7 @@
     },
     {
       "card_id": "lex:دَفَع-a_1",
-      "surface_diac": "دَفَع",
+      "surface_diac": "دَفَعَ",
       "surface_bare": "دفع",
       "key": "دفع",
       "gloss_ja": "押す、支払う、駆り立てる",
@@ -13168,7 +13168,7 @@
     },
     {
       "card_id": "lex:مَلَك-ia_1",
-      "surface_diac": "مَلَك",
+      "surface_diac": "مَلَكَ",
       "surface_bare": "ملك",
       "key": "ملك",
       "gloss_ja": "所有する",
@@ -13602,7 +13602,7 @@
     },
     {
       "card_id": "lex:حَوَّل_1",
-      "surface_diac": "حَوَّل",
+      "surface_diac": "حَوَّلَ",
       "surface_bare": "حول",
       "key": "حول",
       "gloss_ja": "変える、転換する",
@@ -13616,7 +13616,7 @@
     },
     {
       "card_id": "lex:قَدَّم_1",
-      "surface_diac": "قَدَّم",
+      "surface_diac": "قَدَّمَ",
       "surface_bare": "قدم",
       "key": "قدم",
       "gloss_ja": "提供する、提出する",
@@ -13658,7 +13658,7 @@
     },
     {
       "card_id": "lex:أَقام_1",
-      "surface_diac": "أَقام",
+      "surface_diac": "أَقامَ",
       "surface_bare": "أقام",
       "key": "اقام",
       "gloss_ja": "設立する、開催する、滞在する",
@@ -13686,7 +13686,7 @@
     },
     {
       "card_id": "lex:شَكَّل_1",
-      "surface_diac": "شَكَّل",
+      "surface_diac": "شَكَّلَ",
       "surface_bare": "شكل",
       "key": "شكل",
       "gloss_ja": "構成する、形づくる",
@@ -13728,7 +13728,7 @@
     },
     {
       "card_id": "lex:أَثار_1",
-      "surface_diac": "أَثار",
+      "surface_diac": "أَثارَ",
       "surface_bare": "أثار",
       "key": "اثار",
       "gloss_ja": "引き起こす、かき立てる",
@@ -13784,7 +13784,7 @@
     },
     {
       "card_id": "lex:مارَس_1",
-      "surface_diac": "مارَس",
+      "surface_diac": "مارَسَ",
       "surface_bare": "مارس",
       "key": "مارس",
       "gloss_ja": "行使する、実践する",
@@ -14176,7 +14176,7 @@
     },
     {
       "card_id": "lex:وَصَل-i_1",
-      "surface_diac": "وَصَل",
+      "surface_diac": "وَصَلَ",
       "surface_bare": "وصل",
       "key": "وصل",
       "gloss_ja": "到着する、達する、つなぐ",
@@ -14190,7 +14190,7 @@
     },
     {
       "card_id": "lex:نَقَل-u_1",
-      "surface_diac": "نَقَل",
+      "surface_diac": "نَقَلَ",
       "surface_bare": "نقل",
       "key": "نقل",
       "gloss_ja": "移す、運ぶ、伝える、翻訳する",
@@ -14246,7 +14246,7 @@
     },
     {
       "card_id": "lex:دَخَل-u_1",
-      "surface_diac": "دَخَل",
+      "surface_diac": "دَخَلَ",
       "surface_bare": "دخل",
       "key": "دخل",
       "gloss_ja": "入る",
@@ -14260,7 +14260,7 @@
     },
     {
       "card_id": "lex:حَمَل-i_1",
-      "surface_diac": "حَمَل",
+      "surface_diac": "حَمَلَ",
       "surface_bare": "حمل",
       "key": "حمل",
       "gloss_ja": "運ぶ、担う、身ごもる",
@@ -14288,7 +14288,7 @@
     },
     {
       "card_id": "lex:ٱِنْتَقَل_1",
-      "surface_diac": "ٱِنْتَقَل",
+      "surface_diac": "ٱِنْتَقَلَ",
       "surface_bare": "ٱنتقل",
       "key": "انتقل",
       "gloss_ja": "移動する、移る",
@@ -14358,7 +14358,7 @@
     },
     {
       "card_id": "lex:خَرَج-u_1",
-      "surface_diac": "خَرَج",
+      "surface_diac": "خَرَجَ",
       "surface_bare": "خرج",
       "key": "خرج",
       "gloss_ja": "出る、出発する",
@@ -14372,7 +14372,7 @@
     },
     {
       "card_id": "lex:مَرّ-u_1",
-      "surface_diac": "مَرّ",
+      "surface_diac": "مَرَّ",
       "surface_bare": "مر",
       "key": "مر",
       "gloss_ja": "通過する、経る",
@@ -14400,7 +14400,7 @@
     },
     {
       "card_id": "lex:زار-u_1",
-      "surface_diac": "زار",
+      "surface_diac": "زارَ",
       "surface_bare": "زار",
       "key": "زار",
       "gloss_ja": "訪問する",
@@ -14484,7 +14484,7 @@
     },
     {
       "card_id": "lex:كَثُر-u_1",
-      "surface_diac": "كَثُر",
+      "surface_diac": "كَثُرَ",
       "surface_bare": "كثر",
       "key": "كثر",
       "gloss_ja": "多くなる、増える",
@@ -14498,7 +14498,7 @@
     },
     {
       "card_id": "lex:بَلَغ-u_1",
-      "surface_diac": "بَلَغ",
+      "surface_diac": "بَلَغَ",
       "surface_bare": "بلغ",
       "key": "بلغ",
       "gloss_ja": "達する、及ぶ",
@@ -14526,7 +14526,7 @@
     },
     {
       "card_id": "lex:رَفَع-a_1",
-      "surface_diac": "رَفَع",
+      "surface_diac": "رَفَعَ",
       "surface_bare": "رفع",
       "key": "رفع",
       "gloss_ja": "上げる、掲げる、（訴えを）起こす",
@@ -14582,7 +14582,7 @@
     },
     {
       "card_id": "lex:زاد-i_1",
-      "surface_diac": "زاد",
+      "surface_diac": "زادَ",
       "surface_bare": "زاد",
       "key": "زاد",
       "gloss_ja": "増える、増やす",
@@ -14610,7 +14610,7 @@
     },
     {
       "card_id": "lex:ضَمّ-u_1",
-      "surface_diac": "ضَمّ",
+      "surface_diac": "ضَمَّ",
       "surface_bare": "ضم",
       "key": "ضم",
       "gloss_ja": "含む、併合する",
@@ -14638,7 +14638,7 @@
     },
     {
       "card_id": "lex:شَمِل-a_1",
-      "surface_diac": "شَمِل",
+      "surface_diac": "شَمِلَ",
       "surface_bare": "شمل",
       "key": "شمل",
       "gloss_ja": "含む、及ぶ",
@@ -14652,7 +14652,7 @@
     },
     {
       "card_id": "lex:قَدَّر_1",
-      "surface_diac": "قَدَّر",
+      "surface_diac": "قَدَّرَ",
       "surface_bare": "قدر",
       "key": "قدر",
       "gloss_ja": "見積もる、評価する",
@@ -14666,7 +14666,7 @@
     },
     {
       "card_id": "lex:تَضَمَّن_1",
-      "surface_diac": "تَضَمَّن",
+      "surface_diac": "تَضَمَّنَ",
       "surface_bare": "تضمن",
       "key": "تضمن",
       "gloss_ja": "含む",
@@ -14694,7 +14694,7 @@
     },
     {
       "card_id": "lex:قَلّ-i_1",
-      "surface_diac": "قَلّ",
+      "surface_diac": "قَلَّ",
       "surface_bare": "قل",
       "key": "قل",
       "gloss_ja": "少なくなる、減る",
@@ -14708,7 +14708,7 @@
     },
     {
       "card_id": "lex:تَجاوَز_1",
-      "surface_diac": "تَجاوَز",
+      "surface_diac": "تَجاوَزَ",
       "surface_bare": "تجاوز",
       "key": "تجاوز",
       "gloss_ja": "超える、見過ごす",
@@ -14848,7 +14848,7 @@
     },
     {
       "card_id": "lex:تَعَلَّق_1",
-      "surface_diac": "تَعَلَّق",
+      "surface_diac": "تَعَلَّقَ",
       "surface_bare": "تعلق",
       "key": "تعلق",
       "gloss_ja": "〜に関係する、〜に掛かる",
@@ -14988,7 +14988,7 @@
     },
     {
       "card_id": "lex:قَتَل-u_1",
-      "surface_diac": "قَتَل",
+      "surface_diac": "قَتَلَ",
       "surface_bare": "قتل",
       "key": "قتل",
       "gloss_ja": "殺す",
@@ -15086,7 +15086,7 @@
     },
     {
       "card_id": "lex:أَطْلَق_1",
-      "surface_diac": "أَطْلَق",
+      "surface_diac": "أَطْلَقَ",
       "surface_bare": "أطلق",
       "key": "اطلق",
       "gloss_ja": "発射する、（名を）付ける、解放する",
@@ -15142,7 +15142,7 @@
     },
     {
       "card_id": "lex:واجَه_1",
-      "surface_diac": "واجَه",
+      "surface_diac": "واجَهَ",
       "surface_bare": "واجه",
       "key": "واجه",
       "gloss_ja": "直面する、対峙する",
@@ -15660,7 +15660,7 @@
     },
     {
       "card_id": "lex:وَفَّر_1",
-      "surface_diac": "وَفَّر",
+      "surface_diac": "وَفَّرَ",
       "surface_bare": "وفر",
       "key": "وفر",
       "gloss_ja": null,
@@ -15688,7 +15688,7 @@
     },
     {
       "card_id": "lex:ٱِعْتَقَد_1",
-      "surface_diac": "ٱِعْتَقَد",
+      "surface_diac": "ٱِعْتَقَدَ",
       "surface_bare": "ٱعتقد",
       "key": "اعتقد",
       "gloss_ja": null,
@@ -15702,7 +15702,7 @@
     },
     {
       "card_id": "lex:شَكَر-u_1",
-      "surface_diac": "شَكَر",
+      "surface_diac": "شَكَرَ",
       "surface_bare": "شكر",
       "key": "شكر",
       "gloss_ja": null,
@@ -15968,7 +15968,7 @@
     },
     {
       "card_id": "lex:عَبَّر_1",
-      "surface_diac": "عَبَّر",
+      "surface_diac": "عَبَّرَ",
       "surface_bare": "عبر",
       "key": "عبر",
       "gloss_ja": null,
@@ -16010,7 +16010,7 @@
     },
     {
       "card_id": "lex:بَرَز-u_1",
-      "surface_diac": "بَرَز",
+      "surface_diac": "بَرَزَ",
       "surface_bare": "برز",
       "key": "برز",
       "gloss_ja": null,
@@ -16360,7 +16360,7 @@
     },
     {
       "card_id": "lex:شَرَح-a_1",
-      "surface_diac": "شَرَح",
+      "surface_diac": "شَرَحَ",
       "surface_bare": "شرح",
       "key": "شرح",
       "gloss_ja": null,
@@ -16556,7 +16556,7 @@
     },
     {
       "card_id": "lex:ٱِعْتَمَد_1",
-      "surface_diac": "ٱِعْتَمَد",
+      "surface_diac": "ٱِعْتَمَدَ",
       "surface_bare": "ٱعتمد",
       "key": "اعتمد",
       "gloss_ja": null,
@@ -16654,7 +16654,7 @@
     },
     {
       "card_id": "lex:أَرْسَل_1",
-      "surface_diac": "أَرْسَل",
+      "surface_diac": "أَرْسَلَ",
       "surface_bare": "أرسل",
       "key": "ارسل",
       "gloss_ja": null,
@@ -16808,7 +16808,7 @@
     },
     {
       "card_id": "lex:أَتاح_1",
-      "surface_diac": "أَتاح",
+      "surface_diac": "أَتاحَ",
       "surface_bare": "أتاح",
       "key": "اتاح",
       "gloss_ja": null,
@@ -16906,7 +16906,7 @@
     },
     {
       "card_id": "lex:لايَن_1",
-      "surface_diac": "لايَن",
+      "surface_diac": "لايَنَ",
       "surface_bare": "لاين",
       "key": "لاين",
       "gloss_ja": null,
@@ -16962,7 +16962,7 @@
     },
     {
       "card_id": "lex:وَفَّق_1",
-      "surface_diac": "وَفَّق",
+      "surface_diac": "وَفَّقَ",
       "surface_bare": "وفق",
       "key": "وفق",
       "gloss_ja": null,
@@ -17060,7 +17060,7 @@
     },
     {
       "card_id": "lex:رَضِي-a_1",
-      "surface_diac": "رَضِي",
+      "surface_diac": "رَضِيَ",
       "surface_bare": "رضي",
       "key": "رضي",
       "gloss_ja": null,
@@ -17130,7 +17130,7 @@
     },
     {
       "card_id": "lex:واصَل_1",
-      "surface_diac": "واصَل",
+      "surface_diac": "واصَلَ",
       "surface_bare": "واصل",
       "key": "واصل",
       "gloss_ja": null,
@@ -17256,7 +17256,7 @@
     },
     {
       "card_id": "lex:وافَق_1",
-      "surface_diac": "وافَق",
+      "surface_diac": "وافَقَ",
       "surface_bare": "وافق",
       "key": "وافق",
       "gloss_ja": null,
@@ -17284,7 +17284,7 @@
     },
     {
       "card_id": "lex:بات-i_1",
-      "surface_diac": "بات",
+      "surface_diac": "باتَ",
       "surface_bare": "بات",
       "key": "بات",
       "gloss_ja": null,
@@ -17354,7 +17354,7 @@
     },
     {
       "card_id": "lex:تَوَقَّع_1",
-      "surface_diac": "تَوَقَّع",
+      "surface_diac": "تَوَقَّعَ",
       "surface_bare": "توقع",
       "key": "توقع",
       "gloss_ja": null,
@@ -17396,7 +17396,7 @@
     },
     {
       "card_id": "lex:وَجَّه_1",
-      "surface_diac": "وَجَّه",
+      "surface_diac": "وَجَّهَ",
       "surface_bare": "وجه",
       "key": "وجه",
       "gloss_ja": null,
@@ -17648,7 +17648,7 @@
     },
     {
       "card_id": "lex:سَبَق-iu_1",
-      "surface_diac": "سَبَق",
+      "surface_diac": "سَبَقَ",
       "surface_bare": "سبق",
       "key": "سبق",
       "gloss_ja": null,
@@ -17676,7 +17676,7 @@
     },
     {
       "card_id": "lex:تَبِع-a_1",
-      "surface_diac": "تَبِع",
+      "surface_diac": "تَبِعَ",
       "surface_bare": "تبع",
       "key": "تبع",
       "gloss_ja": null,
@@ -17746,7 +17746,7 @@
     },
     {
       "card_id": "lex:تَحَوَّل_1",
-      "surface_diac": "تَحَوَّل",
+      "surface_diac": "تَحَوَّلَ",
       "surface_bare": "تحول",
       "key": "تحول",
       "gloss_ja": null,
@@ -17858,7 +17858,7 @@
     },
     {
       "card_id": "lex:تَوَقَّف_1",
-      "surface_diac": "تَوَقَّف",
+      "surface_diac": "تَوَقَّفَ",
       "surface_bare": "توقف",
       "key": "توقف",
       "gloss_ja": null,
@@ -18054,7 +18054,7 @@
     },
     {
       "card_id": "lex:أَعاد_1",
-      "surface_diac": "أَعاد",
+      "surface_diac": "أَعادَ",
       "surface_bare": "أعاد",
       "key": "اعاد",
       "gloss_ja": null,
@@ -18096,7 +18096,7 @@
     },
     {
       "card_id": "lex:نَظَر-u_1",
-      "surface_diac": "نَظَر",
+      "surface_diac": "نَظَرَ",
       "surface_bare": "نظر",
       "key": "نظر",
       "gloss_ja": null,
@@ -18222,7 +18222,7 @@
     },
     {
       "card_id": "lex:نَسِي-a_1",
-      "surface_diac": "نَسِي",
+      "surface_diac": "نَسِيَ",
       "surface_bare": "نسي",
       "key": "نسي",
       "gloss_ja": null,
@@ -18250,7 +18250,7 @@
     },
     {
       "card_id": "lex:ٱِخْتار_1",
-      "surface_diac": "ٱِخْتار",
+      "surface_diac": "ٱِخْتارَ",
       "surface_bare": "ٱختار",
       "key": "اختار",
       "gloss_ja": null,
@@ -18376,7 +18376,7 @@
     },
     {
       "card_id": "lex:عَرَض-i_1",
-      "surface_diac": "عَرَض",
+      "surface_diac": "عَرَضَ",
       "surface_bare": "عرض",
       "key": "عرض",
       "gloss_ja": null,
@@ -18432,7 +18432,7 @@
     },
     {
       "card_id": "lex:قاد-u_1",
-      "surface_diac": "قاد",
+      "surface_diac": "قادَ",
       "surface_bare": "قاد",
       "key": "قاد",
       "gloss_ja": null,
@@ -18544,7 +18544,7 @@
     },
     {
       "card_id": "lex:حَدَّد_1",
-      "surface_diac": "حَدَّد",
+      "surface_diac": "حَدَّدَ",
       "surface_bare": "حدد",
       "key": "حدد",
       "gloss_ja": null,
@@ -18558,7 +18558,7 @@
     },
     {
       "card_id": "lex:صار_1",
-      "surface_diac": "صار",
+      "surface_diac": "صارَ",
       "surface_bare": "صار",
       "key": "صار",
       "gloss_ja": null,
@@ -18642,7 +18642,7 @@
     },
     {
       "card_id": "lex:مَنَع_1",
-      "surface_diac": "مَنَع",
+      "surface_diac": "مَنَعَ",
       "surface_bare": "منع",
       "key": "منع",
       "gloss_ja": null,
@@ -18824,7 +18824,7 @@
     },
     {
       "card_id": "lex:ٱِسْتَقْبَل_1",
-      "surface_diac": "ٱِسْتَقْبَل",
+      "surface_diac": "ٱِسْتَقْبَلَ",
       "surface_bare": "ٱستقبل",
       "key": "استقبل",
       "gloss_ja": null,
@@ -18894,7 +18894,7 @@
     },
     {
       "card_id": "lex:أَجاب_1",
-      "surface_diac": "أَجاب",
+      "surface_diac": "أَجابَ",
       "surface_bare": "أجاب",
       "key": "اجاب",
       "gloss_ja": null,
@@ -18978,7 +18978,7 @@
     },
     {
       "card_id": "lex:ٱِنْتَظَر_1",
-      "surface_diac": "ٱِنْتَظَر",
+      "surface_diac": "ٱِنْتَظَرَ",
       "surface_bare": "ٱنتظر",
       "key": "انتظر",
       "gloss_ja": null,
@@ -18992,7 +18992,7 @@
     },
     {
       "card_id": "lex:ٱِسْتَضاف_1",
-      "surface_diac": "ٱِسْتَضاف",
+      "surface_diac": "ٱِسْتَضافَ",
       "surface_bare": "ٱستضاف",
       "key": "استضاف",
       "gloss_ja": null,
@@ -19034,7 +19034,7 @@
     },
     {
       "card_id": "lex:وَقَف-i_1",
-      "surface_diac": "وَقَف",
+      "surface_diac": "وَقَفَ",
       "surface_bare": "وقف",
       "key": "وقف",
       "gloss_ja": null,
@@ -19118,7 +19118,7 @@
     },
     {
       "card_id": "lex:بَثّ-u_1",
-      "surface_diac": "بَثّ",
+      "surface_diac": "بَثَّ",
       "surface_bare": "بث",
       "key": "بث",
       "gloss_ja": null,
@@ -19216,7 +19216,7 @@
     },
     {
       "card_id": "lex:سار-i_1",
-      "surface_diac": "سار",
+      "surface_diac": "سارَ",
       "surface_bare": "سار",
       "key": "سار",
       "gloss_ja": null,
@@ -19286,7 +19286,7 @@
     },
     {
       "card_id": "lex:دَعَّم_1",
-      "surface_diac": "دَعَّم",
+      "surface_diac": "دَعَّمَ",
       "surface_bare": "دعم",
       "key": "دعم",
       "gloss_ja": null,
@@ -19398,7 +19398,7 @@
     },
     {
       "card_id": "lex:تَحَمَّل_1",
-      "surface_diac": "تَحَمَّل",
+      "surface_diac": "تَحَمَّلَ",
       "surface_bare": "تحمل",
       "key": "تحمل",
       "gloss_ja": null,
@@ -19482,7 +19482,7 @@
     },
     {
       "card_id": "lex:تَمَيَّز_1",
-      "surface_diac": "تَمَيَّز",
+      "surface_diac": "تَمَيَّزَ",
       "surface_bare": "تميز",
       "key": "تميز",
       "gloss_ja": null,
@@ -19510,7 +19510,7 @@
     },
     {
       "card_id": "lex:حَلُو-u_1",
-      "surface_diac": "حَلُو",
+      "surface_diac": "حَلُوَ",
       "surface_bare": "حلو",
       "key": "حلو",
       "gloss_ja": null,
@@ -19552,7 +19552,7 @@
     },
     {
       "card_id": "lex:ٱِرْتَفَع_1",
-      "surface_diac": "ٱِرْتَفَع",
+      "surface_diac": "ٱِرْتَفَعَ",
       "surface_bare": "ٱرتفع",
       "key": "ارتفع",
       "gloss_ja": null,
@@ -19608,7 +19608,7 @@
     },
     {
       "card_id": "lex:رَدّ-u_1",
-      "surface_diac": "رَدّ",
+      "surface_diac": "رَدَّ",
       "surface_bare": "رد",
       "key": "رد",
       "gloss_ja": null,
@@ -19622,7 +19622,7 @@
     },
     {
       "card_id": "lex:لَعِب-a_1",
-      "surface_diac": "لَعِب",
+      "surface_diac": "لَعِبَ",
       "surface_bare": "لعب",
       "key": "لعب",
       "gloss_ja": null,
@@ -20028,7 +20028,7 @@
     },
     {
       "card_id": "lex:هَدَف-i_1",
-      "surface_diac": "هَدَف",
+      "surface_diac": "هَدَفَ",
       "surface_bare": "هدف",
       "key": "هدف",
       "gloss_ja": null,
@@ -20112,7 +20112,7 @@
     },
     {
       "card_id": "lex:حَضَر-u_1",
-      "surface_diac": "حَضَر",
+      "surface_diac": "حَضَرَ",
       "surface_bare": "حضر",
       "key": "حضر",
       "gloss_ja": null,
@@ -20350,7 +20350,7 @@
     },
     {
       "card_id": "lex:تَسَبَّب_1",
-      "surface_diac": "تَسَبَّب",
+      "surface_diac": "تَسَبَّبَ",
       "surface_bare": "تسبب",
       "key": "تسبب",
       "gloss_ja": null,
@@ -20392,7 +20392,7 @@
     },
     {
       "card_id": "lex:فاز-u_1",
-      "surface_diac": "فاز",
+      "surface_diac": "فازَ",
       "surface_bare": "فاز",
       "key": "فاز",
       "gloss_ja": null,
@@ -20420,7 +20420,7 @@
     },
     {
       "card_id": "lex:أَوْضَح_1",
-      "surface_diac": "أَوْضَح",
+      "surface_diac": "أَوْضَحَ",
       "surface_bare": "أوضح",
       "key": "اوضح",
       "gloss_ja": null,
@@ -20462,7 +20462,7 @@
     },
     {
       "card_id": "lex:نَجَح-a_1",
-      "surface_diac": "نَجَح",
+      "surface_diac": "نَجَحَ",
       "surface_bare": "نجح",
       "key": "نجح",
       "gloss_ja": null,
@@ -20518,7 +20518,7 @@
     },
     {
       "card_id": "lex:شاء-a_1",
-      "surface_diac": "شاء",
+      "surface_diac": "شاءَ",
       "surface_bare": "شاء",
       "key": "شاء",
       "gloss_ja": null,
@@ -20560,7 +20560,7 @@
     },
     {
       "card_id": "lex:مات-u_1",
-      "surface_diac": "مات",
+      "surface_diac": "ماتَ",
       "surface_bare": "مات",
       "key": "مات",
       "gloss_ja": null,
@@ -20602,7 +20602,7 @@
     },
     {
       "card_id": "lex:نَزَل-i_1",
-      "surface_diac": "نَزَل",
+      "surface_diac": "نَزَلَ",
       "surface_bare": "نزل",
       "key": "نزل",
       "gloss_ja": null,
@@ -20798,7 +20798,7 @@
     },
     {
       "card_id": "lex:لاحَظ_1",
-      "surface_diac": "لاحَظ",
+      "surface_diac": "لاحَظَ",
       "surface_bare": "لاحظ",
       "key": "لاحظ",
       "gloss_ja": null,
@@ -20854,7 +20854,7 @@
     },
     {
       "card_id": "lex:فَهِم-a_1",
-      "surface_diac": "فَهِم",
+      "surface_diac": "فَهِمَ",
       "surface_bare": "فهم",
       "key": "فهم",
       "gloss_ja": null,
@@ -20868,7 +20868,7 @@
     },
     {
       "card_id": "lex:دَلّ-u_1",
-      "surface_diac": "دَلّ",
+      "surface_diac": "دَلَّ",
       "surface_bare": "دل",
       "key": "دل",
       "gloss_ja": null,
@@ -20994,7 +20994,7 @@
     },
     {
       "card_id": "lex:ٱِخْتَلَف_1",
-      "surface_diac": "ٱِخْتَلَف",
+      "surface_diac": "ٱِخْتَلَفَ",
       "surface_bare": "ٱختلف",
       "key": "اختلف",
       "gloss_ja": null,
@@ -21022,7 +21022,7 @@
     },
     {
       "card_id": "lex:حَلّ-i_1",
-      "surface_diac": "حَلّ",
+      "surface_diac": "حَلَّ",
       "surface_bare": "حل",
       "key": "حل",
       "gloss_ja": null,
@@ -21106,7 +21106,7 @@
     },
     {
       "card_id": "lex:ساهَم_1",
-      "surface_diac": "ساهَم",
+      "surface_diac": "ساهَمَ",
       "surface_bare": "ساهم",
       "key": "ساهم",
       "gloss_ja": null,
@@ -21148,7 +21148,7 @@
     },
     {
       "card_id": "lex:صَدَر-u_1",
-      "surface_diac": "صَدَر",
+      "surface_diac": "صَدَرَ",
       "surface_bare": "صدر",
       "key": "صدر",
       "gloss_ja": null,
@@ -21204,7 +21204,7 @@
     },
     {
       "card_id": "lex:صَدَّق_1",
-      "surface_diac": "صَدَّق",
+      "surface_diac": "صَدَّقَ",
       "surface_bare": "صدق",
       "key": "صدق",
       "gloss_ja": null,
@@ -21316,7 +21316,7 @@
     },
     {
       "card_id": "lex:ٱِتَّخَذ_1",
-      "surface_diac": "ٱِتَّخَذ",
+      "surface_diac": "ٱِتَّخَذَ",
       "surface_bare": "ٱتخذ",
       "key": "اتخذ",
       "gloss_ja": null,
@@ -21330,7 +21330,7 @@
     },
     {
       "card_id": "lex:ٱِنْطَلَق_1",
-      "surface_diac": "ٱِنْطَلَق",
+      "surface_diac": "ٱِنْطَلَقَ",
       "surface_bare": "ٱنطلق",
       "key": "انطلق",
       "gloss_ja": null,
@@ -21414,7 +21414,7 @@
     },
     {
       "card_id": "lex:دَرَس-u_1",
-      "surface_diac": "دَرَس",
+      "surface_diac": "دَرَسَ",
       "surface_bare": "درس",
       "key": "درس",
       "gloss_ja": null,
@@ -21456,7 +21456,7 @@
     },
     {
       "card_id": "lex:نَفَّذ_1",
-      "surface_diac": "نَفَّذ",
+      "surface_diac": "نَفَّذَ",
       "surface_bare": "نفذ",
       "key": "نفذ",
       "gloss_ja": null,
@@ -21512,7 +21512,7 @@
     },
     {
       "card_id": "lex:ٱِسْتَهْدَف_1",
-      "surface_diac": "ٱِسْتَهْدَف",
+      "surface_diac": "ٱِسْتَهْدَفَ",
       "surface_bare": "ٱستهدف",
       "key": "استهدف",
       "gloss_ja": null,
@@ -21610,7 +21610,7 @@
     },
     {
       "card_id": "lex:راح-u_1",
-      "surface_diac": "راح",
+      "surface_diac": "راحَ",
       "surface_bare": "راح",
       "key": "راح",
       "gloss_ja": null,
@@ -21652,7 +21652,7 @@
     },
     {
       "card_id": "lex:غَيَّر_1",
-      "surface_diac": "غَيَّر",
+      "surface_diac": "غَيَّرَ",
       "surface_bare": "غير",
       "key": "غير",
       "gloss_ja": null,
@@ -21764,7 +21764,7 @@
     },
     {
       "card_id": "lex:رَجَع-i_1",
-      "surface_diac": "رَجَع",
+      "surface_diac": "رَجَعَ",
       "surface_bare": "رجع",
       "key": "رجع",
       "gloss_ja": null,
@@ -21862,7 +21862,7 @@
     },
     {
       "card_id": "lex:ٱِمْتَلَك_1",
-      "surface_diac": "ٱِمْتَلَك",
+      "surface_diac": "ٱِمْتَلَكَ",
       "surface_bare": "ٱمتلك",
       "key": "امتلك",
       "gloss_ja": null,
@@ -21876,7 +21876,7 @@
     },
     {
       "card_id": "lex:ساد-u_1",
-      "surface_diac": "ساد",
+      "surface_diac": "سادَ",
       "surface_bare": "ساد",
       "key": "ساد",
       "gloss_ja": null,
@@ -21890,7 +21890,7 @@
     },
     {
       "card_id": "lex:حَذَّر_1",
-      "surface_diac": "حَذَّر",
+      "surface_diac": "حَذَّرَ",
       "surface_bare": "حذر",
       "key": "حذر",
       "gloss_ja": null,
@@ -21946,7 +21946,7 @@
     },
     {
       "card_id": "lex:أَشْرَف_1",
-      "surface_diac": "أَشْرَف",
+      "surface_diac": "أَشْرَفَ",
       "surface_bare": "أشرف",
       "key": "اشرف",
       "gloss_ja": null,
@@ -21988,7 +21988,7 @@
     },
     {
       "card_id": "lex:خَصّ-u_1",
-      "surface_diac": "خَصّ",
+      "surface_diac": "خَصَّ",
       "surface_bare": "خص",
       "key": "خص",
       "gloss_ja": null,
@@ -22044,7 +22044,7 @@
     },
     {
       "card_id": "lex:لَفَت-i_1",
-      "surface_diac": "لَفَت",
+      "surface_diac": "لَفَتَ",
       "surface_bare": "لفت",
       "key": "لفت",
       "gloss_ja": null,
@@ -22072,7 +22072,7 @@
     },
     {
       "card_id": "lex:عَكَس-i_1",
-      "surface_diac": "عَكَس",
+      "surface_diac": "عَكَسَ",
       "surface_bare": "عكس",
       "key": "عكس",
       "gloss_ja": null,
@@ -22310,7 +22310,7 @@
     },
     {
       "card_id": "lex:سَقَط-u_1",
-      "surface_diac": "سَقَط",
+      "surface_diac": "سَقَطَ",
       "surface_bare": "سقط",
       "key": "سقط",
       "gloss_ja": null,
@@ -22450,7 +22450,7 @@
     },
     {
       "card_id": "lex:رَبَط-ui_1",
-      "surface_diac": "رَبَط",
+      "surface_diac": "رَبَطَ",
       "surface_bare": "ربط",
       "key": "ربط",
       "gloss_ja": null,
@@ -22478,7 +22478,7 @@
     },
     {
       "card_id": "lex:تَمَتَّع_1",
-      "surface_diac": "تَمَتَّع",
+      "surface_diac": "تَمَتَّعَ",
       "surface_bare": "تمتع",
       "key": "تمتع",
       "gloss_ja": null,
@@ -22548,7 +22548,7 @@
     },
     {
       "card_id": "lex:أَمَّن_1",
-      "surface_diac": "أَمَّن",
+      "surface_diac": "أَمَّنَ",
       "surface_bare": "أمن",
       "key": "امن",
       "gloss_ja": null,
@@ -22646,7 +22646,7 @@
     },
     {
       "card_id": "lex:قَوِي-a_1",
-      "surface_diac": "قَوِي",
+      "surface_diac": "قَوِيَ",
       "surface_bare": "قوي",
       "key": "قوي",
       "gloss_ja": null,
@@ -23024,7 +23024,7 @@
     },
     {
       "card_id": "lex:نات-u_1",
-      "surface_diac": "نات",
+      "surface_diac": "ناتَ",
       "surface_bare": "نات",
       "key": "نات",
       "gloss_ja": null,
@@ -23164,7 +23164,7 @@
     },
     {
       "card_id": "lex:فَتَح-a_1",
-      "surface_diac": "فَتَح",
+      "surface_diac": "فَتَحَ",
       "surface_bare": "فتح",
       "key": "فتح",
       "gloss_ja": null,
@@ -23276,7 +23276,7 @@
     },
     {
       "card_id": "lex:أَدْرَك_1",
-      "surface_diac": "أَدْرَك",
+      "surface_diac": "أَدْرَكَ",
       "surface_bare": "أدرك",
       "key": "ادرك",
       "gloss_ja": null,
@@ -23430,7 +23430,7 @@
     },
     {
       "card_id": "lex:أَخْبَر_1",
-      "surface_diac": "أَخْبَر",
+      "surface_diac": "أَخْبَرَ",
       "surface_bare": "أخبر",
       "key": "اخبر",
       "gloss_ja": null,
@@ -23514,7 +23514,7 @@
     },
     {
       "card_id": "lex:جاز-u_1",
-      "surface_diac": "جاز",
+      "surface_diac": "جازَ",
       "surface_bare": "جاز",
       "key": "جاز",
       "gloss_ja": null,
@@ -23598,7 +23598,7 @@
     },
     {
       "card_id": "lex:وَدّ-a_1",
-      "surface_diac": "وَدّ",
+      "surface_diac": "وَدَّ",
       "surface_bare": "ود",
       "key": "ود",
       "gloss_ja": null,
@@ -23626,7 +23626,7 @@
     },
     {
       "card_id": "lex:أَعَدّ_1",
-      "surface_diac": "أَعَدّ",
+      "surface_diac": "أَعَدَّ",
       "surface_bare": "أعد",
       "key": "اعد",
       "gloss_ja": null,
@@ -23654,7 +23654,7 @@
     },
     {
       "card_id": "lex:أَثْبَت_1",
-      "surface_diac": "أَثْبَت",
+      "surface_diac": "أَثْبَتَ",
       "surface_bare": "أثبت",
       "key": "اثبت",
       "gloss_ja": null,
@@ -23766,7 +23766,7 @@
     },
     {
       "card_id": "lex:طَبَّق_1",
-      "surface_diac": "طَبَّق",
+      "surface_diac": "طَبَّقَ",
       "surface_bare": "طبق",
       "key": "طبق",
       "gloss_ja": null,
@@ -23836,7 +23836,7 @@
     },
     {
       "card_id": "lex:طَرَح-a_1",
-      "surface_diac": "طَرَح",
+      "surface_diac": "طَرَحَ",
       "surface_bare": "طرح",
       "key": "طرح",
       "gloss_ja": null,
@@ -23878,7 +23878,7 @@
     },
     {
       "card_id": "lex:صَرَّح_1",
-      "surface_diac": "صَرَّح",
+      "surface_diac": "صَرَّحَ",
       "surface_bare": "صرح",
       "key": "صرح",
       "gloss_ja": null,
@@ -23990,7 +23990,7 @@
     },
     {
       "card_id": "lex:شَدَّد_1",
-      "surface_diac": "شَدَّد",
+      "surface_diac": "شَدَّدَ",
       "surface_bare": "شدد",
       "key": "شدد",
       "gloss_ja": null,
@@ -24088,7 +24088,7 @@
     },
     {
       "card_id": "lex:غَلَب-i_1",
-      "surface_diac": "غَلَب",
+      "surface_diac": "غَلَبَ",
       "surface_bare": "غلب",
       "key": "غلب",
       "gloss_ja": null,
@@ -24480,7 +24480,7 @@
     },
     {
       "card_id": "lex:ٱِتَّهَم_1",
-      "surface_diac": "ٱِتَّهَم",
+      "surface_diac": "ٱِتَّهَمَ",
       "surface_bare": "ٱتهم",
       "key": "اتهم",
       "gloss_ja": null,
@@ -24634,7 +24634,7 @@
     },
     {
       "card_id": "lex:جَلّ-i_1",
-      "surface_diac": "جَلّ",
+      "surface_diac": "جَلَّ",
       "surface_bare": "جل",
       "key": "جل",
       "gloss_ja": null,
@@ -24676,7 +24676,7 @@
     },
     {
       "card_id": "lex:بَذَل-u_1",
-      "surface_diac": "بَذَل",
+      "surface_diac": "بَذَلَ",
       "surface_bare": "بذل",
       "key": "بذل",
       "gloss_ja": null,
@@ -24816,7 +24816,7 @@
     },
     {
       "card_id": "lex:ٱِهْتَمّ_1",
-      "surface_diac": "ٱِهْتَمّ",
+      "surface_diac": "ٱِهْتَمَّ",
       "surface_bare": "ٱهتم",
       "key": "اهتم",
       "gloss_ja": null,
@@ -24830,7 +24830,7 @@
     },
     {
       "card_id": "lex:دار-u_1",
-      "surface_diac": "دار",
+      "surface_diac": "دارَ",
       "surface_bare": "دار",
       "key": "دار",
       "gloss_ja": null,
@@ -24998,7 +24998,7 @@
     },
     {
       "card_id": "lex:طال-u_1",
-      "surface_diac": "طال",
+      "surface_diac": "طالَ",
       "surface_bare": "طال",
       "key": "طال",
       "gloss_ja": null,
@@ -25236,7 +25236,7 @@
     },
     {
       "card_id": "lex:أَثَّر_1",
-      "surface_diac": "أَثَّر",
+      "surface_diac": "أَثَّرَ",
       "surface_bare": "أثر",
       "key": "اثر",
       "gloss_ja": null,
@@ -25292,7 +25292,7 @@
     },
     {
       "card_id": "lex:تابَع_1",
-      "surface_diac": "تابَع",
+      "surface_diac": "تابَعَ",
       "surface_bare": "تابع",
       "key": "تابع",
       "gloss_ja": null,
@@ -25306,7 +25306,7 @@
     },
     {
       "card_id": "lex:أَشاد_1",
-      "surface_diac": "أَشاد",
+      "surface_diac": "أَشادَ",
       "surface_bare": "أشاد",
       "key": "اشاد",
       "gloss_ja": null,
@@ -25418,7 +25418,7 @@
     },
     {
       "card_id": "lex:كَلَّف_1",
-      "surface_diac": "كَلَّف",
+      "surface_diac": "كَلَّفَ",
       "surface_bare": "كلف",
       "key": "كلف",
       "gloss_ja": null,
@@ -25614,7 +25614,7 @@
     },
     {
       "card_id": "lex:ضَغَط_1",
-      "surface_diac": "ضَغَط",
+      "surface_diac": "ضَغَطَ",
       "surface_bare": "ضغط",
       "key": "ضغط",
       "gloss_ja": null,
@@ -25628,7 +25628,7 @@
     },
     {
       "card_id": "lex:خَصَّص_1",
-      "surface_diac": "خَصَّص",
+      "surface_diac": "خَصَّصَ",
       "surface_bare": "خصص",
       "key": "خصص",
       "gloss_ja": null,
@@ -25782,7 +25782,7 @@
     },
     {
       "card_id": "lex:هَدَّد_1",
-      "surface_diac": "هَدَّد",
+      "surface_diac": "هَدَّدَ",
       "surface_bare": "هدد",
       "key": "هدد",
       "gloss_ja": null,
@@ -25964,7 +25964,7 @@
     },
     {
       "card_id": "lex:أَدار_1",
-      "surface_diac": "أَدار",
+      "surface_diac": "أَدارَ",
       "surface_bare": "أدار",
       "key": "ادار",
       "gloss_ja": null,
@@ -25992,7 +25992,7 @@
     },
     {
       "card_id": "lex:تَطَلَّب_1",
-      "surface_diac": "تَطَلَّب",
+      "surface_diac": "تَطَلَّبَ",
       "surface_bare": "تطلب",
       "key": "تطلب",
       "gloss_ja": null,
@@ -26034,7 +26034,7 @@
     },
     {
       "card_id": "lex:أَعْرَب_1",
-      "surface_diac": "أَعْرَب",
+      "surface_diac": "أَعْرَبَ",
       "surface_bare": "أعرب",
       "key": "اعرب",
       "gloss_ja": null,
@@ -26048,7 +26048,7 @@
     },
     {
       "card_id": "lex:تَقَدَّم_1",
-      "surface_diac": "تَقَدَّم",
+      "surface_diac": "تَقَدَّمَ",
       "surface_bare": "تقدم",
       "key": "تقدم",
       "gloss_ja": null,
@@ -26090,7 +26090,7 @@
     },
     {
       "card_id": "lex:ٱِتَّفَق_1",
-      "surface_diac": "ٱِتَّفَق",
+      "surface_diac": "ٱِتَّفَقَ",
       "surface_bare": "ٱتفق",
       "key": "اتفق",
       "gloss_ja": null,
@@ -26132,7 +26132,7 @@
     },
     {
       "card_id": "lex:مَسّ-a_1",
-      "surface_diac": "مَسّ",
+      "surface_diac": "مَسَّ",
       "surface_bare": "مس",
       "key": "مس",
       "gloss_ja": null,
@@ -26370,7 +26370,7 @@
     },
     {
       "card_id": "lex:فَقَد-i_1",
-      "surface_diac": "فَقَد",
+      "surface_diac": "فَقَدَ",
       "surface_bare": "فقد",
       "key": "فقد",
       "gloss_ja": null,
@@ -26664,7 +26664,7 @@
     },
     {
       "card_id": "lex:تَبَيَّن_1",
-      "surface_diac": "تَبَيَّن",
+      "surface_diac": "تَبَيَّنَ",
       "surface_bare": "تبين",
       "key": "تبين",
       "gloss_ja": null,
@@ -26678,7 +26678,7 @@
     },
     {
       "card_id": "lex:أَهَمّ_1",
-      "surface_diac": "أَهَمّ",
+      "surface_diac": "أَهَمَّ",
       "surface_bare": "أهم",
       "key": "اهم",
       "gloss_ja": null,
@@ -26860,7 +26860,7 @@
     },
     {
       "card_id": "lex:شاهَد_1",
-      "surface_diac": "شاهَد",
+      "surface_diac": "شاهَدَ",
       "surface_bare": "شاهد",
       "key": "شاهد",
       "gloss_ja": null,
@@ -26958,7 +26958,7 @@
     },
     {
       "card_id": "lex:رَحَّب_1",
-      "surface_diac": "رَحَّب",
+      "surface_diac": "رَحَّبَ",
       "surface_bare": "رحب",
       "key": "رحب",
       "gloss_ja": null,
@@ -27014,7 +27014,7 @@
     },
     {
       "card_id": "lex:رَصَد-ua_1",
-      "surface_diac": "رَصَد",
+      "surface_diac": "رَصَدَ",
       "surface_bare": "رصد",
       "key": "رصد",
       "gloss_ja": null,
@@ -27028,7 +27028,7 @@
     },
     {
       "card_id": "lex:حَظِي-a_1",
-      "surface_diac": "حَظِي",
+      "surface_diac": "حَظِيَ",
       "surface_bare": "حظي",
       "key": "حظي",
       "gloss_ja": null,
@@ -27112,7 +27112,7 @@
     },
     {
       "card_id": "lex:ٱِعْتَرَف_1",
-      "surface_diac": "ٱِعْتَرَف",
+      "surface_diac": "ٱِعْتَرَفَ",
       "surface_bare": "ٱعترف",
       "key": "اعترف",
       "gloss_ja": null,
@@ -27126,7 +27126,7 @@
     },
     {
       "card_id": "lex:ٱِسْتَفاد_1",
-      "surface_diac": "ٱِسْتَفاد",
+      "surface_diac": "ٱِسْتَفادَ",
       "surface_bare": "ٱستفاد",
       "key": "استفاد",
       "gloss_ja": null,
@@ -27154,7 +27154,7 @@
     },
     {
       "card_id": "lex:كَلَّم_1",
-      "surface_diac": "كَلَّم",
+      "surface_diac": "كَلَّمَ",
       "surface_bare": "كلم",
       "key": "كلم",
       "gloss_ja": null,
@@ -27238,7 +27238,7 @@
     },
     {
       "card_id": "lex:شَنّ-u_1",
-      "surface_diac": "شَنّ",
+      "surface_diac": "شَنَّ",
       "surface_bare": "شن",
       "key": "شن",
       "gloss_ja": null,
@@ -27294,7 +27294,7 @@
     },
     {
       "card_id": "lex:دان-i_1",
-      "surface_diac": "دان",
+      "surface_diac": "دانَ",
       "surface_bare": "دان",
       "key": "دان",
       "gloss_ja": null,
@@ -27336,7 +27336,7 @@
     },
     {
       "card_id": "lex:ٱِكْتَشَف_1",
-      "surface_diac": "ٱِكْتَشَف",
+      "surface_diac": "ٱِكْتَشَفَ",
       "surface_bare": "ٱكتشف",
       "key": "اكتشف",
       "gloss_ja": null,
@@ -27434,7 +27434,7 @@
     },
     {
       "card_id": "lex:ناقَش_1",
-      "surface_diac": "ناقَش",
+      "surface_diac": "ناقَشَ",
       "surface_bare": "ناقش",
       "key": "ناقش",
       "gloss_ja": null,
@@ -27476,7 +27476,7 @@
     },
     {
       "card_id": "lex:ٱِجْتَمَع_1",
-      "surface_diac": "ٱِجْتَمَع",
+      "surface_diac": "ٱِجْتَمَعَ",
       "surface_bare": "ٱجتمع",
       "key": "اجتمع",
       "gloss_ja": null,
@@ -27532,7 +27532,7 @@
     },
     {
       "card_id": "lex:وَلَد-i_1",
-      "surface_diac": "وَلَد",
+      "surface_diac": "وَلَدَ",
       "surface_bare": "ولد",
       "key": "ولد",
       "gloss_ja": null,
@@ -27672,7 +27672,7 @@
     },
     {
       "card_id": "lex:أَطْلَع_1",
-      "surface_diac": "أَطْلَع",
+      "surface_diac": "أَطْلَعَ",
       "surface_bare": "أطلع",
       "key": "اطلع",
       "gloss_ja": null,
@@ -27980,7 +27980,7 @@
     },
     {
       "card_id": "lex:أَمَل-a_1",
-      "surface_diac": "أَمَل",
+      "surface_diac": "أَمَلَ",
       "surface_bare": "أمل",
       "key": "امل",
       "gloss_ja": null,
@@ -28022,7 +28022,7 @@
     },
     {
       "card_id": "lex:نال-a_1",
-      "surface_diac": "نال",
+      "surface_diac": "نالَ",
       "surface_bare": "نال",
       "key": "نال",
       "gloss_ja": null,
@@ -28148,7 +28148,7 @@
     },
     {
       "card_id": "lex:أَنْتَج_1",
-      "surface_diac": "أَنْتَج",
+      "surface_diac": "أَنْتَجَ",
       "surface_bare": "أنتج",
       "key": "انتج",
       "gloss_ja": null,
@@ -28442,7 +28442,7 @@
     },
     {
       "card_id": "lex:ٱِسْتَحَقّ_1",
-      "surface_diac": "ٱِسْتَحَقّ",
+      "surface_diac": "ٱِسْتَحَقَّ",
       "surface_bare": "ٱستحق",
       "key": "استحق",
       "gloss_ja": null,
@@ -28470,7 +28470,7 @@
     },
     {
       "card_id": "lex:بَدَر-u_1",
-      "surface_diac": "بَدَر",
+      "surface_diac": "بَدَرَ",
       "surface_bare": "بدر",
       "key": "بدر",
       "gloss_ja": null,
@@ -28540,7 +28540,7 @@
     },
     {
       "card_id": "lex:قَصَد-i_1",
-      "surface_diac": "قَصَد",
+      "surface_diac": "قَصَدَ",
       "surface_bare": "قصد",
       "key": "قصد",
       "gloss_ja": null,
@@ -28764,7 +28764,7 @@
     },
     {
       "card_id": "lex:فاق-u_1",
-      "surface_diac": "فاق",
+      "surface_diac": "فاقَ",
       "surface_bare": "فاق",
       "key": "فاق",
       "gloss_ja": null,
@@ -28792,7 +28792,7 @@
     },
     {
       "card_id": "lex:بَسّ-u_1",
-      "surface_diac": "بَسّ",
+      "surface_diac": "بَسَّ",
       "surface_bare": "بس",
       "key": "بس",
       "gloss_ja": null,
@@ -28862,7 +28862,7 @@
     },
     {
       "card_id": "lex:أَدان_1",
-      "surface_diac": "أَدان",
+      "surface_diac": "أَدانَ",
       "surface_bare": "أدان",
       "key": "ادان",
       "gloss_ja": null,
@@ -28960,7 +28960,7 @@
     },
     {
       "card_id": "lex:خَسِر-a_1",
-      "surface_diac": "خَسِر",
+      "surface_diac": "خَسِرَ",
       "surface_bare": "خسر",
       "key": "خسر",
       "gloss_ja": null,
@@ -29142,7 +29142,7 @@
     },
     {
       "card_id": "lex:أَمَر-u_1",
-      "surface_diac": "أَمَر",
+      "surface_diac": "أَمَرَ",
       "surface_bare": "أمر",
       "key": "امر",
       "gloss_ja": null,
@@ -29212,7 +29212,7 @@
     },
     {
       "card_id": "lex:فَكَّر_1",
-      "surface_diac": "فَكَّر",
+      "surface_diac": "فَكَّرَ",
       "surface_bare": "فكر",
       "key": "فكر",
       "gloss_ja": null,
@@ -29254,7 +29254,7 @@
     },
     {
       "card_id": "lex:قاتَل_1",
-      "surface_diac": "قاتَل",
+      "surface_diac": "قاتَلَ",
       "surface_bare": "قاتل",
       "key": "قاتل",
       "gloss_ja": null,
@@ -29268,7 +29268,7 @@
     },
     {
       "card_id": "lex:أَكْمَل_1",
-      "surface_diac": "أَكْمَل",
+      "surface_diac": "أَكْمَلَ",
       "surface_bare": "أكمل",
       "key": "اكمل",
       "gloss_ja": null,
@@ -29352,7 +29352,7 @@
     },
     {
       "card_id": "lex:خَضَع-a_1",
-      "surface_diac": "خَضَع",
+      "surface_diac": "خَضَعَ",
       "surface_bare": "خضع",
       "key": "خضع",
       "gloss_ja": null,
@@ -29534,7 +29534,7 @@
     },
     {
       "card_id": "lex:ٱِضْطَرّ_1",
-      "surface_diac": "ٱِضْطَرّ",
+      "surface_diac": "ٱِضْطَرَّ",
       "surface_bare": "ٱضطر",
       "key": "اضطر",
       "gloss_ja": null,
@@ -29674,7 +29674,7 @@
     },
     {
       "card_id": "lex:حَذَف-i_1",
-      "surface_diac": "حَذَف",
+      "surface_diac": "حَذَفَ",
       "surface_bare": "حذف",
       "key": "حذف",
       "gloss_ja": null,
@@ -29758,7 +29758,7 @@
     },
     {
       "card_id": "lex:ٱِسْتَراح_1",
-      "surface_diac": "ٱِسْتَراح",
+      "surface_diac": "ٱِسْتَراحَ",
       "surface_bare": "ٱستراح",
       "key": "استراح",
       "gloss_ja": null,
@@ -29800,7 +29800,7 @@
     },
     {
       "card_id": "lex:خاض-u_1",
-      "surface_diac": "خاض",
+      "surface_diac": "خاضَ",
       "surface_bare": "خاض",
       "key": "خاض",
       "gloss_ja": null,
@@ -29814,7 +29814,7 @@
     },
     {
       "card_id": "lex:ٱِحْتَلّ_1",
-      "surface_diac": "ٱِحْتَلّ",
+      "surface_diac": "ٱِحْتَلَّ",
       "surface_bare": "ٱحتل",
       "key": "احتل",
       "gloss_ja": null,
@@ -29884,7 +29884,7 @@
     },
     {
       "card_id": "lex:غادَر_1",
-      "surface_diac": "غادَر",
+      "surface_diac": "غادَرَ",
       "surface_bare": "غادر",
       "key": "غادر",
       "gloss_ja": null,
@@ -29996,7 +29996,7 @@
     },
     {
       "card_id": "lex:رَكَّز_1",
-      "surface_diac": "رَكَّز",
+      "surface_diac": "رَكَّزَ",
       "surface_bare": "ركز",
       "key": "ركز",
       "gloss_ja": null,
@@ -30094,7 +30094,7 @@
     },
     {
       "card_id": "lex:نَصَح-a_1",
-      "surface_diac": "نَصَح",
+      "surface_diac": "نَصَحَ",
       "surface_bare": "نصح",
       "key": "نصح",
       "gloss_ja": null,
@@ -30234,7 +30234,7 @@
     },
     {
       "card_id": "lex:أَسْفَر_1",
-      "surface_diac": "أَسْفَر",
+      "surface_diac": "أَسْفَرَ",
       "surface_bare": "أسفر",
       "key": "اسفر",
       "gloss_ja": null,
@@ -30332,7 +30332,7 @@
     },
     {
       "card_id": "lex:ٱِمْتَدّ_1",
-      "surface_diac": "ٱِمْتَدّ",
+      "surface_diac": "ٱِمْتَدَّ",
       "surface_bare": "ٱمتد",
       "key": "امتد",
       "gloss_ja": null,
@@ -30388,7 +30388,7 @@
     },
     {
       "card_id": "lex:ٱِفْتَتَح_1",
-      "surface_diac": "ٱِفْتَتَح",
+      "surface_diac": "ٱِفْتَتَحَ",
       "surface_bare": "ٱفتتح",
       "key": "افتتح",
       "gloss_ja": null,
@@ -30556,7 +30556,7 @@
     },
     {
       "card_id": "lex:سَيْطَر_1",
-      "surface_diac": "سَيْطَر",
+      "surface_diac": "سَيْطَرَ",
       "surface_bare": "سيطر",
       "key": "سيطر",
       "gloss_ja": null,
@@ -30598,7 +30598,7 @@
     },
     {
       "card_id": "lex:مَوَّل_1",
-      "surface_diac": "مَوَّل",
+      "surface_diac": "مَوَّلَ",
       "surface_bare": "مول",
       "key": "مول",
       "gloss_ja": null,
@@ -30640,7 +30640,7 @@
     },
     {
       "card_id": "lex:تَمَثَّل_1",
-      "surface_diac": "تَمَثَّل",
+      "surface_diac": "تَمَثَّلَ",
       "surface_bare": "تمثل",
       "key": "تمثل",
       "gloss_ja": null,
@@ -30724,7 +30724,7 @@
     },
     {
       "card_id": "lex:ٱِزْداد_1",
-      "surface_diac": "ٱِزْداد",
+      "surface_diac": "ٱِزْدادَ",
       "surface_bare": "ٱزداد",
       "key": "ازداد",
       "gloss_ja": null,
@@ -30766,7 +30766,7 @@
     },
     {
       "card_id": "lex:بَيَّن_1",
-      "surface_diac": "بَيَّن",
+      "surface_diac": "بَيَّنَ",
       "surface_bare": "بين",
       "key": "بين",
       "gloss_ja": null,
@@ -30822,7 +30822,7 @@
     },
     {
       "card_id": "lex:صَنَع-a_1",
-      "surface_diac": "صَنَع",
+      "surface_diac": "صَنَعَ",
       "surface_bare": "صنع",
       "key": "صنع",
       "gloss_ja": null,
@@ -30920,7 +30920,7 @@
     },
     {
       "card_id": "lex:عَفَش-i_1",
-      "surface_diac": "عَفَش",
+      "surface_diac": "عَفَشَ",
       "surface_bare": "عفش",
       "key": "عفش",
       "gloss_ja": null,
@@ -30976,7 +30976,7 @@
     },
     {
       "card_id": "lex:رابَط_1",
-      "surface_diac": "رابَط",
+      "surface_diac": "رابَطَ",
       "surface_bare": "رابط",
       "key": "رابط",
       "gloss_ja": null,
@@ -31060,7 +31060,7 @@
     },
     {
       "card_id": "lex:دام_1",
-      "surface_diac": "دام",
+      "surface_diac": "دامَ",
       "surface_bare": "دام",
       "key": "دام",
       "gloss_ja": null,
@@ -31074,7 +31074,7 @@
     },
     {
       "card_id": "lex:أَدّ-ui_1",
-      "surface_diac": "أَدّ",
+      "surface_diac": "أَدَّ",
       "surface_bare": "أد",
       "key": "اد",
       "gloss_ja": null,
@@ -31088,7 +31088,7 @@
     },
     {
       "card_id": "lex:خَدَم-iu_1",
-      "surface_diac": "خَدَم",
+      "surface_diac": "خَدَمَ",
       "surface_bare": "خدم",
       "key": "خدم",
       "gloss_ja": null,
@@ -31102,7 +31102,7 @@
     },
     {
       "card_id": "lex:عَلَّق_1",
-      "surface_diac": "عَلَّق",
+      "surface_diac": "عَلَّقَ",
       "surface_bare": "علق",
       "key": "علق",
       "gloss_ja": null,
@@ -31116,7 +31116,7 @@
     },
     {
       "card_id": "lex:هَمَس-i_1",
-      "surface_diac": "هَمَس",
+      "surface_diac": "هَمَسَ",
       "surface_bare": "همس",
       "key": "همس",
       "gloss_ja": null,
@@ -31130,7 +31130,7 @@
     },
     {
       "card_id": "lex:شَدّ-iu_1",
-      "surface_diac": "شَدّ",
+      "surface_diac": "شَدَّ",
       "surface_bare": "شد",
       "key": "شد",
       "gloss_ja": null,
@@ -31158,7 +31158,7 @@
     },
     {
       "card_id": "lex:تَكَلَّم_1",
-      "surface_diac": "تَكَلَّم",
+      "surface_diac": "تَكَلَّمَ",
       "surface_bare": "تكلم",
       "key": "تكلم",
       "gloss_ja": null,
@@ -31200,7 +31200,7 @@
     },
     {
       "card_id": "lex:خَشِي-a_1",
-      "surface_diac": "خَشِي",
+      "surface_diac": "خَشِيَ",
       "surface_bare": "خشي",
       "key": "خشي",
       "gloss_ja": null,
@@ -31228,7 +31228,7 @@
     },
     {
       "card_id": "lex:مَيَّز_1",
-      "surface_diac": "مَيَّز",
+      "surface_diac": "مَيَّزَ",
       "surface_bare": "ميز",
       "key": "ميز",
       "gloss_ja": null,
@@ -31270,7 +31270,7 @@
     },
     {
       "card_id": "lex:كاد-a_1",
-      "surface_diac": "كاد",
+      "surface_diac": "كادَ",
       "surface_bare": "كاد",
       "key": "كاد",
       "gloss_ja": null,
@@ -31312,7 +31312,7 @@
     },
     {
       "card_id": "lex:تَكَوَّن_1",
-      "surface_diac": "تَكَوَّن",
+      "surface_diac": "تَكَوَّنَ",
       "surface_bare": "تكون",
       "key": "تكون",
       "gloss_ja": null,
@@ -31326,7 +31326,7 @@
     },
     {
       "card_id": "lex:وَكَس-i_1",
-      "surface_diac": "وَكَس",
+      "surface_diac": "وَكَسَ",
       "surface_bare": "وكس",
       "key": "وكس",
       "gloss_ja": null,
@@ -31578,7 +31578,7 @@
     },
     {
       "card_id": "lex:ٱِنْتَشَر_1",
-      "surface_diac": "ٱِنْتَشَر",
+      "surface_diac": "ٱِنْتَشَرَ",
       "surface_bare": "ٱنتشر",
       "key": "انتشر",
       "gloss_ja": null,
@@ -31676,7 +31676,7 @@
     },
     {
       "card_id": "lex:رَحِم-a_1",
-      "surface_diac": "رَحِم",
+      "surface_diac": "رَحِمَ",
       "surface_bare": "رحم",
       "key": "رحم",
       "gloss_ja": null,
@@ -31914,7 +31914,7 @@
     },
     {
       "card_id": "lex:ضَرَب_1",
-      "surface_diac": "ضَرَب",
+      "surface_diac": "ضَرَبَ",
       "surface_bare": "ضرب",
       "key": "ضرب",
       "gloss_ja": null,
@@ -32040,7 +32040,7 @@
     },
     {
       "card_id": "lex:بَعَث-a_1",
-      "surface_diac": "بَعَث",
+      "surface_diac": "بَعَثَ",
       "surface_bare": "بعث",
       "key": "بعث",
       "gloss_ja": null,
@@ -32292,7 +32292,7 @@
     },
     {
       "card_id": "lex:حَجَز-ui_1",
-      "surface_diac": "حَجَز",
+      "surface_diac": "حَجَزَ",
       "surface_bare": "حجز",
       "key": "حجز",
       "gloss_ja": null,
@@ -32320,7 +32320,7 @@
     },
     {
       "card_id": "lex:حان-i_1",
-      "surface_diac": "حان",
+      "surface_diac": "حانَ",
       "surface_bare": "حان",
       "key": "حان",
       "gloss_ja": null,
@@ -32348,7 +32348,7 @@
     },
     {
       "card_id": "lex:جَلَس-i_1",
-      "surface_diac": "جَلَس",
+      "surface_diac": "جَلَسَ",
       "surface_bare": "جلس",
       "key": "جلس",
       "gloss_ja": null,
@@ -32446,7 +32446,7 @@
     },
     {
       "card_id": "lex:ٱِحْتَفَل_1",
-      "surface_diac": "ٱِحْتَفَل",
+      "surface_diac": "ٱِحْتَفَلَ",
       "surface_bare": "ٱحتفل",
       "key": "احتفل",
       "gloss_ja": null,
@@ -32488,7 +32488,7 @@
     },
     {
       "card_id": "lex:تَمَكَّن_1",
-      "surface_diac": "تَمَكَّن",
+      "surface_diac": "تَمَكَّنَ",
       "surface_bare": "تمكن",
       "key": "تمكن",
       "gloss_ja": null,
@@ -32572,7 +32572,7 @@
     },
     {
       "card_id": "lex:عَزَّز_1",
-      "surface_diac": "عَزَّز",
+      "surface_diac": "عَزَّزَ",
       "surface_bare": "عزز",
       "key": "عزز",
       "gloss_ja": null,
@@ -32782,7 +32782,7 @@
     },
     {
       "card_id": "lex:أَحال_1",
-      "surface_diac": "أَحال",
+      "surface_diac": "أَحالَ",
       "surface_bare": "أحال",
       "key": "احال",
       "gloss_ja": null,
@@ -32824,7 +32824,7 @@
     },
     {
       "card_id": "lex:سَبَّب_1",
-      "surface_diac": "سَبَّب",
+      "surface_diac": "سَبَّبَ",
       "surface_bare": "سبب",
       "key": "سبب",
       "gloss_ja": null,
@@ -32866,7 +32866,7 @@
     },
     {
       "card_id": "lex:لَجَأ-a_1",
-      "surface_diac": "لَجَأ",
+      "surface_diac": "لَجَأَ",
       "surface_bare": "لجأ",
       "key": "لجا",
       "gloss_ja": null,
@@ -32950,7 +32950,7 @@
     },
     {
       "card_id": "lex:عَثَر-u_1",
-      "surface_diac": "عَثَر",
+      "surface_diac": "عَثَرَ",
       "surface_bare": "عثر",
       "key": "عثر",
       "gloss_ja": null,
@@ -32992,7 +32992,7 @@
     },
     {
       "card_id": "lex:لَقِي-a_1",
-      "surface_diac": "لَقِي",
+      "surface_diac": "لَقِيَ",
       "surface_bare": "لقي",
       "key": "لقي",
       "gloss_ja": null,
@@ -33090,7 +33090,7 @@
     },
     {
       "card_id": "lex:تَعامَل_1",
-      "surface_diac": "تَعامَل",
+      "surface_diac": "تَعامَلَ",
       "surface_bare": "تعامل",
       "key": "تعامل",
       "gloss_ja": null,
@@ -33146,7 +33146,7 @@
     },
     {
       "card_id": "lex:ظَهَر-a_1",
-      "surface_diac": "ظَهَر",
+      "surface_diac": "ظَهَرَ",
       "surface_bare": "ظهر",
       "key": "ظهر",
       "gloss_ja": null,
@@ -33244,7 +33244,7 @@
     },
     {
       "card_id": "lex:رَقِي-a_1",
-      "surface_diac": "رَقِي",
+      "surface_diac": "رَقِيَ",
       "surface_bare": "رقي",
       "key": "رقي",
       "gloss_ja": null,
@@ -33300,7 +33300,7 @@
     },
     {
       "card_id": "lex:رافَق_1",
-      "surface_diac": "رافَق",
+      "surface_diac": "رافَقَ",
       "surface_bare": "رافق",
       "key": "رافق",
       "gloss_ja": null,
@@ -33328,7 +33328,7 @@
     },
     {
       "card_id": "lex:عَوَّض_1",
-      "surface_diac": "عَوَّض",
+      "surface_diac": "عَوَّضَ",
       "surface_bare": "عوض",
       "key": "عوض",
       "gloss_ja": null,
@@ -33370,7 +33370,7 @@
     },
     {
       "card_id": "lex:ٱِنْضَمّ_1",
-      "surface_diac": "ٱِنْضَمّ",
+      "surface_diac": "ٱِنْضَمَّ",
       "surface_bare": "ٱنضم",
       "key": "انضم",
       "gloss_ja": null,
@@ -33748,7 +33748,7 @@
     },
     {
       "card_id": "lex:حافَظ_1",
-      "surface_diac": "حافَظ",
+      "surface_diac": "حافَظَ",
       "surface_bare": "حافظ",
       "key": "حافظ",
       "gloss_ja": null,
@@ -33790,7 +33790,7 @@
     },
     {
       "card_id": "lex:ٱِسْتَعْمَل_1",
-      "surface_diac": "ٱِسْتَعْمَل",
+      "surface_diac": "ٱِسْتَعْمَلَ",
       "surface_bare": "ٱستعمل",
       "key": "استعمل",
       "gloss_ja": null,
@@ -33902,7 +33902,7 @@
     },
     {
       "card_id": "lex:أَغْلَق_1",
-      "surface_diac": "أَغْلَق",
+      "surface_diac": "أَغْلَقَ",
       "surface_bare": "أغلق",
       "key": "اغلق",
       "gloss_ja": null,
@@ -34028,7 +34028,7 @@
     },
     {
       "card_id": "lex:صَحّ-i_1",
-      "surface_diac": "صَحّ",
+      "surface_diac": "صَحَّ",
       "surface_bare": "صح",
       "key": "صح",
       "gloss_ja": null,
@@ -34042,7 +34042,7 @@
     },
     {
       "card_id": "lex:مَرْحَب_1",
-      "surface_diac": "مَرْحَب",
+      "surface_diac": "مَرْحَبَ",
       "surface_bare": "مرحب",
       "key": "مرحب",
       "gloss_ja": null,
@@ -34154,7 +34154,7 @@
     },
     {
       "card_id": "lex:ٱِرْتَكَب_1",
-      "surface_diac": "ٱِرْتَكَب",
+      "surface_diac": "ٱِرْتَكَبَ",
       "surface_bare": "ٱرتكب",
       "key": "ارتكب",
       "gloss_ja": null,
@@ -34266,7 +34266,7 @@
     },
     {
       "card_id": "lex:غاب-i_1",
-      "surface_diac": "غاب",
+      "surface_diac": "غابَ",
       "surface_bare": "غاب",
       "key": "غاب",
       "gloss_ja": null,
@@ -34336,7 +34336,7 @@
     },
     {
       "card_id": "lex:أَسام_1",
-      "surface_diac": "أَسام",
+      "surface_diac": "أَسامَ",
       "surface_bare": "أسام",
       "key": "اسام",
       "gloss_ja": null,
@@ -34350,7 +34350,7 @@
     },
     {
       "card_id": "lex:دافَع_1",
-      "surface_diac": "دافَع",
+      "surface_diac": "دافَعَ",
       "surface_bare": "دافع",
       "key": "دافع",
       "gloss_ja": null,
@@ -34434,7 +34434,7 @@
     },
     {
       "card_id": "lex:كَرَّم_1",
-      "surface_diac": "كَرَّم",
+      "surface_diac": "كَرَّمَ",
       "surface_bare": "كرم",
       "key": "كرم",
       "gloss_ja": null,
@@ -34476,7 +34476,7 @@
     },
     {
       "card_id": "lex:وَعَد-i_1",
-      "surface_diac": "وَعَد",
+      "surface_diac": "وَعَدَ",
       "surface_bare": "وعد",
       "key": "وعد",
       "gloss_ja": null,
@@ -34532,7 +34532,7 @@
     },
     {
       "card_id": "lex:ٱِرْتَبَط_1",
-      "surface_diac": "ٱِرْتَبَط",
+      "surface_diac": "ٱِرْتَبَطَ",
       "surface_bare": "ٱرتبط",
       "key": "ارتبط",
       "gloss_ja": null,
@@ -34588,7 +34588,7 @@
     },
     {
       "card_id": "lex:تَحَقَّق_1",
-      "surface_diac": "تَحَقَّق",
+      "surface_diac": "تَحَقَّقَ",
       "surface_bare": "تحقق",
       "key": "تحقق",
       "gloss_ja": null,
@@ -34658,7 +34658,7 @@
     },
     {
       "card_id": "lex:قارَب_1",
-      "surface_diac": "قارَب",
+      "surface_diac": "قارَبَ",
       "surface_bare": "قارب",
       "key": "قارب",
       "gloss_ja": null,
@@ -34826,7 +34826,7 @@
     },
     {
       "card_id": "lex:ٱِعْتَقَل_1",
-      "surface_diac": "ٱِعْتَقَل",
+      "surface_diac": "ٱِعْتَقَلَ",
       "surface_bare": "ٱعتقل",
       "key": "اعتقل",
       "gloss_ja": null,
@@ -34924,7 +34924,7 @@
     },
     {
       "card_id": "lex:أَشْبَه_1",
-      "surface_diac": "أَشْبَه",
+      "surface_diac": "أَشْبَهَ",
       "surface_bare": "أشبه",
       "key": "اشبه",
       "gloss_ja": null,
@@ -35204,7 +35204,7 @@
     },
     {
       "card_id": "lex:تَصَوَّر_1",
-      "surface_diac": "تَصَوَّر",
+      "surface_diac": "تَصَوَّرَ",
       "surface_bare": "تصور",
       "key": "تصور",
       "gloss_ja": null,
@@ -35498,7 +35498,7 @@
     },
     {
       "card_id": "lex:أَوْقَف_1",
-      "surface_diac": "أَوْقَف",
+      "surface_diac": "أَوْقَفَ",
       "surface_bare": "أوقف",
       "key": "اوقف",
       "gloss_ja": null,
@@ -35526,7 +35526,7 @@
     },
     {
       "card_id": "lex:أَشْحَن_1",
-      "surface_diac": "أَشْحَن",
+      "surface_diac": "أَشْحَنَ",
       "surface_bare": "أشحن",
       "key": "اشحن",
       "gloss_ja": null,
@@ -35540,7 +35540,7 @@
     },
     {
       "card_id": "lex:تَعَلَّم_1",
-      "surface_diac": "تَعَلَّم",
+      "surface_diac": "تَعَلَّمَ",
       "surface_bare": "تعلم",
       "key": "تعلم",
       "gloss_ja": null,
@@ -35610,7 +35610,7 @@
     },
     {
       "card_id": "lex:تَغَيَّر_1",
-      "surface_diac": "تَغَيَّر",
+      "surface_diac": "تَغَيَّرَ",
       "surface_bare": "تغير",
       "key": "تغير",
       "gloss_ja": null,
@@ -35666,7 +35666,7 @@
     },
     {
       "card_id": "lex:ٱِسْتَعَدّ_1",
-      "surface_diac": "ٱِسْتَعَدّ",
+      "surface_diac": "ٱِسْتَعَدَّ",
       "surface_bare": "ٱستعد",
       "key": "استعد",
       "gloss_ja": null,
@@ -35680,7 +35680,7 @@
     },
     {
       "card_id": "lex:نَقَر-u_1",
-      "surface_diac": "نَقَر",
+      "surface_diac": "نَقَرَ",
       "surface_bare": "نقر",
       "key": "نقر",
       "gloss_ja": null,
@@ -35792,7 +35792,7 @@
     },
     {
       "card_id": "lex:نَصّ-u_1",
-      "surface_diac": "نَصّ",
+      "surface_diac": "نَصَّ",
       "surface_bare": "نص",
       "key": "نص",
       "gloss_ja": null,
@@ -36016,7 +36016,7 @@
     },
     {
       "card_id": "lex:باع-i_1",
-      "surface_diac": "باع",
+      "surface_diac": "باعَ",
       "surface_bare": "باع",
       "key": "باع",
       "gloss_ja": null,
@@ -36058,7 +36058,7 @@
     },
     {
       "card_id": "lex:ٱِتَّجَه_1",
-      "surface_diac": "ٱِتَّجَه",
+      "surface_diac": "ٱِتَّجَهَ",
       "surface_bare": "ٱتجه",
       "key": "اتجه",
       "gloss_ja": null,
@@ -36128,7 +36128,7 @@
     },
     {
       "card_id": "lex:أَحاط_1",
-      "surface_diac": "أَحاط",
+      "surface_diac": "أَحاطَ",
       "surface_bare": "أحاط",
       "key": "احاط",
       "gloss_ja": null,
@@ -36226,7 +36226,7 @@
     },
     {
       "card_id": "lex:تَأَخَّر_1",
-      "surface_diac": "تَأَخَّر",
+      "surface_diac": "تَأَخَّرَ",
       "surface_bare": "تأخر",
       "key": "تاخر",
       "gloss_ja": null,
@@ -36268,7 +36268,7 @@
     },
     {
       "card_id": "lex:سَكَّن_1",
-      "surface_diac": "سَكَّن",
+      "surface_diac": "سَكَّنَ",
       "surface_bare": "سكن",
       "key": "سكن",
       "gloss_ja": null,
@@ -36282,7 +36282,7 @@
     },
     {
       "card_id": "lex:ٱِقْتَرَح_1",
-      "surface_diac": "ٱِقْتَرَح",
+      "surface_diac": "ٱِقْتَرَحَ",
       "surface_bare": "ٱقترح",
       "key": "اقترح",
       "gloss_ja": null,
@@ -36380,7 +36380,7 @@
     },
     {
       "card_id": "lex:لَزِم-a_1",
-      "surface_diac": "لَزِم",
+      "surface_diac": "لَزِمَ",
       "surface_bare": "لزم",
       "key": "لزم",
       "gloss_ja": null,
@@ -36506,7 +36506,7 @@
     },
     {
       "card_id": "lex:دَمَّر_1",
-      "surface_diac": "دَمَّر",
+      "surface_diac": "دَمَّرَ",
       "surface_bare": "دمر",
       "key": "دمر",
       "gloss_ja": null,
@@ -36534,7 +36534,7 @@
     },
     {
       "card_id": "lex:أَخْرَج_1",
-      "surface_diac": "أَخْرَج",
+      "surface_diac": "أَخْرَجَ",
       "surface_bare": "أخرج",
       "key": "اخرج",
       "gloss_ja": null,
@@ -36674,7 +36674,7 @@
     },
     {
       "card_id": "lex:تَوَفَّر_1",
-      "surface_diac": "تَوَفَّر",
+      "surface_diac": "تَوَفَّرَ",
       "surface_bare": "توفر",
       "key": "توفر",
       "gloss_ja": null,
@@ -36716,7 +36716,7 @@
     },
     {
       "card_id": "lex:خَتَم-i_1",
-      "surface_diac": "خَتَم",
+      "surface_diac": "خَتَمَ",
       "surface_bare": "ختم",
       "key": "ختم",
       "gloss_ja": null,
@@ -36744,7 +36744,7 @@
     },
     {
       "card_id": "lex:تَوَجَّه_1",
-      "surface_diac": "تَوَجَّه",
+      "surface_diac": "تَوَجَّهَ",
       "surface_bare": "توجه",
       "key": "توجه",
       "gloss_ja": null,
@@ -36814,7 +36814,7 @@
     },
     {
       "card_id": "lex:عارَض_1",
-      "surface_diac": "عارَض",
+      "surface_diac": "عارَضَ",
       "surface_bare": "عارض",
       "key": "عارض",
       "gloss_ja": null,
@@ -36982,7 +36982,7 @@
     },
     {
       "card_id": "lex:قَطَع-a_1",
-      "surface_diac": "قَطَع",
+      "surface_diac": "قَطَعَ",
       "surface_bare": "قطع",
       "key": "قطع",
       "gloss_ja": null,
@@ -37178,7 +37178,7 @@
     },
     {
       "card_id": "lex:تَناسَب_1",
-      "surface_diac": "تَناسَب",
+      "surface_diac": "تَناسَبَ",
       "surface_bare": "تناسب",
       "key": "تناسب",
       "gloss_ja": null,
@@ -37290,7 +37290,7 @@
     },
     {
       "card_id": "lex:تَراوَح_1",
-      "surface_diac": "تَراوَح",
+      "surface_diac": "تَراوَحَ",
       "surface_bare": "تراوح",
       "key": "تراوح",
       "gloss_ja": null,
@@ -37486,7 +37486,7 @@
     },
     {
       "card_id": "lex:تَأَثَّر_1",
-      "surface_diac": "تَأَثَّر",
+      "surface_diac": "تَأَثَّرَ",
       "surface_bare": "تأثر",
       "key": "تاثر",
       "gloss_ja": null,
@@ -37598,7 +37598,7 @@
     },
     {
       "card_id": "lex:عالَج_1",
-      "surface_diac": "عالَج",
+      "surface_diac": "عالَجَ",
       "surface_bare": "عالج",
       "key": "عالج",
       "gloss_ja": null,
@@ -37640,7 +37640,7 @@
     },
     {
       "card_id": "lex:ٱِلْتَزَم_1",
-      "surface_diac": "ٱِلْتَزَم",
+      "surface_diac": "ٱِلْتَزَمَ",
       "surface_bare": "ٱلتزم",
       "key": "التزم",
       "gloss_ja": null,
@@ -37696,7 +37696,7 @@
     },
     {
       "card_id": "lex:فاجَأ_1",
-      "surface_diac": "فاجَأ",
+      "surface_diac": "فاجَأَ",
       "surface_bare": "فاجأ",
       "key": "فاجا",
       "gloss_ja": null,
@@ -37850,7 +37850,7 @@
     },
     {
       "card_id": "lex:ٱِنْخَفَض_1",
-      "surface_diac": "ٱِنْخَفَض",
+      "surface_diac": "ٱِنْخَفَضَ",
       "surface_bare": "ٱنخفض",
       "key": "انخفض",
       "gloss_ja": null,
@@ -37864,7 +37864,7 @@
     },
     {
       "card_id": "lex:حَقّ-iu_1",
-      "surface_diac": "حَقّ",
+      "surface_diac": "حَقَّ",
       "surface_bare": "حق",
       "key": "حق",
       "gloss_ja": null,
@@ -37948,7 +37948,7 @@
     },
     {
       "card_id": "lex:ٱِنْتَقَد_1",
-      "surface_diac": "ٱِنْتَقَد",
+      "surface_diac": "ٱِنْتَقَدَ",
       "surface_bare": "ٱنتقد",
       "key": "انتقد",
       "gloss_ja": null,
@@ -37990,7 +37990,7 @@
     },
     {
       "card_id": "lex:أَيَّد_1",
-      "surface_diac": "أَيَّد",
+      "surface_diac": "أَيَّدَ",
       "surface_bare": "أيد",
       "key": "ايد",
       "gloss_ja": null,
@@ -38144,7 +38144,7 @@
     },
     {
       "card_id": "lex:شَغَل-a_1",
-      "surface_diac": "شَغَل",
+      "surface_diac": "شَغَلَ",
       "surface_bare": "شغل",
       "key": "شغل",
       "gloss_ja": null,
@@ -38214,7 +38214,7 @@
     },
     {
       "card_id": "lex:كَتّ-i_1",
-      "surface_diac": "كَتّ",
+      "surface_diac": "كَتَّ",
       "surface_bare": "كت",
       "key": "كت",
       "gloss_ja": null,
@@ -38284,7 +38284,7 @@
     },
     {
       "card_id": "lex:شَجَّع_1",
-      "surface_diac": "شَجَّع",
+      "surface_diac": "شَجَّعَ",
       "surface_bare": "شجع",
       "key": "شجع",
       "gloss_ja": null,
@@ -38466,7 +38466,7 @@
     },
     {
       "card_id": "lex:أَوْرَد_1",
-      "surface_diac": "أَوْرَد",
+      "surface_diac": "أَوْرَدَ",
       "surface_bare": "أورد",
       "key": "اورد",
       "gloss_ja": null,
@@ -38578,7 +38578,7 @@
     },
     {
       "card_id": "lex:لَمَس-ui_1",
-      "surface_diac": "لَمَس",
+      "surface_diac": "لَمَسَ",
       "surface_bare": "لمس",
       "key": "لمس",
       "gloss_ja": null,
@@ -38606,7 +38606,7 @@
     },
     {
       "card_id": "lex:فَرّ-i_1",
-      "surface_diac": "فَرّ",
+      "surface_diac": "فَرَّ",
       "surface_bare": "فر",
       "key": "فر",
       "gloss_ja": null,
@@ -38648,7 +38648,7 @@
     },
     {
       "card_id": "lex:رَبَّع_1",
-      "surface_diac": "رَبَّع",
+      "surface_diac": "رَبَّعَ",
       "surface_bare": "ربع",
       "key": "ربع",
       "gloss_ja": null,
@@ -38690,7 +38690,7 @@
     },
     {
       "card_id": "lex:حَسَم-i_1",
-      "surface_diac": "حَسَم",
+      "surface_diac": "حَسَمَ",
       "surface_bare": "حسم",
       "key": "حسم",
       "gloss_ja": null,
@@ -38788,7 +38788,7 @@
     },
     {
       "card_id": "lex:ٱِسْتَغْرَق_1",
-      "surface_diac": "ٱِسْتَغْرَق",
+      "surface_diac": "ٱِسْتَغْرَقَ",
       "surface_bare": "ٱستغرق",
       "key": "استغرق",
       "gloss_ja": null,
@@ -38858,7 +38858,7 @@
     },
     {
       "card_id": "lex:تَرَدَّد_1",
-      "surface_diac": "تَرَدَّد",
+      "surface_diac": "تَرَدَّدَ",
       "surface_bare": "تردد",
       "key": "تردد",
       "gloss_ja": null,
@@ -38872,7 +38872,7 @@
     },
     {
       "card_id": "lex:تَزَوَّج_1",
-      "surface_diac": "تَزَوَّج",
+      "surface_diac": "تَزَوَّجَ",
       "surface_bare": "تزوج",
       "key": "تزوج",
       "gloss_ja": null,
@@ -38886,7 +38886,7 @@
     },
     {
       "card_id": "lex:تَحَرَّك_1",
-      "surface_diac": "تَحَرَّك",
+      "surface_diac": "تَحَرَّكَ",
       "surface_bare": "تحرك",
       "key": "تحرك",
       "gloss_ja": null,
@@ -39054,7 +39054,7 @@
     },
     {
       "card_id": "lex:شال-u_1",
-      "surface_diac": "شال",
+      "surface_diac": "شالَ",
       "surface_bare": "شال",
       "key": "شال",
       "gloss_ja": null,
@@ -39096,7 +39096,7 @@
     },
     {
       "card_id": "lex:ٱِسْتَعْرَض_1",
-      "surface_diac": "ٱِسْتَعْرَض",
+      "surface_diac": "ٱِسْتَعْرَضَ",
       "surface_bare": "ٱستعرض",
       "key": "استعرض",
       "gloss_ja": null,
@@ -39236,7 +39236,7 @@
     },
     {
       "card_id": "lex:عَطَّر_1",
-      "surface_diac": "عَطَّر",
+      "surface_diac": "عَطَّرَ",
       "surface_bare": "عطر",
       "key": "عطر",
       "gloss_ja": null,
@@ -39292,7 +39292,7 @@
     },
     {
       "card_id": "lex:تَطَرَّق_1",
-      "surface_diac": "تَطَرَّق",
+      "surface_diac": "تَطَرَّقَ",
       "surface_bare": "تطرق",
       "key": "تطرق",
       "gloss_ja": null,
@@ -39362,7 +39362,7 @@
     },
     {
       "card_id": "lex:وَزَّع_1",
-      "surface_diac": "وَزَّع",
+      "surface_diac": "وَزَّعَ",
       "surface_bare": "وزع",
       "key": "وزع",
       "gloss_ja": null,
@@ -39418,7 +39418,7 @@
     },
     {
       "card_id": "lex:تَذَكَّر_1",
-      "surface_diac": "تَذَكَّر",
+      "surface_diac": "تَذَكَّرَ",
       "surface_bare": "تذكر",
       "key": "تذكر",
       "gloss_ja": null,
@@ -39474,7 +39474,7 @@
     },
     {
       "card_id": "lex:ٱِفْتَرَض_1",
-      "surface_diac": "ٱِفْتَرَض",
+      "surface_diac": "ٱِفْتَرَضَ",
       "surface_bare": "ٱفترض",
       "key": "افترض",
       "gloss_ja": null,
@@ -39544,7 +39544,7 @@
     },
     {
       "card_id": "lex:سَبّ-u_1",
-      "surface_diac": "سَبّ",
+      "surface_diac": "سَبَّ",
       "surface_bare": "سب",
       "key": "سب",
       "gloss_ja": null,
@@ -39586,7 +39586,7 @@
     },
     {
       "card_id": "lex:ٱِقْتَصَر_1",
-      "surface_diac": "ٱِقْتَصَر",
+      "surface_diac": "ٱِقْتَصَرَ",
       "surface_bare": "ٱقتصر",
       "key": "اقتصر",
       "gloss_ja": null,
@@ -39642,7 +39642,7 @@
     },
     {
       "card_id": "lex:ٱِسْتَغَلّ_1",
-      "surface_diac": "ٱِسْتَغَلّ",
+      "surface_diac": "ٱِسْتَغَلَّ",
       "surface_bare": "ٱستغل",
       "key": "استغل",
       "gloss_ja": null,
@@ -39656,7 +39656,7 @@
     },
     {
       "card_id": "lex:عَدّ-u_1",
-      "surface_diac": "عَدّ",
+      "surface_diac": "عَدَّ",
       "surface_bare": "عد",
       "key": "عد",
       "gloss_ja": null,
@@ -39684,7 +39684,7 @@
     },
     {
       "card_id": "lex:خَلَق-u_1",
-      "surface_diac": "خَلَق",
+      "surface_diac": "خَلَقَ",
       "surface_bare": "خلق",
       "key": "خلق",
       "gloss_ja": null,
@@ -39698,7 +39698,7 @@
     },
     {
       "card_id": "lex:ٱِقْتَرَب_1",
-      "surface_diac": "ٱِقْتَرَب",
+      "surface_diac": "ٱِقْتَرَبَ",
       "surface_bare": "ٱقترب",
       "key": "اقترب",
       "gloss_ja": null,
@@ -39852,7 +39852,7 @@
     },
     {
       "card_id": "lex:عَظَّم_1",
-      "surface_diac": "عَظَّم",
+      "surface_diac": "عَظَّمَ",
       "surface_bare": "عظم",
       "key": "عظم",
       "gloss_ja": null,
@@ -39894,7 +39894,7 @@
     },
     {
       "card_id": "lex:آل-u_1",
-      "surface_diac": "آل",
+      "surface_diac": "آلَ",
       "surface_bare": "آل",
       "key": "ال",
       "gloss_ja": null,
@@ -39964,7 +39964,7 @@
     },
     {
       "card_id": "lex:حَثّ-u_1",
-      "surface_diac": "حَثّ",
+      "surface_diac": "حَثَّ",
       "surface_bare": "حث",
       "key": "حث",
       "gloss_ja": null,
@@ -39978,7 +39978,7 @@
     },
     {
       "card_id": "lex:ضَرّ-u_1",
-      "surface_diac": "ضَرّ",
+      "surface_diac": "ضَرَّ",
       "surface_bare": "ضر",
       "key": "ضر",
       "gloss_ja": null,
@@ -39992,7 +39992,7 @@
     },
     {
       "card_id": "lex:ٱِشْتَمَل_1",
-      "surface_diac": "ٱِشْتَمَل",
+      "surface_diac": "ٱِشْتَمَلَ",
       "surface_bare": "ٱشتمل",
       "key": "اشتمل",
       "gloss_ja": null,
@@ -40020,7 +40020,7 @@
     },
     {
       "card_id": "lex:رَشَّح_1",
-      "surface_diac": "رَشَّح",
+      "surface_diac": "رَشَّحَ",
       "surface_bare": "رشح",
       "key": "رشح",
       "gloss_ja": null,
@@ -40062,7 +40062,7 @@
     },
     {
       "card_id": "lex:حَرِص-a_1",
-      "surface_diac": "حَرِص",
+      "surface_diac": "حَرِصَ",
       "surface_bare": "حرص",
       "key": "حرص",
       "gloss_ja": null,
@@ -40132,7 +40132,7 @@
     },
     {
       "card_id": "lex:خالَف_1",
-      "surface_diac": "خالَف",
+      "surface_diac": "خالَفَ",
       "surface_bare": "خالف",
       "key": "خالف",
       "gloss_ja": null,
@@ -40202,7 +40202,7 @@
     },
     {
       "card_id": "lex:ٱِسْتَمَع_1",
-      "surface_diac": "ٱِسْتَمَع",
+      "surface_diac": "ٱِسْتَمَعَ",
       "surface_bare": "ٱستمع",
       "key": "استمع",
       "gloss_ja": null,
@@ -40230,7 +40230,7 @@
     },
     {
       "card_id": "lex:هاجَم_1",
-      "surface_diac": "هاجَم",
+      "surface_diac": "هاجَمَ",
       "surface_bare": "هاجم",
       "key": "هاجم",
       "gloss_ja": null,
@@ -40244,7 +40244,7 @@
     },
     {
       "card_id": "lex:تَراجَع_1",
-      "surface_diac": "تَراجَع",
+      "surface_diac": "تَراجَعَ",
       "surface_bare": "تراجع",
       "key": "تراجع",
       "gloss_ja": null,
@@ -40314,7 +40314,7 @@
     },
     {
       "card_id": "lex:جَدَّد_1",
-      "surface_diac": "جَدَّد",
+      "surface_diac": "جَدَّدَ",
       "surface_bare": "جدد",
       "key": "جدد",
       "gloss_ja": null,
@@ -40328,7 +40328,7 @@
     },
     {
       "card_id": "lex:ٱِخْتَتَم_1",
-      "surface_diac": "ٱِخْتَتَم",
+      "surface_diac": "ٱِخْتَتَمَ",
       "surface_bare": "ٱختتم",
       "key": "اختتم",
       "gloss_ja": null,
@@ -40384,7 +40384,7 @@
     },
     {
       "card_id": "lex:حَفِظ-a_1",
-      "surface_diac": "حَفِظ",
+      "surface_diac": "حَفِظَ",
       "surface_bare": "حفظ",
       "key": "حفظ",
       "gloss_ja": null,
@@ -40692,7 +40692,7 @@
     },
     {
       "card_id": "lex:طَبَخ-ua_1",
-      "surface_diac": "طَبَخ",
+      "surface_diac": "طَبَخَ",
       "surface_bare": "طبخ",
       "key": "طبخ",
       "gloss_ja": null,
@@ -40762,7 +40762,7 @@
     },
     {
       "card_id": "lex:كَرَّر_1",
-      "surface_diac": "كَرَّر",
+      "surface_diac": "كَرَّرَ",
       "surface_bare": "كرر",
       "key": "كرر",
       "gloss_ja": null,
@@ -40776,7 +40776,7 @@
     },
     {
       "card_id": "lex:أَسْهَم_1",
-      "surface_diac": "أَسْهَم",
+      "surface_diac": "أَسْهَمَ",
       "surface_bare": "أسهم",
       "key": "اسهم",
       "gloss_ja": null,
@@ -40958,7 +40958,7 @@
     },
     {
       "card_id": "lex:تَأَسَّس_1",
-      "surface_diac": "تَأَسَّس",
+      "surface_diac": "تَأَسَّسَ",
       "surface_bare": "تأسس",
       "key": "تاسس",
       "gloss_ja": null,
@@ -41000,7 +41000,7 @@
     },
     {
       "card_id": "lex:خاف-a_1",
-      "surface_diac": "خاف",
+      "surface_diac": "خافَ",
       "surface_bare": "خاف",
       "key": "خاف",
       "gloss_ja": null,
@@ -41210,7 +41210,7 @@
     },
     {
       "card_id": "lex:صَلُح-u_1",
-      "surface_diac": "صَلُح",
+      "surface_diac": "صَلُحَ",
       "surface_bare": "صلح",
       "key": "صلح",
       "gloss_ja": null,
@@ -41266,7 +41266,7 @@
     },
     {
       "card_id": "lex:تَعَرَّف_1",
-      "surface_diac": "تَعَرَّف",
+      "surface_diac": "تَعَرَّفَ",
       "surface_bare": "تعرف",
       "key": "تعرف",
       "gloss_ja": null,
@@ -41364,7 +41364,7 @@
     },
     {
       "card_id": "lex:كَبَر-u_1",
-      "surface_diac": "كَبَر",
+      "surface_diac": "كَبَرَ",
       "surface_bare": "كبر",
       "key": "كبر",
       "gloss_ja": null,
@@ -41476,7 +41476,7 @@
     },
     {
       "card_id": "lex:تَرَأَّس_1",
-      "surface_diac": "تَرَأَّس",
+      "surface_diac": "تَرَأَّسَ",
       "surface_bare": "ترأس",
       "key": "تراس",
       "gloss_ja": null,
@@ -41602,7 +41602,7 @@
     },
     {
       "card_id": "lex:أَبْعَد_1",
-      "surface_diac": "أَبْعَد",
+      "surface_diac": "أَبْعَدَ",
       "surface_bare": "أبعد",
       "key": "ابعد",
       "gloss_ja": null,
@@ -41672,7 +41672,7 @@
     },
     {
       "card_id": "lex:صَبّ-u_1",
-      "surface_diac": "صَبّ",
+      "surface_diac": "صَبَّ",
       "surface_bare": "صب",
       "key": "صب",
       "gloss_ja": null,
@@ -41742,7 +41742,7 @@
     },
     {
       "card_id": "lex:حاد-i_1",
-      "surface_diac": "حاد",
+      "surface_diac": "حادَ",
       "surface_bare": "حاد",
       "key": "حاد",
       "gloss_ja": null,
@@ -41826,7 +41826,7 @@
     },
     {
       "card_id": "lex:غَفَر_1",
-      "surface_diac": "غَفَر",
+      "surface_diac": "غَفَرَ",
       "surface_bare": "غفر",
       "key": "غفر",
       "gloss_ja": null,
@@ -42008,7 +42008,7 @@
     },
     {
       "card_id": "lex:كَمَن-u_1",
-      "surface_diac": "كَمَن",
+      "surface_diac": "كَمَنَ",
       "surface_bare": "كمن",
       "key": "كمن",
       "gloss_ja": null,
@@ -42078,7 +42078,7 @@
     },
     {
       "card_id": "lex:نام-a_1",
-      "surface_diac": "نام",
+      "surface_diac": "نامَ",
       "surface_bare": "نام",
       "key": "نام",
       "gloss_ja": null,
@@ -42106,7 +42106,7 @@
     },
     {
       "card_id": "lex:أَحْرَز_1",
-      "surface_diac": "أَحْرَز",
+      "surface_diac": "أَحْرَزَ",
       "surface_bare": "أحرز",
       "key": "احرز",
       "gloss_ja": null,
@@ -42120,7 +42120,7 @@
     },
     {
       "card_id": "lex:حَرَم-iu_1",
-      "surface_diac": "حَرَم",
+      "surface_diac": "حَرَمَ",
       "surface_bare": "حرم",
       "key": "حرم",
       "gloss_ja": null,
@@ -42232,7 +42232,7 @@
     },
     {
       "card_id": "lex:كَذَب-i_1",
-      "surface_diac": "كَذَب",
+      "surface_diac": "كَذَبَ",
       "surface_bare": "كذب",
       "key": "كذب",
       "gloss_ja": null,
@@ -42260,7 +42260,7 @@
     },
     {
       "card_id": "lex:ٱِحْتَفَظ_1",
-      "surface_diac": "ٱِحْتَفَظ",
+      "surface_diac": "ٱِحْتَفَظَ",
       "surface_bare": "ٱحتفظ",
       "key": "احتفظ",
       "gloss_ja": null,
@@ -42330,7 +42330,7 @@
     },
     {
       "card_id": "lex:تَساءَل_1",
-      "surface_diac": "تَساءَل",
+      "surface_diac": "تَساءَلَ",
       "surface_bare": "تساءل",
       "key": "تساءل",
       "gloss_ja": null,
@@ -42358,7 +42358,7 @@
     },
     {
       "card_id": "lex:عَذَب-i_1",
-      "surface_diac": "عَذَب",
+      "surface_diac": "عَذَبَ",
       "surface_bare": "عذب",
       "key": "عذب",
       "gloss_ja": null,
@@ -42512,7 +42512,7 @@
     },
     {
       "card_id": "lex:تَأَكَّد_1",
-      "surface_diac": "تَأَكَّد",
+      "surface_diac": "تَأَكَّدَ",
       "surface_bare": "تأكد",
       "key": "تاكد",
       "gloss_ja": null,
@@ -42526,7 +42526,7 @@
     },
     {
       "card_id": "lex:حاسَب_1",
-      "surface_diac": "حاسَب",
+      "surface_diac": "حاسَبَ",
       "surface_bare": "حاسب",
       "key": "حاسب",
       "gloss_ja": null,
@@ -42918,7 +42918,7 @@
     },
     {
       "card_id": "lex:قَصَّر_1",
-      "surface_diac": "قَصَّر",
+      "surface_diac": "قَصَّرَ",
       "surface_bare": "قصر",
       "key": "قصر",
       "gloss_ja": null,
@@ -42946,7 +42946,7 @@
     },
     {
       "card_id": "lex:بَضَع-a_1",
-      "surface_diac": "بَضَع",
+      "surface_diac": "بَضَعَ",
       "surface_bare": "بضع",
       "key": "بضع",
       "gloss_ja": null,
@@ -43184,7 +43184,7 @@
     },
     {
       "card_id": "lex:أَلْحَق_1",
-      "surface_diac": "أَلْحَق",
+      "surface_diac": "أَلْحَقَ",
       "surface_bare": "ألحق",
       "key": "الحق",
       "gloss_ja": null,
@@ -43226,7 +43226,7 @@
     },
     {
       "card_id": "lex:ٱِحْتَرَم_1",
-      "surface_diac": "ٱِحْتَرَم",
+      "surface_diac": "ٱِحْتَرَمَ",
       "surface_bare": "ٱحترم",
       "key": "احترم",
       "gloss_ja": null,
@@ -43254,7 +43254,7 @@
     },
     {
       "card_id": "lex:ضَحِك-a_1",
-      "surface_diac": "ضَحِك",
+      "surface_diac": "ضَحِكَ",
       "surface_bare": "ضحك",
       "key": "ضحك",
       "gloss_ja": null,
@@ -43282,7 +43282,7 @@
     },
     {
       "card_id": "lex:فَشِل-a_1",
-      "surface_diac": "فَشِل",
+      "surface_diac": "فَشِلَ",
       "surface_bare": "فشل",
       "key": "فشل",
       "gloss_ja": null,
@@ -43394,7 +43394,7 @@
     },
     {
       "card_id": "lex:تَعَهَّد_1",
-      "surface_diac": "تَعَهَّد",
+      "surface_diac": "تَعَهَّدَ",
       "surface_bare": "تعهد",
       "key": "تعهد",
       "gloss_ja": null,
@@ -43422,7 +43422,7 @@
     },
     {
       "card_id": "lex:خَلَص-u_1",
-      "surface_diac": "خَلَص",
+      "surface_diac": "خَلَصَ",
       "surface_bare": "خلص",
       "key": "خلص",
       "gloss_ja": null,
@@ -43786,7 +43786,7 @@
     },
     {
       "card_id": "lex:نَبَع-uia_1",
-      "surface_diac": "نَبَع",
+      "surface_diac": "نَبَعَ",
       "surface_bare": "نبع",
       "key": "نبع",
       "gloss_ja": null,
@@ -43898,7 +43898,7 @@
     },
     {
       "card_id": "lex:شَرَع-a_1",
-      "surface_diac": "شَرَع",
+      "surface_diac": "شَرَعَ",
       "surface_bare": "شرع",
       "key": "شرع",
       "gloss_ja": null,
@@ -43996,7 +43996,7 @@
     },
     {
       "card_id": "lex:أَلَّس_1",
-      "surface_diac": "أَلَّس",
+      "surface_diac": "أَلَّسَ",
       "surface_bare": "ألس",
       "key": "الس",
       "gloss_ja": null,
@@ -44066,7 +44066,7 @@
     },
     {
       "card_id": "lex:سَوَّم_1",
-      "surface_diac": "سَوَّم",
+      "surface_diac": "سَوَّمَ",
       "surface_bare": "سوم",
       "key": "سوم",
       "gloss_ja": null,
@@ -44164,7 +44164,7 @@
     },
     {
       "card_id": "lex:ٱِسْتَقَرّ_1",
-      "surface_diac": "ٱِسْتَقَرّ",
+      "surface_diac": "ٱِسْتَقَرَّ",
       "surface_bare": "ٱستقر",
       "key": "استقر",
       "gloss_ja": null,
@@ -44262,7 +44262,7 @@
     },
     {
       "card_id": "lex:فَنِي-a_1",
-      "surface_diac": "فَنِي",
+      "surface_diac": "فَنِيَ",
       "surface_bare": "فني",
       "key": "فني",
       "gloss_ja": null,
@@ -44276,7 +44276,7 @@
     },
     {
       "card_id": "lex:هَرَب-u_1",
-      "surface_diac": "هَرَب",
+      "surface_diac": "هَرَبَ",
       "surface_bare": "هرب",
       "key": "هرب",
       "gloss_ja": null,
@@ -44332,7 +44332,7 @@
     },
     {
       "card_id": "lex:قَرُب-u_1",
-      "surface_diac": "قَرُب",
+      "surface_diac": "قَرُبَ",
       "surface_bare": "قرب",
       "key": "قرب",
       "gloss_ja": null,
@@ -44374,7 +44374,7 @@
     },
     {
       "card_id": "lex:سافَر_1",
-      "surface_diac": "سافَر",
+      "surface_diac": "سافَرَ",
       "surface_bare": "سافر",
       "key": "سافر",
       "gloss_ja": null,
@@ -44528,7 +44528,7 @@
     },
     {
       "card_id": "lex:حال-u_1",
-      "surface_diac": "حال",
+      "surface_diac": "حالَ",
       "surface_bare": "حال",
       "key": "حال",
       "gloss_ja": null,
@@ -44556,7 +44556,7 @@
     },
     {
       "card_id": "lex:تَبّ-i_1",
-      "surface_diac": "تَبّ",
+      "surface_diac": "تَبَّ",
       "surface_bare": "تب",
       "key": "تب",
       "gloss_ja": null,
@@ -44668,7 +44668,7 @@
     },
     {
       "card_id": "lex:ٱِسْتَمْتَع_1",
-      "surface_diac": "ٱِسْتَمْتَع",
+      "surface_diac": "ٱِسْتَمْتَعَ",
       "surface_bare": "ٱستمتع",
       "key": "استمتع",
       "gloss_ja": null,
@@ -44724,7 +44724,7 @@
     },
     {
       "card_id": "lex:تَوافَر_1",
-      "surface_diac": "تَوافَر",
+      "surface_diac": "تَوافَرَ",
       "surface_bare": "توافر",
       "key": "توافر",
       "gloss_ja": null,
@@ -44906,7 +44906,7 @@
     },
     {
       "card_id": "lex:طَوَّر_1",
-      "surface_diac": "طَوَّر",
+      "surface_diac": "طَوَّرَ",
       "surface_bare": "طور",
       "key": "طور",
       "gloss_ja": null,
@@ -45074,7 +45074,7 @@
     },
     {
       "card_id": "lex:زَيَّن_1",
-      "surface_diac": "زَيَّن",
+      "surface_diac": "زَيَّنَ",
       "surface_bare": "زين",
       "key": "زين",
       "gloss_ja": null,
@@ -45144,7 +45144,7 @@
     },
     {
       "card_id": "lex:ثَبَت-u_1",
-      "surface_diac": "ثَبَت",
+      "surface_diac": "ثَبَتَ",
       "surface_bare": "ثبت",
       "key": "ثبت",
       "gloss_ja": null,
@@ -45158,7 +45158,7 @@
     },
     {
       "card_id": "lex:أَسْعَد_1",
-      "surface_diac": "أَسْعَد",
+      "surface_diac": "أَسْعَدَ",
       "surface_bare": "أسعد",
       "key": "اسعد",
       "gloss_ja": null,
@@ -45340,7 +45340,7 @@
     },
     {
       "card_id": "lex:أَجْبَر_1",
-      "surface_diac": "أَجْبَر",
+      "surface_diac": "أَجْبَرَ",
       "surface_bare": "أجبر",
       "key": "اجبر",
       "gloss_ja": null,
@@ -45424,7 +45424,7 @@
     },
     {
       "card_id": "lex:زَعَم-u_1",
-      "surface_diac": "زَعَم",
+      "surface_diac": "زَعَمَ",
       "surface_bare": "زعم",
       "key": "زعم",
       "gloss_ja": null,
@@ -45466,7 +45466,7 @@
     },
     {
       "card_id": "lex:طَلَع-u_1",
-      "surface_diac": "طَلَع",
+      "surface_diac": "طَلَعَ",
       "surface_bare": "طلع",
       "key": "طلع",
       "gloss_ja": null,
@@ -45536,7 +45536,7 @@
     },
     {
       "card_id": "lex:فات-u_1",
-      "surface_diac": "فات",
+      "surface_diac": "فاتَ",
       "surface_bare": "فات",
       "key": "فات",
       "gloss_ja": null,
@@ -45676,7 +45676,7 @@
     },
     {
       "card_id": "lex:خَلَّف_1",
-      "surface_diac": "خَلَّف",
+      "surface_diac": "خَلَّفَ",
       "surface_bare": "خلف",
       "key": "خلف",
       "gloss_ja": null,
@@ -45704,7 +45704,7 @@
     },
     {
       "card_id": "lex:ٱِعْتَرَض_1",
-      "surface_diac": "ٱِعْتَرَض",
+      "surface_diac": "ٱِعْتَرَضَ",
       "surface_bare": "ٱعترض",
       "key": "اعترض",
       "gloss_ja": null,
@@ -45788,7 +45788,7 @@
     },
     {
       "card_id": "lex:هَبّ-u_1",
-      "surface_diac": "هَبّ",
+      "surface_diac": "هَبَّ",
       "surface_bare": "هب",
       "key": "هب",
       "gloss_ja": null,
@@ -45802,7 +45802,7 @@
     },
     {
       "card_id": "lex:عَيَّن_1",
-      "surface_diac": "عَيَّن",
+      "surface_diac": "عَيَّنَ",
       "surface_bare": "عين",
       "key": "عين",
       "gloss_ja": null,
@@ -45844,7 +45844,7 @@
     },
     {
       "card_id": "lex:بادَر_1",
-      "surface_diac": "بادَر",
+      "surface_diac": "بادَرَ",
       "surface_bare": "بادر",
       "key": "بادر",
       "gloss_ja": null,
@@ -45914,7 +45914,7 @@
     },
     {
       "card_id": "lex:أَنْكَر_1",
-      "surface_diac": "أَنْكَر",
+      "surface_diac": "أَنْكَرَ",
       "surface_bare": "أنكر",
       "key": "انكر",
       "gloss_ja": null,
@@ -45928,7 +45928,7 @@
     },
     {
       "card_id": "lex:تَطَلَّع_1",
-      "surface_diac": "تَطَلَّع",
+      "surface_diac": "تَطَلَّعَ",
       "surface_bare": "تطلع",
       "key": "تطلع",
       "gloss_ja": null,
@@ -46054,7 +46054,7 @@
     },
     {
       "card_id": "lex:صَنَّف_1",
-      "surface_diac": "صَنَّف",
+      "surface_diac": "صَنَّفَ",
       "surface_bare": "صنف",
       "key": "صنف",
       "gloss_ja": null,
@@ -46068,7 +46068,7 @@
     },
     {
       "card_id": "lex:حَلَم-u_1",
-      "surface_diac": "حَلَم",
+      "surface_diac": "حَلَمَ",
       "surface_bare": "حلم",
       "key": "حلم",
       "gloss_ja": null,
@@ -46208,7 +46208,7 @@
     },
     {
       "card_id": "lex:حَظَر-u_1",
-      "surface_diac": "حَظَر",
+      "surface_diac": "حَظَرَ",
       "surface_bare": "حظر",
       "key": "حظر",
       "gloss_ja": null,
@@ -46222,7 +46222,7 @@
     },
     {
       "card_id": "lex:أَجاد_1",
-      "surface_diac": "أَجاد",
+      "surface_diac": "أَجادَ",
       "surface_bare": "أجاد",
       "key": "اجاد",
       "gloss_ja": null,
@@ -46320,7 +46320,7 @@
     },
     {
       "card_id": "lex:وَثِق-ia_1",
-      "surface_diac": "وَثِق",
+      "surface_diac": "وَثِقَ",
       "surface_bare": "وثق",
       "key": "وثق",
       "gloss_ja": null,
@@ -46404,7 +46404,7 @@
     },
     {
       "card_id": "lex:غَرِق-a_1",
-      "surface_diac": "غَرِق",
+      "surface_diac": "غَرِقَ",
       "surface_bare": "غرق",
       "key": "غرق",
       "gloss_ja": null,
@@ -46460,7 +46460,7 @@
     },
     {
       "card_id": "lex:لَبِس-a_1",
-      "surface_diac": "لَبِس",
+      "surface_diac": "لَبِسَ",
       "surface_bare": "لبس",
       "key": "لبس",
       "gloss_ja": null,
@@ -46754,7 +46754,7 @@
     },
     {
       "card_id": "lex:عَمَد-i_1",
-      "surface_diac": "عَمَد",
+      "surface_diac": "عَمَدَ",
       "surface_bare": "عمد",
       "key": "عمد",
       "gloss_ja": null,
@@ -46824,7 +46824,7 @@
     },
     {
       "card_id": "lex:نَفَع-a_1",
-      "surface_diac": "نَفَع",
+      "surface_diac": "نَفَعَ",
       "surface_bare": "نفع",
       "key": "نفع",
       "gloss_ja": null,
@@ -46978,7 +46978,7 @@
     },
     {
       "card_id": "lex:ٱِسْتَجاب_1",
-      "surface_diac": "ٱِسْتَجاب",
+      "surface_diac": "ٱِسْتَجابَ",
       "surface_bare": "ٱستجاب",
       "key": "استجاب",
       "gloss_ja": null,
@@ -46992,7 +46992,7 @@
     },
     {
       "card_id": "lex:تَواصَل_1",
-      "surface_diac": "تَواصَل",
+      "surface_diac": "تَواصَلَ",
       "surface_bare": "تواصل",
       "key": "تواصل",
       "gloss_ja": null,
@@ -47048,7 +47048,7 @@
     },
     {
       "card_id": "lex:رَحَل-a_1",
-      "surface_diac": "رَحَل",
+      "surface_diac": "رَحَلَ",
       "surface_bare": "رحل",
       "key": "رحل",
       "gloss_ja": null,
@@ -47062,7 +47062,7 @@
     },
     {
       "card_id": "lex:وَرِث-i_1",
-      "surface_diac": "وَرِث",
+      "surface_diac": "وَرِثَ",
       "surface_bare": "ورث",
       "key": "ورث",
       "gloss_ja": null,
@@ -47076,7 +47076,7 @@
     },
     {
       "card_id": "lex:ٱِتَّضَح_1",
-      "surface_diac": "ٱِتَّضَح",
+      "surface_diac": "ٱِتَّضَحَ",
       "surface_bare": "ٱتضح",
       "key": "اتضح",
       "gloss_ja": null,
@@ -47202,7 +47202,7 @@
     },
     {
       "card_id": "lex:لَجِن-a_1",
-      "surface_diac": "لَجِن",
+      "surface_diac": "لَجِنَ",
       "surface_bare": "لجن",
       "key": "لجن",
       "gloss_ja": null,
@@ -47566,7 +47566,7 @@
     },
     {
       "card_id": "lex:قارَن_1",
-      "surface_diac": "قارَن",
+      "surface_diac": "قارَنَ",
       "surface_bare": "قارن",
       "key": "قارن",
       "gloss_ja": null,
@@ -47594,7 +47594,7 @@
     },
     {
       "card_id": "lex:مَدّ-u_1",
-      "surface_diac": "مَدّ",
+      "surface_diac": "مَدَّ",
       "surface_bare": "مد",
       "key": "مد",
       "gloss_ja": null,
@@ -47622,7 +47622,7 @@
     },
     {
       "card_id": "lex:ٱِشْتَهَر_1",
-      "surface_diac": "ٱِشْتَهَر",
+      "surface_diac": "ٱِشْتَهَرَ",
       "surface_bare": "ٱشتهر",
       "key": "اشتهر",
       "gloss_ja": null,
@@ -47650,7 +47650,7 @@
     },
     {
       "card_id": "lex:تَعارَف_1",
-      "surface_diac": "تَعارَف",
+      "surface_diac": "تَعارَفَ",
       "surface_bare": "تعارف",
       "key": "تعارف",
       "gloss_ja": null,
@@ -47720,7 +47720,7 @@
     },
     {
       "card_id": "lex:هَدَأ-a_1",
-      "surface_diac": "هَدَأ",
+      "surface_diac": "هَدَأَ",
       "surface_bare": "هدأ",
       "key": "هدا",
       "gloss_ja": null,
@@ -47818,7 +47818,7 @@
     },
     {
       "card_id": "lex:ٱِنْعَكَس_1",
-      "surface_diac": "ٱِنْعَكَس",
+      "surface_diac": "ٱِنْعَكَسَ",
       "surface_bare": "ٱنعكس",
       "key": "انعكس",
       "gloss_ja": null,
@@ -47846,7 +47846,7 @@
     },
     {
       "card_id": "lex:تَوَّب_1",
-      "surface_diac": "تَوَّب",
+      "surface_diac": "تَوَّبَ",
       "surface_bare": "توب",
       "key": "توب",
       "gloss_ja": null,
@@ -47902,7 +47902,7 @@
     },
     {
       "card_id": "lex:وَرَد-i_1",
-      "surface_diac": "وَرَد",
+      "surface_diac": "وَرَدَ",
       "surface_bare": "ورد",
       "key": "ورد",
       "gloss_ja": null,
@@ -47930,7 +47930,7 @@
     },
     {
       "card_id": "lex:ضاع-i_1",
-      "surface_diac": "ضاع",
+      "surface_diac": "ضاعَ",
       "surface_bare": "ضاع",
       "key": "ضاع",
       "gloss_ja": null,
@@ -47972,7 +47972,7 @@
     },
     {
       "card_id": "lex:بَشَّر_1",
-      "surface_diac": "بَشَّر",
+      "surface_diac": "بَشَّرَ",
       "surface_bare": "بشر",
       "key": "بشر",
       "gloss_ja": null,
@@ -48070,7 +48070,7 @@
     },
     {
       "card_id": "lex:مَلَأ-a_1",
-      "surface_diac": "مَلَأ",
+      "surface_diac": "مَلَأَ",
       "surface_bare": "ملأ",
       "key": "ملا",
       "gloss_ja": null,
@@ -48154,7 +48154,7 @@
     },
     {
       "card_id": "lex:بارَك_1",
-      "surface_diac": "بارَك",
+      "surface_diac": "بارَكَ",
       "surface_bare": "بارك",
       "key": "بارك",
       "gloss_ja": null,
@@ -48238,7 +48238,7 @@
     },
     {
       "card_id": "lex:شاطَر_1",
-      "surface_diac": "شاطَر",
+      "surface_diac": "شاطَرَ",
       "surface_bare": "شاطر",
       "key": "شاطر",
       "gloss_ja": null,
@@ -48280,7 +48280,7 @@
     },
     {
       "card_id": "lex:ٱِسْتَلَم_1",
-      "surface_diac": "ٱِسْتَلَم",
+      "surface_diac": "ٱِسْتَلَمَ",
       "surface_bare": "ٱستلم",
       "key": "استلم",
       "gloss_ja": null,
@@ -48336,7 +48336,7 @@
     },
     {
       "card_id": "lex:حَمَز-i_1",
-      "surface_diac": "حَمَز",
+      "surface_diac": "حَمَزَ",
       "surface_bare": "حمز",
       "key": "حمز",
       "gloss_ja": null,
@@ -48462,7 +48462,7 @@
     },
     {
       "card_id": "lex:كَرِه-a_1",
-      "surface_diac": "كَرِه",
+      "surface_diac": "كَرِهَ",
       "surface_bare": "كره",
       "key": "كره",
       "gloss_ja": null,
@@ -48532,7 +48532,7 @@
     },
     {
       "card_id": "lex:حَصَد-iu_1",
-      "surface_diac": "حَصَد",
+      "surface_diac": "حَصَدَ",
       "surface_bare": "حصد",
       "key": "حصد",
       "gloss_ja": null,
@@ -48588,7 +48588,7 @@
     },
     {
       "card_id": "lex:دَفَن-i_1",
-      "surface_diac": "دَفَن",
+      "surface_diac": "دَفَنَ",
       "surface_bare": "دفن",
       "key": "دفن",
       "gloss_ja": null,
@@ -48728,7 +48728,7 @@
     },
     {
       "card_id": "lex:حَلّ-u_1",
-      "surface_diac": "حَلّ",
+      "surface_diac": "حَلَّ",
       "surface_bare": "حل",
       "key": "حل",
       "gloss_ja": null,
@@ -48742,7 +48742,7 @@
     },
     {
       "card_id": "lex:أَضاء_1",
-      "surface_diac": "أَضاء",
+      "surface_diac": "أَضاءَ",
       "surface_bare": "أضاء",
       "key": "اضاء",
       "gloss_ja": null,
@@ -48812,7 +48812,7 @@
     },
     {
       "card_id": "lex:زال-u_1",
-      "surface_diac": "زال",
+      "surface_diac": "زالَ",
       "surface_bare": "زال",
       "key": "زال",
       "gloss_ja": null,
@@ -48840,7 +48840,7 @@
     },
     {
       "card_id": "lex:عَطَّل_1",
-      "surface_diac": "عَطَّل",
+      "surface_diac": "عَطَّلَ",
       "surface_bare": "عطل",
       "key": "عطل",
       "gloss_ja": null,
@@ -48910,7 +48910,7 @@
     },
     {
       "card_id": "lex:وَقَّع_1",
-      "surface_diac": "وَقَّع",
+      "surface_diac": "وَقَّعَ",
       "surface_bare": "وقع",
       "key": "وقع",
       "gloss_ja": null,
@@ -49106,7 +49106,7 @@
     },
     {
       "card_id": "lex:تَوَصَّل_1",
-      "surface_diac": "تَوَصَّل",
+      "surface_diac": "تَوَصَّلَ",
       "surface_bare": "توصل",
       "key": "توصل",
       "gloss_ja": null,
@@ -49120,7 +49120,7 @@
     },
     {
       "card_id": "lex:مال-i_1",
-      "surface_diac": "مال",
+      "surface_diac": "مالَ",
       "surface_bare": "مال",
       "key": "مال",
       "gloss_ja": null,
@@ -49148,7 +49148,7 @@
     },
     {
       "card_id": "lex:أَنْجَز_1",
-      "surface_diac": "أَنْجَز",
+      "surface_diac": "أَنْجَزَ",
       "surface_bare": "أنجز",
       "key": "انجز",
       "gloss_ja": null,
@@ -49246,7 +49246,7 @@
     },
     {
       "card_id": "lex:وَتَر-i_1",
-      "surface_diac": "وَتَر",
+      "surface_diac": "وَتَرَ",
       "surface_bare": "وتر",
       "key": "وتر",
       "gloss_ja": null,
@@ -49288,7 +49288,7 @@
     },
     {
       "card_id": "lex:تَواجَد_1",
-      "surface_diac": "تَواجَد",
+      "surface_diac": "تَواجَدَ",
       "surface_bare": "تواجد",
       "key": "تواجد",
       "gloss_ja": null,
@@ -49414,7 +49414,7 @@
     },
     {
       "card_id": "lex:فَلَّل_1",
-      "surface_diac": "فَلَّل",
+      "surface_diac": "فَلَّلَ",
       "surface_bare": "فلل",
       "key": "فلل",
       "gloss_ja": null,
@@ -49484,7 +49484,7 @@
     },
     {
       "card_id": "lex:ٱِعْتَزَم_1",
-      "surface_diac": "ٱِعْتَزَم",
+      "surface_diac": "ٱِعْتَزَمَ",
       "surface_bare": "ٱعتزم",
       "key": "اعتزم",
       "gloss_ja": null,
@@ -49512,7 +49512,7 @@
     },
     {
       "card_id": "lex:سَوَّف_1",
-      "surface_diac": "سَوَّف",
+      "surface_diac": "سَوَّفَ",
       "surface_bare": "سوف",
       "key": "سوف",
       "gloss_ja": null,
@@ -49638,7 +49638,7 @@
     },
     {
       "card_id": "lex:وَدَع-a_1",
-      "surface_diac": "وَدَع",
+      "surface_diac": "وَدَعَ",
       "surface_bare": "ودع",
       "key": "ودع",
       "gloss_ja": null,
@@ -49694,7 +49694,7 @@
     },
     {
       "card_id": "lex:صَعُب-u_1",
-      "surface_diac": "صَعُب",
+      "surface_diac": "صَعُبَ",
       "surface_bare": "صعب",
       "key": "صعب",
       "gloss_ja": null,
@@ -49946,7 +49946,7 @@
     },
     {
       "card_id": "lex:فَصَل-i_1",
-      "surface_diac": "فَصَل",
+      "surface_diac": "فَصَلَ",
       "surface_bare": "فصل",
       "key": "فصل",
       "gloss_ja": null,
@@ -50296,7 +50296,7 @@
     },
     {
       "card_id": "lex:ٱِسْتَنَد_1",
-      "surface_diac": "ٱِسْتَنَد",
+      "surface_diac": "ٱِسْتَنَدَ",
       "surface_bare": "ٱستند",
       "key": "استند",
       "gloss_ja": null,
@@ -50380,7 +50380,7 @@
     },
     {
       "card_id": "lex:ٱِسْتَعاد_1",
-      "surface_diac": "ٱِسْتَعاد",
+      "surface_diac": "ٱِسْتَعادَ",
       "surface_bare": "ٱستعاد",
       "key": "استعاد",
       "gloss_ja": null,
@@ -50436,7 +50436,7 @@
     },
     {
       "card_id": "lex:ٱِكْتَسَب_1",
-      "surface_diac": "ٱِكْتَسَب",
+      "surface_diac": "ٱِكْتَسَبَ",
       "surface_bare": "ٱكتسب",
       "key": "اكتسب",
       "gloss_ja": null,
@@ -50464,7 +50464,7 @@
     },
     {
       "card_id": "lex:عاقَب_1",
-      "surface_diac": "عاقَب",
+      "surface_diac": "عاقَبَ",
       "surface_bare": "عاقب",
       "key": "عاقب",
       "gloss_ja": null,
@@ -50492,7 +50492,7 @@
     },
     {
       "card_id": "lex:أَلان_1",
-      "surface_diac": "أَلان",
+      "surface_diac": "أَلانَ",
       "surface_bare": "ألان",
       "key": "الان",
       "gloss_ja": null,
@@ -50534,7 +50534,7 @@
     },
     {
       "card_id": "lex:خَطَّط_1",
-      "surface_diac": "خَطَّط",
+      "surface_diac": "خَطَّطَ",
       "surface_bare": "خطط",
       "key": "خطط",
       "gloss_ja": null,
@@ -50618,7 +50618,7 @@
     },
     {
       "card_id": "lex:كَسَب-i_1",
-      "surface_diac": "كَسَب",
+      "surface_diac": "كَسَبَ",
       "surface_bare": "كسب",
       "key": "كسب",
       "gloss_ja": null,
@@ -50674,7 +50674,7 @@
     },
     {
       "card_id": "lex:ٱِتَّسَم_1",
-      "surface_diac": "ٱِتَّسَم",
+      "surface_diac": "ٱِتَّسَمَ",
       "surface_bare": "ٱتسم",
       "key": "اتسم",
       "gloss_ja": null,
@@ -50716,7 +50716,7 @@
     },
     {
       "card_id": "lex:جَرَّب_1",
-      "surface_diac": "جَرَّب",
+      "surface_diac": "جَرَّبَ",
       "surface_bare": "جرب",
       "key": "جرب",
       "gloss_ja": null,
@@ -50814,7 +50814,7 @@
     },
     {
       "card_id": "lex:ٱِشْتَرَط_1",
-      "surface_diac": "ٱِشْتَرَط",
+      "surface_diac": "ٱِشْتَرَطَ",
       "surface_bare": "ٱشترط",
       "key": "اشترط",
       "gloss_ja": null,
@@ -50898,7 +50898,7 @@
     },
     {
       "card_id": "lex:تَنافَس_1",
-      "surface_diac": "تَنافَس",
+      "surface_diac": "تَنافَسَ",
       "surface_bare": "تنافس",
       "key": "تنافس",
       "gloss_ja": null,
@@ -50912,7 +50912,7 @@
     },
     {
       "card_id": "lex:ٱِعْتاد_1",
-      "surface_diac": "ٱِعْتاد",
+      "surface_diac": "ٱِعْتادَ",
       "surface_bare": "ٱعتاد",
       "key": "اعتاد",
       "gloss_ja": null,
@@ -50954,7 +50954,7 @@
     },
     {
       "card_id": "lex:تَزامَن_1",
-      "surface_diac": "تَزامَن",
+      "surface_diac": "تَزامَنَ",
       "surface_bare": "تزامن",
       "key": "تزامن",
       "gloss_ja": null,
@@ -51136,7 +51136,7 @@
     },
     {
       "card_id": "lex:رام-u_1",
-      "surface_diac": "رام",
+      "surface_diac": "رامَ",
       "surface_bare": "رام",
       "key": "رام",
       "gloss_ja": null,
@@ -51192,7 +51192,7 @@
     },
     {
       "card_id": "lex:تَأَهَّل_1",
-      "surface_diac": "تَأَهَّل",
+      "surface_diac": "تَأَهَّلَ",
       "surface_bare": "تأهل",
       "key": "تاهل",
       "gloss_ja": null,
@@ -51206,7 +51206,7 @@
     },
     {
       "card_id": "lex:باشَر_1",
-      "surface_diac": "باشَر",
+      "surface_diac": "باشَرَ",
       "surface_bare": "باشر",
       "key": "باشر",
       "gloss_ja": null,
@@ -51290,7 +51290,7 @@
     },
     {
       "card_id": "lex:هَزّ-u_1",
-      "surface_diac": "هَزّ",
+      "surface_diac": "هَزَّ",
       "surface_bare": "هز",
       "key": "هز",
       "gloss_ja": null,
@@ -51360,7 +51360,7 @@
     },
     {
       "card_id": "lex:لَفَظ-i_1",
-      "surface_diac": "لَفَظ",
+      "surface_diac": "لَفَظَ",
       "surface_bare": "لفظ",
       "key": "لفظ",
       "gloss_ja": null,
@@ -51374,7 +51374,7 @@
     },
     {
       "card_id": "lex:فَرَّق_1",
-      "surface_diac": "فَرَّق",
+      "surface_diac": "فَرَّقَ",
       "surface_bare": "فرق",
       "key": "فرق",
       "gloss_ja": null,
@@ -51416,7 +51416,7 @@
     },
     {
       "card_id": "lex:تَدَخَّل_1",
-      "surface_diac": "تَدَخَّل",
+      "surface_diac": "تَدَخَّلَ",
       "surface_bare": "تدخل",
       "key": "تدخل",
       "gloss_ja": null,
@@ -51472,7 +51472,7 @@
     },
     {
       "card_id": "lex:مَوَّن_1",
-      "surface_diac": "مَوَّن",
+      "surface_diac": "مَوَّنَ",
       "surface_bare": "مون",
       "key": "مون",
       "gloss_ja": null,
@@ -51528,7 +51528,7 @@
     },
     {
       "card_id": "lex:أَلَب-ui_1",
-      "surface_diac": "أَلَب",
+      "surface_diac": "أَلَبَ",
       "surface_bare": "ألب",
       "key": "الب",
       "gloss_ja": null,
@@ -51570,7 +51570,7 @@
     },
     {
       "card_id": "lex:رَزَق-u_1",
-      "surface_diac": "رَزَق",
+      "surface_diac": "رَزَقَ",
       "surface_bare": "رزق",
       "key": "رزق",
       "gloss_ja": null,
@@ -51738,7 +51738,7 @@
     },
     {
       "card_id": "lex:راجَع_1",
-      "surface_diac": "راجَع",
+      "surface_diac": "راجَعَ",
       "surface_bare": "راجع",
       "key": "راجع",
       "gloss_ja": null,
@@ -51752,7 +51752,7 @@
     },
     {
       "card_id": "lex:كَفَّر_1",
-      "surface_diac": "كَفَّر",
+      "surface_diac": "كَفَّرَ",
       "surface_bare": "كفر",
       "key": "كفر",
       "gloss_ja": null,
@@ -51892,7 +51892,7 @@
     },
     {
       "card_id": "lex:أَنْفَق_1",
-      "surface_diac": "أَنْفَق",
+      "surface_diac": "أَنْفَقَ",
       "surface_bare": "أنفق",
       "key": "انفق",
       "gloss_ja": null,
@@ -51906,7 +51906,7 @@
     },
     {
       "card_id": "lex:ٱِبْتَعَد_1",
-      "surface_diac": "ٱِبْتَعَد",
+      "surface_diac": "ٱِبْتَعَدَ",
       "surface_bare": "ٱبتعد",
       "key": "ابتعد",
       "gloss_ja": null,
@@ -52032,7 +52032,7 @@
     },
     {
       "card_id": "lex:تَعَيَّن_1",
-      "surface_diac": "تَعَيَّن",
+      "surface_diac": "تَعَيَّنَ",
       "surface_bare": "تعين",
       "key": "تعين",
       "gloss_ja": null,
@@ -52060,7 +52060,7 @@
     },
     {
       "card_id": "lex:نَشَط-u_1",
-      "surface_diac": "نَشَط",
+      "surface_diac": "نَشَطَ",
       "surface_bare": "نشط",
       "key": "نشط",
       "gloss_ja": null,
@@ -52130,7 +52130,7 @@
     },
     {
       "card_id": "lex:ٱِسْتَبْعَد_1",
-      "surface_diac": "ٱِسْتَبْعَد",
+      "surface_diac": "ٱِسْتَبْعَدَ",
       "surface_bare": "ٱستبعد",
       "key": "استبعد",
       "gloss_ja": null,
@@ -52158,7 +52158,7 @@
     },
     {
       "card_id": "lex:أَنْقَذ_1",
-      "surface_diac": "أَنْقَذ",
+      "surface_diac": "أَنْقَذَ",
       "surface_bare": "أنقذ",
       "key": "انقذ",
       "gloss_ja": null,
@@ -52214,7 +52214,7 @@
     },
     {
       "card_id": "lex:سَدَّد_1",
-      "surface_diac": "سَدَّد",
+      "surface_diac": "سَدَّدَ",
       "surface_bare": "سدد",
       "key": "سدد",
       "gloss_ja": null,
@@ -52270,7 +52270,7 @@
     },
     {
       "card_id": "lex:تَأَلَّف_1",
-      "surface_diac": "تَأَلَّف",
+      "surface_diac": "تَأَلَّفَ",
       "surface_bare": "تألف",
       "key": "تالف",
       "gloss_ja": null,
@@ -52312,7 +52312,7 @@
     },
     {
       "card_id": "lex:قابَل_1",
-      "surface_diac": "قابَل",
+      "surface_diac": "قابَلَ",
       "surface_bare": "قابل",
       "key": "قابل",
       "gloss_ja": null,
@@ -52326,7 +52326,7 @@
     },
     {
       "card_id": "lex:وَسَّع_1",
-      "surface_diac": "وَسَّع",
+      "surface_diac": "وَسَّعَ",
       "surface_bare": "وسع",
       "key": "وسع",
       "gloss_ja": null,
@@ -52340,7 +52340,7 @@
     },
     {
       "card_id": "lex:فَسَّر_1",
-      "surface_diac": "فَسَّر",
+      "surface_diac": "فَسَّرَ",
       "surface_bare": "فسر",
       "key": "فسر",
       "gloss_ja": null,
@@ -52424,7 +52424,7 @@
     },
     {
       "card_id": "lex:ٱُتُّخِذ_1",
-      "surface_diac": "ٱُتُّخِذ",
+      "surface_diac": "ٱُتُّخِذَ",
       "surface_bare": "ٱتخذ",
       "key": "اتخذ",
       "gloss_ja": null,
@@ -52438,7 +52438,7 @@
     },
     {
       "card_id": "lex:ٱِحْتَضَن_1",
-      "surface_diac": "ٱِحْتَضَن",
+      "surface_diac": "ٱِحْتَضَنَ",
       "surface_bare": "ٱحتضن",
       "key": "احتضن",
       "gloss_ja": null,
@@ -52480,7 +52480,7 @@
     },
     {
       "card_id": "lex:أَعْجَب_1",
-      "surface_diac": "أَعْجَب",
+      "surface_diac": "أَعْجَبَ",
       "surface_bare": "أعجب",
       "key": "اعجب",
       "gloss_ja": null,
@@ -52522,7 +52522,7 @@
     },
     {
       "card_id": "lex:تَوَجَّب_1",
-      "surface_diac": "تَوَجَّب",
+      "surface_diac": "تَوَجَّبَ",
       "surface_bare": "توجب",
       "key": "توجب",
       "gloss_ja": null,
@@ -52578,7 +52578,7 @@
     },
     {
       "card_id": "lex:تَصَدَّر_1",
-      "surface_diac": "تَصَدَّر",
+      "surface_diac": "تَصَدَّرَ",
       "surface_bare": "تصدر",
       "key": "تصدر",
       "gloss_ja": null,
@@ -52606,7 +52606,7 @@
     },
     {
       "card_id": "lex:جَسَّد_1",
-      "surface_diac": "جَسَّد",
+      "surface_diac": "جَسَّدَ",
       "surface_bare": "جسد",
       "key": "جسد",
       "gloss_ja": null,
@@ -52718,7 +52718,7 @@
     },
     {
       "card_id": "lex:صَحِب-a_1",
-      "surface_diac": "صَحِب",
+      "surface_diac": "صَحِبَ",
       "surface_bare": "صحب",
       "key": "صحب",
       "gloss_ja": null,
@@ -52746,7 +52746,7 @@
     },
     {
       "card_id": "lex:لَمَّح_1",
-      "surface_diac": "لَمَّح",
+      "surface_diac": "لَمَّحَ",
       "surface_bare": "لمح",
       "key": "لمح",
       "gloss_ja": null,
@@ -52802,7 +52802,7 @@
     },
     {
       "card_id": "lex:ناشَد_1",
-      "surface_diac": "ناشَد",
+      "surface_diac": "ناشَدَ",
       "surface_bare": "ناشد",
       "key": "ناشد",
       "gloss_ja": null,
@@ -52816,7 +52816,7 @@
     },
     {
       "card_id": "lex:حارَب_1",
-      "surface_diac": "حارَب",
+      "surface_diac": "حارَبَ",
       "surface_bare": "حارب",
       "key": "حارب",
       "gloss_ja": null,
@@ -52872,7 +52872,7 @@
     },
     {
       "card_id": "lex:ٱِعْتَذَر_1",
-      "surface_diac": "ٱِعْتَذَر",
+      "surface_diac": "ٱِعْتَذَرَ",
       "surface_bare": "ٱعتذر",
       "key": "اعتذر",
       "gloss_ja": null,
@@ -52998,7 +52998,7 @@
     },
     {
       "card_id": "lex:بيع_1",
-      "surface_diac": "بيع",
+      "surface_diac": "بيعَ",
       "surface_bare": "بيع",
       "key": "بيع",
       "gloss_ja": null,
@@ -53096,7 +53096,7 @@
     },
     {
       "card_id": "lex:أَزال_1",
-      "surface_diac": "أَزال",
+      "surface_diac": "أَزالَ",
       "surface_bare": "أزال",
       "key": "ازال",
       "gloss_ja": null,
@@ -53222,7 +53222,7 @@
     },
     {
       "card_id": "lex:صَرَخ-u_1",
-      "surface_diac": "صَرَخ",
+      "surface_diac": "صَرَخَ",
       "surface_bare": "صرخ",
       "key": "صرخ",
       "gloss_ja": null,
@@ -53236,7 +53236,7 @@
     },
     {
       "card_id": "lex:ٱِخْتَصّ_1",
-      "surface_diac": "ٱِخْتَصّ",
+      "surface_diac": "ٱِخْتَصَّ",
       "surface_bare": "ٱختص",
       "key": "اختص",
       "gloss_ja": null,
@@ -53600,7 +53600,7 @@
     },
     {
       "card_id": "lex:تَغَلَّب_1",
-      "surface_diac": "تَغَلَّب",
+      "surface_diac": "تَغَلَّبَ",
       "surface_bare": "تغلب",
       "key": "تغلب",
       "gloss_ja": null,
@@ -53670,7 +53670,7 @@
     },
     {
       "card_id": "lex:أَساء_1",
-      "surface_diac": "أَساء",
+      "surface_diac": "أَساءَ",
       "surface_bare": "أساء",
       "key": "اساء",
       "gloss_ja": null,
@@ -53782,7 +53782,7 @@
     },
     {
       "card_id": "lex:هَنَّأ_1",
-      "surface_diac": "هَنَّأ",
+      "surface_diac": "هَنَّأَ",
       "surface_bare": "هنأ",
       "key": "هنا",
       "gloss_ja": null,
@@ -53838,7 +53838,7 @@
     },
     {
       "card_id": "lex:أَخْطَأ_1",
-      "surface_diac": "أَخْطَأ",
+      "surface_diac": "أَخْطَأَ",
       "surface_bare": "أخطأ",
       "key": "اخطا",
       "gloss_ja": null,
@@ -53880,7 +53880,7 @@
     },
     {
       "card_id": "lex:حَتَّم_1",
-      "surface_diac": "حَتَّم",
+      "surface_diac": "حَتَّمَ",
       "surface_bare": "حتم",
       "key": "حتم",
       "gloss_ja": null,
@@ -53894,7 +53894,7 @@
     },
     {
       "card_id": "lex:تَأَلَّق_1",
-      "surface_diac": "تَأَلَّق",
+      "surface_diac": "تَأَلَّقَ",
       "surface_bare": "تألق",
       "key": "تالق",
       "gloss_ja": null,
@@ -53936,7 +53936,7 @@
     },
     {
       "card_id": "lex:جاب-u_1",
-      "surface_diac": "جاب",
+      "surface_diac": "جابَ",
       "surface_bare": "جاب",
       "key": "جاب",
       "gloss_ja": null,
@@ -54006,7 +54006,7 @@
     },
     {
       "card_id": "lex:هَبَط-ui_1",
-      "surface_diac": "هَبَط",
+      "surface_diac": "هَبَطَ",
       "surface_bare": "هبط",
       "key": "هبط",
       "gloss_ja": null,
@@ -54048,7 +54048,7 @@
     },
     {
       "card_id": "lex:رَوَّج_1",
-      "surface_diac": "رَوَّج",
+      "surface_diac": "رَوَّجَ",
       "surface_bare": "روج",
       "key": "روج",
       "gloss_ja": null,
@@ -54090,7 +54090,7 @@
     },
     {
       "card_id": "lex:تَخَيَّل_1",
-      "surface_diac": "تَخَيَّل",
+      "surface_diac": "تَخَيَّلَ",
       "surface_bare": "تخيل",
       "key": "تخيل",
       "gloss_ja": null,
@@ -54146,7 +54146,7 @@
     },
     {
       "card_id": "lex:شَيَّع_1",
-      "surface_diac": "شَيَّع",
+      "surface_diac": "شَيَّعَ",
       "surface_bare": "شيع",
       "key": "شيع",
       "gloss_ja": null,
@@ -54244,7 +54244,7 @@
     },
     {
       "card_id": "lex:تَطَوَّر_1",
-      "surface_diac": "تَطَوَّر",
+      "surface_diac": "تَطَوَّرَ",
       "surface_bare": "تطور",
       "key": "تطور",
       "gloss_ja": null,
@@ -54426,7 +54426,7 @@
     },
     {
       "card_id": "lex:أَعْقَب_1",
-      "surface_diac": "أَعْقَب",
+      "surface_diac": "أَعْقَبَ",
       "surface_bare": "أعقب",
       "key": "اعقب",
       "gloss_ja": null,
@@ -54440,7 +54440,7 @@
     },
     {
       "card_id": "lex:جال-u_1",
-      "surface_diac": "جال",
+      "surface_diac": "جالَ",
       "surface_bare": "جال",
       "key": "جال",
       "gloss_ja": null,
@@ -54496,7 +54496,7 @@
     },
     {
       "card_id": "lex:سَلَك-u_1",
-      "surface_diac": "سَلَك",
+      "surface_diac": "سَلَكَ",
       "surface_bare": "سلك",
       "key": "سلك",
       "gloss_ja": null,
@@ -54636,7 +54636,7 @@
     },
     {
       "card_id": "lex:جَدُر-u_1",
-      "surface_diac": "جَدُر",
+      "surface_diac": "جَدُرَ",
       "surface_bare": "جدر",
       "key": "جدر",
       "gloss_ja": null,
@@ -54678,7 +54678,7 @@
     },
     {
       "card_id": "lex:حاز-u_1",
-      "surface_diac": "حاز",
+      "surface_diac": "حازَ",
       "surface_bare": "حاز",
       "key": "حاز",
       "gloss_ja": null,
@@ -54692,7 +54692,7 @@
     },
     {
       "card_id": "lex:ٱِنْطَبَق_1",
-      "surface_diac": "ٱِنْطَبَق",
+      "surface_diac": "ٱِنْطَبَقَ",
       "surface_bare": "ٱنطبق",
       "key": "انطبق",
       "gloss_ja": null,
@@ -54734,7 +54734,7 @@
     },
     {
       "card_id": "lex:دَقّ-u_1",
-      "surface_diac": "دَقّ",
+      "surface_diac": "دَقَّ",
       "surface_bare": "دق",
       "key": "دق",
       "gloss_ja": null,
@@ -54748,7 +54748,7 @@
     },
     {
       "card_id": "lex:بَرَّأ_1",
-      "surface_diac": "بَرَّأ",
+      "surface_diac": "بَرَّأَ",
       "surface_bare": "برأ",
       "key": "برا",
       "gloss_ja": null,
@@ -54776,7 +54776,7 @@
     },
     {
       "card_id": "lex:مَأَن-a_1",
-      "surface_diac": "مَأَن",
+      "surface_diac": "مَأَنَ",
       "surface_bare": "مأن",
       "key": "مان",
       "gloss_ja": null,
@@ -54790,7 +54790,7 @@
     },
     {
       "card_id": "lex:وَلَس-i_1",
-      "surface_diac": "وَلَس",
+      "surface_diac": "وَلَسَ",
       "surface_bare": "ولس",
       "key": "ولس",
       "gloss_ja": null,
@@ -54986,7 +54986,7 @@
     },
     {
       "card_id": "lex:جَبَه-a_1",
-      "surface_diac": "جَبَه",
+      "surface_diac": "جَبَهَ",
       "surface_bare": "جبه",
       "key": "جبه",
       "gloss_ja": null,
@@ -55140,7 +55140,7 @@
     },
     {
       "card_id": "lex:هَيَّأ_1",
-      "surface_diac": "هَيَّأ",
+      "surface_diac": "هَيَّأَ",
       "surface_bare": "هيأ",
       "key": "هيا",
       "gloss_ja": null,
@@ -55168,7 +55168,7 @@
     },
     {
       "card_id": "lex:أَعاق_1",
-      "surface_diac": "أَعاق",
+      "surface_diac": "أَعاقَ",
       "surface_bare": "أعاق",
       "key": "اعاق",
       "gloss_ja": null,
@@ -55210,7 +55210,7 @@
     },
     {
       "card_id": "lex:زَحَل_1",
-      "surface_diac": "زَحَل",
+      "surface_diac": "زَحَلَ",
       "surface_bare": "زحل",
       "key": "زحل",
       "gloss_ja": null,
@@ -55238,7 +55238,7 @@
     },
     {
       "card_id": "lex:كَفَل-u_1",
-      "surface_diac": "كَفَل",
+      "surface_diac": "كَفَلَ",
       "surface_bare": "كفل",
       "key": "كفل",
       "gloss_ja": null,
@@ -55490,7 +55490,7 @@
     },
     {
       "card_id": "lex:حَيّ-a_1",
-      "surface_diac": "حَيّ",
+      "surface_diac": "حَيَّ",
       "surface_bare": "حي",
       "key": "حي",
       "gloss_ja": null,
@@ -55700,7 +55700,7 @@
     },
     {
       "card_id": "lex:ٱِنْتَصَر_1",
-      "surface_diac": "ٱِنْتَصَر",
+      "surface_diac": "ٱِنْتَصَرَ",
       "surface_bare": "ٱنتصر",
       "key": "انتصر",
       "gloss_ja": null,
@@ -55812,7 +55812,7 @@
     },
     {
       "card_id": "lex:أَسَّس_1",
-      "surface_diac": "أَسَّس",
+      "surface_diac": "أَسَّسَ",
       "surface_bare": "أسس",
       "key": "اسس",
       "gloss_ja": null,
@@ -55868,7 +55868,7 @@
     },
     {
       "card_id": "lex:تَوَّج_1",
-      "surface_diac": "تَوَّج",
+      "surface_diac": "تَوَّجَ",
       "surface_bare": "توج",
       "key": "توج",
       "gloss_ja": null,
@@ -55910,7 +55910,7 @@
     },
     {
       "card_id": "lex:رَسَم-u_2",
-      "surface_diac": "رَسَم",
+      "surface_diac": "رَسَمَ",
       "surface_bare": "رسم",
       "key": "رسم",
       "gloss_ja": null,
@@ -56050,7 +56050,7 @@
     },
     {
       "card_id": "lex:خاطَب_1",
-      "surface_diac": "خاطَب",
+      "surface_diac": "خاطَبَ",
       "surface_bare": "خاطب",
       "key": "خاطب",
       "gloss_ja": null,
@@ -56106,7 +56106,7 @@
     },
     {
       "card_id": "lex:حَسِس_1",
-      "surface_diac": "حَسِس",
+      "surface_diac": "حَسِسَ",
       "surface_bare": "حسس",
       "key": "حسس",
       "gloss_ja": null,
@@ -56176,7 +56176,7 @@
     },
     {
       "card_id": "lex:أَحْسَن_1",
-      "surface_diac": "أَحْسَن",
+      "surface_diac": "أَحْسَنَ",
       "surface_bare": "أحسن",
       "key": "احسن",
       "gloss_ja": null,
@@ -56274,7 +56274,7 @@
     },
     {
       "card_id": "lex:ٱِسْتَعان_1",
-      "surface_diac": "ٱِسْتَعان",
+      "surface_diac": "ٱِسْتَعانَ",
       "surface_bare": "ٱستعان",
       "key": "استعان",
       "gloss_ja": null,
@@ -56330,7 +56330,7 @@
     },
     {
       "card_id": "lex:تَساقَط_1",
-      "surface_diac": "تَساقَط",
+      "surface_diac": "تَساقَطَ",
       "surface_bare": "تساقط",
       "key": "تساقط",
       "gloss_ja": null,
@@ -56414,7 +56414,7 @@
     },
     {
       "card_id": "lex:تَكَرَّر_1",
-      "surface_diac": "تَكَرَّر",
+      "surface_diac": "تَكَرَّرَ",
       "surface_bare": "تكرر",
       "key": "تكرر",
       "gloss_ja": null,
@@ -56526,7 +56526,7 @@
     },
     {
       "card_id": "lex:زَرَع-a_1",
-      "surface_diac": "زَرَع",
+      "surface_diac": "زَرَعَ",
       "surface_bare": "زرع",
       "key": "زرع",
       "gloss_ja": null,
@@ -56610,7 +56610,7 @@
     },
     {
       "card_id": "lex:سَرَق-i_1",
-      "surface_diac": "سَرَق",
+      "surface_diac": "سَرَقَ",
       "surface_bare": "سرق",
       "key": "سرق",
       "gloss_ja": null,
@@ -56680,7 +56680,7 @@
     },
     {
       "card_id": "lex:ٱِنْتَخَب_1",
-      "surface_diac": "ٱِنْتَخَب",
+      "surface_diac": "ٱِنْتَخَبَ",
       "surface_bare": "ٱنتخب",
       "key": "انتخب",
       "gloss_ja": null,
@@ -56694,7 +56694,7 @@
     },
     {
       "card_id": "lex:ٱِنْسَحَب_1",
-      "surface_diac": "ٱِنْسَحَب",
+      "surface_diac": "ٱِنْسَحَبَ",
       "surface_bare": "ٱنسحب",
       "key": "انسحب",
       "gloss_ja": null,
@@ -56708,7 +56708,7 @@
     },
     {
       "card_id": "lex:دَشَّن_1",
-      "surface_diac": "دَشَّن",
+      "surface_diac": "دَشَّنَ",
       "surface_bare": "دشن",
       "key": "دشن",
       "gloss_ja": null,
@@ -57114,7 +57114,7 @@
     },
     {
       "card_id": "lex:ٱِحْتَمَل_1",
-      "surface_diac": "ٱِحْتَمَل",
+      "surface_diac": "ٱِحْتَمَلَ",
       "surface_bare": "ٱحتمل",
       "key": "احتمل",
       "gloss_ja": null,
@@ -57184,7 +57184,7 @@
     },
     {
       "card_id": "lex:نَشَأ-a_1",
-      "surface_diac": "نَشَأ",
+      "surface_diac": "نَشَأَ",
       "surface_bare": "نشأ",
       "key": "نشا",
       "gloss_ja": null,
@@ -57240,7 +57240,7 @@
     },
     {
       "card_id": "lex:سَلَّط_1",
-      "surface_diac": "سَلَّط",
+      "surface_diac": "سَلَّطَ",
       "surface_bare": "سلط",
       "key": "سلط",
       "gloss_ja": null,
@@ -57436,7 +57436,7 @@
     },
     {
       "card_id": "lex:ٱِلْتَحَق_1",
-      "surface_diac": "ٱِلْتَحَق",
+      "surface_diac": "ٱِلْتَحَقَ",
       "surface_bare": "ٱلتحق",
       "key": "التحق",
       "gloss_ja": null,
@@ -57506,7 +57506,7 @@
     },
     {
       "card_id": "lex:نَشّ-i_1",
-      "surface_diac": "نَشّ",
+      "surface_diac": "نَشَّ",
       "surface_bare": "نش",
       "key": "نش",
       "gloss_ja": null,
@@ -57534,7 +57534,7 @@
     },
     {
       "card_id": "lex:صَعِد-a_1",
-      "surface_diac": "صَعِد",
+      "surface_diac": "صَعِدَ",
       "surface_bare": "صعد",
       "key": "صعد",
       "gloss_ja": null,
@@ -57576,7 +57576,7 @@
     },
     {
       "card_id": "lex:ٱِكْتَمَل_1",
-      "surface_diac": "ٱِكْتَمَل",
+      "surface_diac": "ٱِكْتَمَلَ",
       "surface_bare": "ٱكتمل",
       "key": "اكتمل",
       "gloss_ja": null,
@@ -57604,7 +57604,7 @@
     },
     {
       "card_id": "lex:حَسِب-i_1",
-      "surface_diac": "حَسِب",
+      "surface_diac": "حَسِبَ",
       "surface_bare": "حسب",
       "key": "حسب",
       "gloss_ja": null,
@@ -57702,7 +57702,7 @@
     },
     {
       "card_id": "lex:ساق-u_1",
-      "surface_diac": "ساق",
+      "surface_diac": "ساقَ",
       "surface_bare": "ساق",
       "key": "ساق",
       "gloss_ja": null,
@@ -57716,7 +57716,7 @@
     },
     {
       "card_id": "lex:نَسَب-ui_1",
-      "surface_diac": "نَسَب",
+      "surface_diac": "نَسَبَ",
       "surface_bare": "نسب",
       "key": "نسب",
       "gloss_ja": null,
@@ -57786,7 +57786,7 @@
     },
     {
       "card_id": "lex:أَصَرّ_1",
-      "surface_diac": "أَصَرّ",
+      "surface_diac": "أَصَرَّ",
       "surface_bare": "أصر",
       "key": "اصر",
       "gloss_ja": null,
@@ -57954,7 +57954,7 @@
     },
     {
       "card_id": "lex:ٱِسْتَكْمَل_1",
-      "surface_diac": "ٱِسْتَكْمَل",
+      "surface_diac": "ٱِسْتَكْمَلَ",
       "surface_bare": "ٱستكمل",
       "key": "استكمل",
       "gloss_ja": null,
@@ -57982,7 +57982,7 @@
     },
     {
       "card_id": "lex:نَدّ-i_1",
-      "surface_diac": "نَدّ",
+      "surface_diac": "نَدَّ",
       "surface_bare": "ند",
       "key": "ند",
       "gloss_ja": null,
@@ -58010,7 +58010,7 @@
     },
     {
       "card_id": "lex:لاق-i_1",
-      "surface_diac": "لاق",
+      "surface_diac": "لاقَ",
       "surface_bare": "لاق",
       "key": "لاق",
       "gloss_ja": null,
@@ -58052,7 +58052,7 @@
     },
     {
       "card_id": "lex:نَقَص-u_1",
-      "surface_diac": "نَقَص",
+      "surface_diac": "نَقَصَ",
       "surface_bare": "نقص",
       "key": "نقص",
       "gloss_ja": null,
@@ -58080,7 +58080,7 @@
     },
     {
       "card_id": "lex:خَفَّف_1",
-      "surface_diac": "خَفَّف",
+      "surface_diac": "خَفَّفَ",
       "surface_bare": "خفف",
       "key": "خفف",
       "gloss_ja": null,
@@ -58122,7 +58122,7 @@
     },
     {
       "card_id": "lex:تَشَكَّل_1",
-      "surface_diac": "تَشَكَّل",
+      "surface_diac": "تَشَكَّلَ",
       "surface_bare": "تشكل",
       "key": "تشكل",
       "gloss_ja": null,
@@ -58150,7 +58150,7 @@
     },
     {
       "card_id": "lex:ٱِسْتَشْهَد_1",
-      "surface_diac": "ٱِسْتَشْهَد",
+      "surface_diac": "ٱِسْتَشْهَدَ",
       "surface_bare": "ٱستشهد",
       "key": "استشهد",
       "gloss_ja": null,
@@ -58234,7 +58234,7 @@
     },
     {
       "card_id": "lex:خَرَق-iu_1",
-      "surface_diac": "خَرَق",
+      "surface_diac": "خَرَقَ",
       "surface_bare": "خرق",
       "key": "خرق",
       "gloss_ja": null,
@@ -58332,7 +58332,7 @@
     },
     {
       "card_id": "lex:تَرْجَم_1",
-      "surface_diac": "تَرْجَم",
+      "surface_diac": "تَرْجَمَ",
       "surface_bare": "ترجم",
       "key": "ترجم",
       "gloss_ja": null,
@@ -58346,7 +58346,7 @@
     },
     {
       "card_id": "lex:كَفّ-u_1",
-      "surface_diac": "كَفّ",
+      "surface_diac": "كَفَّ",
       "surface_bare": "كف",
       "key": "كف",
       "gloss_ja": null,
@@ -58472,7 +58472,7 @@
     },
     {
       "card_id": "lex:نَوَّه_1",
-      "surface_diac": "نَوَّه",
+      "surface_diac": "نَوَّهَ",
       "surface_bare": "نوه",
       "key": "نوه",
       "gloss_ja": null,
@@ -58486,7 +58486,7 @@
     },
     {
       "card_id": "lex:ٱِتَّسَع_1",
-      "surface_diac": "ٱِتَّسَع",
+      "surface_diac": "ٱِتَّسَعَ",
       "surface_bare": "ٱتسع",
       "key": "اتسع",
       "gloss_ja": null,
@@ -58528,7 +58528,7 @@
     },
     {
       "card_id": "lex:جَلَد-i_1",
-      "surface_diac": "جَلَد",
+      "surface_diac": "جَلَدَ",
       "surface_bare": "جلد",
       "key": "جلد",
       "gloss_ja": null,
@@ -58654,7 +58654,7 @@
     },
     {
       "card_id": "lex:بَوَّر_1",
-      "surface_diac": "بَوَّر",
+      "surface_diac": "بَوَّرَ",
       "surface_bare": "بور",
       "key": "بور",
       "gloss_ja": null,
@@ -58682,7 +58682,7 @@
     },
     {
       "card_id": "lex:رَأَس-ai_1",
-      "surface_diac": "رَأَس",
+      "surface_diac": "رَأَسَ",
       "surface_bare": "رأس",
       "key": "راس",
       "gloss_ja": null,
@@ -58934,7 +58934,7 @@
     },
     {
       "card_id": "lex:بَرَّر_1",
-      "surface_diac": "بَرَّر",
+      "surface_diac": "بَرَّرَ",
       "surface_bare": "برر",
       "key": "برر",
       "gloss_ja": null,
@@ -59032,7 +59032,7 @@
     },
     {
       "card_id": "lex:رَجَّح_1",
-      "surface_diac": "رَجَّح",
+      "surface_diac": "رَجَّحَ",
       "surface_bare": "رجح",
       "key": "رجح",
       "gloss_ja": null,
@@ -59102,7 +59102,7 @@
     },
     {
       "card_id": "lex:ٱِلْتَقَط_1",
-      "surface_diac": "ٱِلْتَقَط",
+      "surface_diac": "ٱِلْتَقَطَ",
       "surface_bare": "ٱلتقط",
       "key": "التقط",
       "gloss_ja": null,
@@ -59144,7 +59144,7 @@
     },
     {
       "card_id": "lex:راقَب_1",
-      "surface_diac": "راقَب",
+      "surface_diac": "راقَبَ",
       "surface_bare": "راقب",
       "key": "راقب",
       "gloss_ja": null,
@@ -59158,7 +59158,7 @@
     },
     {
       "card_id": "lex:فَضَح-a_1",
-      "surface_diac": "فَضَح",
+      "surface_diac": "فَضَحَ",
       "surface_bare": "فضح",
       "key": "فضح",
       "gloss_ja": null,
@@ -59340,7 +59340,7 @@
     },
     {
       "card_id": "lex:عادَل_1",
-      "surface_diac": "عادَل",
+      "surface_diac": "عادَلَ",
       "surface_bare": "عادل",
       "key": "عادل",
       "gloss_ja": null,
@@ -59662,7 +59662,7 @@
     },
     {
       "card_id": "lex:ٱِسْتَغْفَر_1",
-      "surface_diac": "ٱِسْتَغْفَر",
+      "surface_diac": "ٱِسْتَغْفَرَ",
       "surface_bare": "ٱستغفر",
       "key": "استغفر",
       "gloss_ja": null,
@@ -59718,7 +59718,7 @@
     },
     {
       "card_id": "lex:ٱِنْدَلَع_1",
-      "surface_diac": "ٱِنْدَلَع",
+      "surface_diac": "ٱِنْدَلَعَ",
       "surface_bare": "ٱندلع",
       "key": "اندلع",
       "gloss_ja": null,
@@ -59746,7 +59746,7 @@
     },
     {
       "card_id": "lex:عَبَّد_1",
-      "surface_diac": "عَبَّد",
+      "surface_diac": "عَبَّدَ",
       "surface_bare": "عبد",
       "key": "عبد",
       "gloss_ja": null,
@@ -59760,7 +59760,7 @@
     },
     {
       "card_id": "lex:ٱِسْتَهَلّ_1",
-      "surface_diac": "ٱِسْتَهَلّ",
+      "surface_diac": "ٱِسْتَهَلَّ",
       "surface_bare": "ٱستهل",
       "key": "استهل",
       "gloss_ja": null,
@@ -59872,7 +59872,7 @@
     },
     {
       "card_id": "lex:ٱِفْتَقَد_1",
-      "surface_diac": "ٱِفْتَقَد",
+      "surface_diac": "ٱِفْتَقَدَ",
       "surface_bare": "ٱفتقد",
       "key": "افتقد",
       "gloss_ja": null,
@@ -59900,7 +59900,7 @@
     },
     {
       "card_id": "lex:رَيَّم_1",
-      "surface_diac": "رَيَّم",
+      "surface_diac": "رَيَّمَ",
       "surface_bare": "ريم",
       "key": "ريم",
       "gloss_ja": null,
@@ -59998,7 +59998,7 @@
     },
     {
       "card_id": "lex:تَعِب-a_1",
-      "surface_diac": "تَعِب",
+      "surface_diac": "تَعِبَ",
       "surface_bare": "تعب",
       "key": "تعب",
       "gloss_ja": null,
@@ -60138,7 +60138,7 @@
     },
     {
       "card_id": "lex:حَجَب-u_1",
-      "surface_diac": "حَجَب",
+      "surface_diac": "حَجَبَ",
       "surface_bare": "حجب",
       "key": "حجب",
       "gloss_ja": null,
@@ -60180,7 +60180,7 @@
     },
     {
       "card_id": "lex:عَجَّل_1",
-      "surface_diac": "عَجَّل",
+      "surface_diac": "عَجَّلَ",
       "surface_bare": "عجل",
       "key": "عجل",
       "gloss_ja": null,
@@ -60320,7 +60320,7 @@
     },
     {
       "card_id": "lex:شاف_1",
-      "surface_diac": "شاف",
+      "surface_diac": "شافَ",
       "surface_bare": "شاف",
       "key": "شاف",
       "gloss_ja": null,
@@ -60348,7 +60348,7 @@
     },
     {
       "card_id": "lex:جَلَب-iu_1",
-      "surface_diac": "جَلَب",
+      "surface_diac": "جَلَبَ",
       "surface_bare": "جلب",
       "key": "جلب",
       "gloss_ja": null,
@@ -60544,7 +60544,7 @@
     },
     {
       "card_id": "lex:صان-u_1",
-      "surface_diac": "صان",
+      "surface_diac": "صانَ",
       "surface_bare": "صان",
       "key": "صان",
       "gloss_ja": null,
@@ -60614,7 +60614,7 @@
     },
     {
       "card_id": "lex:طار-i_1",
-      "surface_diac": "طار",
+      "surface_diac": "طارَ",
       "surface_bare": "طار",
       "key": "طار",
       "gloss_ja": null,
@@ -60656,7 +60656,7 @@
     },
     {
       "card_id": "lex:هَزَم-i_1",
-      "surface_diac": "هَزَم",
+      "surface_diac": "هَزَمَ",
       "surface_bare": "هزم",
       "key": "هزم",
       "gloss_ja": null,
@@ -60740,7 +60740,7 @@
     },
     {
       "card_id": "lex:أَحْرَق_1",
-      "surface_diac": "أَحْرَق",
+      "surface_diac": "أَحْرَقَ",
       "surface_bare": "أحرق",
       "key": "احرق",
       "gloss_ja": null,
@@ -60796,7 +60796,7 @@
     },
     {
       "card_id": "lex:نَبَّه_1",
-      "surface_diac": "نَبَّه",
+      "surface_diac": "نَبَّهَ",
       "surface_bare": "نبه",
       "key": "نبه",
       "gloss_ja": null,
@@ -60810,7 +60810,7 @@
     },
     {
       "card_id": "lex:طالَع_1",
-      "surface_diac": "طالَع",
+      "surface_diac": "طالَعَ",
       "surface_bare": "طالع",
       "key": "طالع",
       "gloss_ja": null,
@@ -60894,7 +60894,7 @@
     },
     {
       "card_id": "lex:آب-u_1",
-      "surface_diac": "آب",
+      "surface_diac": "آبَ",
       "surface_bare": "آب",
       "key": "اب",
       "gloss_ja": null,
@@ -60936,7 +60936,7 @@
     },
     {
       "card_id": "lex:حَقَن-iu_1",
-      "surface_diac": "حَقَن",
+      "surface_diac": "حَقَنَ",
       "surface_bare": "حقن",
       "key": "حقن",
       "gloss_ja": null,
@@ -60964,7 +60964,7 @@
     },
     {
       "card_id": "lex:أَضْعَف_1",
-      "surface_diac": "أَضْعَف",
+      "surface_diac": "أَضْعَفَ",
       "surface_bare": "أضعف",
       "key": "اضعف",
       "gloss_ja": null,
@@ -61048,7 +61048,7 @@
     },
     {
       "card_id": "lex:رَخَّص_1",
-      "surface_diac": "رَخَّص",
+      "surface_diac": "رَخَّصَ",
       "surface_bare": "رخص",
       "key": "رخص",
       "gloss_ja": null,
@@ -61244,7 +61244,7 @@
     },
     {
       "card_id": "lex:بَدَع_1",
-      "surface_diac": "بَدَع",
+      "surface_diac": "بَدَعَ",
       "surface_bare": "بدع",
       "key": "بدع",
       "gloss_ja": null,
@@ -61398,7 +61398,7 @@
     },
     {
       "card_id": "lex:ٱِمْتاز_1",
-      "surface_diac": "ٱِمْتاز",
+      "surface_diac": "ٱِمْتازَ",
       "surface_bare": "ٱمتاز",
       "key": "امتاز",
       "gloss_ja": null,
@@ -61454,7 +61454,7 @@
     },
     {
       "card_id": "lex:ذَبَح-a_1",
-      "surface_diac": "ذَبَح",
+      "surface_diac": "ذَبَحَ",
       "surface_bare": "ذبح",
       "key": "ذبح",
       "gloss_ja": null,
@@ -61538,7 +61538,7 @@
     },
     {
       "card_id": "lex:تَعاوَن_1",
-      "surface_diac": "تَعاوَن",
+      "surface_diac": "تَعاوَنَ",
       "surface_bare": "تعاون",
       "key": "تعاون",
       "gloss_ja": null,
@@ -61622,7 +61622,7 @@
     },
     {
       "card_id": "lex:شَلّ-u_1",
-      "surface_diac": "شَلّ",
+      "surface_diac": "شَلَّ",
       "surface_bare": "شل",
       "key": "شل",
       "gloss_ja": null,
@@ -61650,7 +61650,7 @@
     },
     {
       "card_id": "lex:ٱِمْتَنَع_1",
-      "surface_diac": "ٱِمْتَنَع",
+      "surface_diac": "ٱِمْتَنَعَ",
       "surface_bare": "ٱمتنع",
       "key": "امتنع",
       "gloss_ja": null,
@@ -61762,7 +61762,7 @@
     },
     {
       "card_id": "lex:مَكَّن_1",
-      "surface_diac": "مَكَّن",
+      "surface_diac": "مَكَّنَ",
       "surface_bare": "مكن",
       "key": "مكن",
       "gloss_ja": null,
@@ -61790,7 +61790,7 @@
     },
     {
       "card_id": "lex:ٱِنْعَقَد_1",
-      "surface_diac": "ٱِنْعَقَد",
+      "surface_diac": "ٱِنْعَقَدَ",
       "surface_bare": "ٱنعقد",
       "key": "انعقد",
       "gloss_ja": null,
@@ -61888,7 +61888,7 @@
     },
     {
       "card_id": "lex:ٱِسْتَنْكَر_1",
-      "surface_diac": "ٱِسْتَنْكَر",
+      "surface_diac": "ٱِسْتَنْكَرَ",
       "surface_bare": "ٱستنكر",
       "key": "استنكر",
       "gloss_ja": null,
@@ -61902,7 +61902,7 @@
     },
     {
       "card_id": "lex:مَهَّد_1",
-      "surface_diac": "مَهَّد",
+      "surface_diac": "مَهَّدَ",
       "surface_bare": "مهد",
       "key": "مهد",
       "gloss_ja": null,
@@ -62014,7 +62014,7 @@
     },
     {
       "card_id": "lex:ضاق_1",
-      "surface_diac": "ضاق",
+      "surface_diac": "ضاقَ",
       "surface_bare": "ضاق",
       "key": "ضاق",
       "gloss_ja": null,
@@ -62042,7 +62042,7 @@
     },
     {
       "card_id": "lex:تَصَرَّف_1",
-      "surface_diac": "تَصَرَّف",
+      "surface_diac": "تَصَرَّفَ",
       "surface_bare": "تصرف",
       "key": "تصرف",
       "gloss_ja": null,
@@ -62154,7 +62154,7 @@
     },
     {
       "card_id": "lex:مَتَع-a_1",
-      "surface_diac": "مَتَع",
+      "surface_diac": "مَتَعَ",
       "surface_bare": "متع",
       "key": "متع",
       "gloss_ja": null,
@@ -62168,7 +62168,7 @@
     },
     {
       "card_id": "lex:زَوَّد_1",
-      "surface_diac": "زَوَّد",
+      "surface_diac": "زَوَّدَ",
       "surface_bare": "زود",
       "key": "زود",
       "gloss_ja": null,
@@ -62350,7 +62350,7 @@
     },
     {
       "card_id": "lex:أَطال_1",
-      "surface_diac": "أَطال",
+      "surface_diac": "أَطالَ",
       "surface_bare": "أطال",
       "key": "اطال",
       "gloss_ja": null,
@@ -62462,7 +62462,7 @@
     },
     {
       "card_id": "lex:قَسَّم_1",
-      "surface_diac": "قَسَّم",
+      "surface_diac": "قَسَّمَ",
       "surface_bare": "قسم",
       "key": "قسم",
       "gloss_ja": null,
@@ -62490,7 +62490,7 @@
     },
     {
       "card_id": "lex:حَلَّق_1",
-      "surface_diac": "حَلَّق",
+      "surface_diac": "حَلَّقَ",
       "surface_bare": "حلق",
       "key": "حلق",
       "gloss_ja": null,
@@ -62518,7 +62518,7 @@
     },
     {
       "card_id": "lex:ٱِنْفَجَر_1",
-      "surface_diac": "ٱِنْفَجَر",
+      "surface_diac": "ٱِنْفَجَرَ",
       "surface_bare": "ٱنفجر",
       "key": "انفجر",
       "gloss_ja": null,
@@ -62574,7 +62574,7 @@
     },
     {
       "card_id": "lex:غَمَر-u_2",
-      "surface_diac": "غَمَر",
+      "surface_diac": "غَمَرَ",
       "surface_bare": "غمر",
       "key": "غمر",
       "gloss_ja": null,
@@ -62630,7 +62630,7 @@
     },
     {
       "card_id": "lex:كَسَر-i_1",
-      "surface_diac": "كَسَر",
+      "surface_diac": "كَسَرَ",
       "surface_bare": "كسر",
       "key": "كسر",
       "gloss_ja": null,
@@ -62658,7 +62658,7 @@
     },
     {
       "card_id": "lex:سَخَّر_1",
-      "surface_diac": "سَخَّر",
+      "surface_diac": "سَخَّرَ",
       "surface_bare": "سخر",
       "key": "سخر",
       "gloss_ja": null,
@@ -62700,7 +62700,7 @@
     },
     {
       "card_id": "lex:لاح-u_1",
-      "surface_diac": "لاح",
+      "surface_diac": "لاحَ",
       "surface_bare": "لاح",
       "key": "لاح",
       "gloss_ja": null,
@@ -62770,7 +62770,7 @@
     },
     {
       "card_id": "lex:تَخَلَّل_1",
-      "surface_diac": "تَخَلَّل",
+      "surface_diac": "تَخَلَّلَ",
       "surface_bare": "تخلل",
       "key": "تخلل",
       "gloss_ja": null,
@@ -62812,7 +62812,7 @@
     },
     {
       "card_id": "lex:حَطَّم_1",
-      "surface_diac": "حَطَّم",
+      "surface_diac": "حَطَّمَ",
       "surface_bare": "حطم",
       "key": "حطم",
       "gloss_ja": null,
@@ -62826,7 +62826,7 @@
     },
     {
       "card_id": "lex:ٱِشْتَغَل_1",
-      "surface_diac": "ٱِشْتَغَل",
+      "surface_diac": "ٱِشْتَغَلَ",
       "surface_bare": "ٱشتغل",
       "key": "اشتغل",
       "gloss_ja": null,
@@ -62924,7 +62924,7 @@
     },
     {
       "card_id": "lex:أَقْنَع_1",
-      "surface_diac": "أَقْنَع",
+      "surface_diac": "أَقْنَعَ",
       "surface_bare": "أقنع",
       "key": "اقنع",
       "gloss_ja": null,
