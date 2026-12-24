@@ -88,7 +88,7 @@ darasa.jp は文字の読み方から上級文法までを扱う学習サイト�
 {
   "version": "f41b572b3ad0c648516f13084ead18df",  // 入力のハッシュ
   "order": "vocab-first-then-frequency",
-  "sources": { "calima": "calima-msa-r13", "generator": "2" },
+  "sources": { "calima": "calima-msa-r13", "generator": "3" },
   "cards": [
     {
       "card_id":      "lex:مَكْتَبَة_1",   // ← 学習履歴の永続的な結合キー
