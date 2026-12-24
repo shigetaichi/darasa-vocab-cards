@@ -32,6 +32,8 @@
   カードごとに難易度・記憶の安定度・想起確率を推定して次回の日付を決めます
 - **語根が一緒に出ます。** `مَكْتَبَة`（図書館）のカードには `ك.ت.ب` と、
   その語根を共有する既習語が添えられます
+- **新しい語は話題ごとにまとまって入ります。** 教材の語のあと、頻度順の語は
+  「暮らしと街」「報道」のような十数〜30語の束ごとに入ります（→ [`units.tsv`](#unitstsv)）
 - **母音記号は必要なときだけ付きます。** 無母音で他の語と区別できない語
   （`مَكْتَب` と `مُكْتِب` はどちらも `مكتب`）は、自動的に母音付きで出題されます
 - **学習記録はブラウザに残ります。** サーバーにもアカウントにも送られません。
@@ -69,9 +71,10 @@ darasa.jp は文字の読み方から上級文法までを扱う学習サイト�
 | `surface-overrides.tsv` | 見出しの差し替え。生成の入力（→ [下記](#surface-overridestsv)） |
 | `include.tsv` | 手で拾う／前に出すレンマ。生成の入力（→ [下記](#includetsv-と-excludetsv)） |
 | `exclude.tsv` | 頻度補充から外すレンマ。生成の入力（→ [下記](#includetsv-と-excludetsv)） |
+| `units.tsv` | 頻度語の束。生成の入力（→ [下記](#unitstsv)） |
 | `manual-cards.tsv` | calima に無い語（固有名詞など）。生成の入力 |
 
-`overrides.tsv` `surface-overrides.tsv` `include.tsv` `exclude.tsv` `manual-cards.tsv` は**人が書く**入力です。
+`overrides.tsv` `surface-overrides.tsv` `include.tsv` `exclude.tsv` `units.tsv` `manual-cards.tsv` は**人が書く**入力です。
 それ以外は自動生成なので、**手で編集しないでください。**
 （`manual-cards.tsv` は現在**空**です。列の意味は各ファイルの先頭に書いてあります。）
 `vocab-source.tsv` は行の順序そのものが識別子の一部なので、
@@ -85,7 +88,7 @@ darasa.jp は文字の読み方から上級文法までを扱う学習サイト�
 {
   "version": "f41b572b3ad0c648516f13084ead18df",  // 入力のハッシュ
   "order": "vocab-first-then-frequency",
-  "sources": { "calima": "calima-msa-r13", "generator": "1" },
+  "sources": { "calima": "calima-msa-r13", "generator": "2" },
   "cards": [
     {
       "card_id":      "lex:مَكْتَبَة_1",   // ← 学習履歴の永続的な結合キー
@@ -98,7 +101,8 @@ darasa.jp は文字の読み方から上級文法までを扱う学習サイト�
       "root_id":      "ك.ت.ب",           // null がおよそ4割。正常である
       "source":       "vocab",           // "vocab"（教材）| "include"（手で前に出した語）| "frequency"（頻度順）
       "vocab_path":   "topics/07-colors",// 教材のどのページ由来か。null がある
-      "theme":        "colors"           // 同上
+      "theme":        "colors",          // 同じ種類の語のまとまり。null がある（→ 下記）
+      "unit":         null               // 頻度語の束の名前（"報道" など）。束の外は null
     }
   ]
 }
@@ -120,6 +124,11 @@ darasa.jp は文字の読み方から上級文法までを扱う学習サイト�
   頻度の情報は**カードの並び順**が担っています
   （`order: "vocab-first-then-frequency"`）
 - **`gloss_ja` が `null` のカードがあります。** 未確認の機械翻訳は載せていません
+- **`theme` は「同じ種類の語」の印です。** 色・身体・国籍・数のように、まとめて覚えると
+  取り違えやすい語に付いています。サイトは同じ `theme` の新しいカードを1日に数枚までしか
+  出しません。場面のページ（空港・病院…）の語は話題でまとまった組なので `null` です
+- **`unit` は表示と並び順のためだけにあります。** 頻度順の語は束ごとに並んでいて、
+  束の中は頻度順です。`unit` を出題の間隔に使わないでください
 
 ---
 
@@ -186,6 +195,31 @@ lemma_id \t 理由
 
 ⚠️ `exclude.tsv` は `card_id` を減らす操作です。外したカードの学習記録は消えず、
 サイトが保持して集計から外します。適用結果は `REPORT.md` の「1.1」に出ます。
+
+---
+
+## `units.tsv`
+
+頻度順の語を、話題ごとの**束**にまとめる表です。**生成器の入力です。**
+
+```
+束の名前 \t lemma_id \t 同じ種類の語の印（任意）
+```
+
+頻度順のまま入れると、関係のない語が次々に出てきて覚えにくくなります。
+そこで訳語の付いた頻度語を「暮らしと街」「報道」「経済とお金」のような束に分け、
+束ごとに入れます。
+
+- 束は**表に最初に出てきた順**に入ります。束の中は頻度順です
+- 束に入れられるのは頻度補充の語だけです。教材の語を書くと生成器が止まります
+- **訳語の付いた頻度語は、どれかの束に入っていないと検査が落ちます。**
+  訳語を確認済みにしたら、ここにも行を足してください
+- 3列目は、国籍・数・序数・方角・通貨のような**同じ種類の語**に付ける印です。
+  束は話題でまとめますが、話題の中に同じ種類の語が固まることがあります。
+  印を付けると `theme` になり、サイトはその語を1日に数枚ずつ入れます
+- 束を並べ替えても `card_id` は変わりません。変わるのは入る順番だけです
+
+束の一覧と中身は `REPORT.md` の「1.2」に出ます。現在の束は機械で下書きしたものです。
 
 ---
 
@@ -265,6 +299,7 @@ GPLv3 や CC BY-SA との混在はできません。
 **Arabic (MSA) vocabulary flashcards for Japanese speakers**, used by the spaced
 repetition feature at [darasa.jp/vocab](https://darasa.jp/vocab).
 4,495 cards keyed by lemma, with root and part-of-speech, plus a root index of 912 roots.
+Frequency-ordered cards are grouped into topical bundles (`unit`, defined in `units.tsv`).
 
 **License: GPL v2.** This dataset is derived from the **calima-msa-r13**
 morphological database by CAMeL Lab (NYU Abu Dhabi), which is distributed under
