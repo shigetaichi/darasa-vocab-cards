@@ -1,9 +1,9 @@
 {
-  "version": "609a0a2ad156f1e6a7222dfd9dfe44d1",
+  "version": "9f373adb628819b7644243e0fb2a07e9",
   "order": "vocab-first-then-frequency",
   "sources": {
     "calima": "calima-msa-r13",
-    "generator": "2"
+    "generator": "3"
   },
   "cards": [
     {
