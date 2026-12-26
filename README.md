@@ -32,6 +32,8 @@
   カードごとに難易度・記憶の安定度・想起確率を推定して次回の日付を決めます
 - **語根が一緒に出ます。** `مَكْتَبَة`（図書館）のカードには `ك.ت.ب` と、
   その語根を共有する既習語が添えられます
+- **型も出ます。** 答えの面に `مَكْتَبَة` の型 `مَ1ْ2َ3َة`（数字が語根の何番目の子音か）が出て、
+  その型を扱っている文法の課があればそこへつながります
 - **新しい語は話題ごとにまとまって入ります。** 教材の語のあと、頻度順の語は
   「暮らしと街」「報道」のような十数〜30語の束ごとに入ります（→ [`units.tsv`](#unitstsv)）
 - **母音記号は必要なときだけ付きます。** 無母音で他の語と区別できない語
@@ -65,7 +67,7 @@ darasa.jp は文字の読み方から上級文法までを扱う学習サイト�
 |---|---|
 | `cards.json` | カード本体。1レンマ＝1枚 |
 | `roots.json` | 語根ごとの所属カード（補助表示用） |
-| `REPORT.md` | 生成レポート（枚数・表記の衝突・語根の充足率） |
+| `REPORT.md` | 生成レポート（枚数・表記の衝突・語根と型の充足率） |
 | `vocab-source.tsv` | 教材に出てくる語の見出しと訳。生成の入力 |
 | `overrides.tsv` | 同音語の割り当て。生成の入力（→ [下記](#overridestsv)） |
 | `surface-overrides.tsv` | 見出しの差し替え。生成の入力（→ [下記](#surface-overridestsv)） |
@@ -88,7 +90,7 @@ darasa.jp は文字の読み方から上級文法までを扱う学習サイト�
 {
   "version": "f41b572b3ad0c648516f13084ead18df",  // 入力のハッシュ
   "order": "vocab-first-then-frequency",
-  "sources": { "calima": "calima-msa-r13", "generator": "3" },
+  "sources": { "calima": "calima-msa-r13", "generator": "4" },
   "cards": [
     {
       "card_id":      "lex:مَكْتَبَة_1",   // ← 学習履歴の永続的な結合キー
@@ -99,6 +101,7 @@ darasa.jp は文字の読み方から上級文法までを扱う学習サイト�
       "note":         null,              // "複数形: آذَان" など
       "pos":          "noun",
       "root_id":      "ك.ت.ب",           // null がおよそ4割。正常である
+      "pattern":      "مَ1ْ2َ3َة",        // 見出しの型。数字が語根の何番目の子音か。null がある（→ 下記）
       "source":       "vocab",           // "vocab"（教材）| "include"（手で前に出した語）| "frequency"（頻度順）
       "vocab_path":   "topics/07-colors",// 教材のどのページ由来か。null がある
       "theme":        "colors",          // 同じ種類の語のまとまり。null がある（→ 下記）
@@ -129,6 +132,12 @@ darasa.jp は文字の読み方から上級文法までを扱う学習サイト�
   出しません。場面のページ（空港・病院…）の語は話題でまとまった組なので `null` です
 - **`unit` は表示と並び順のためだけにあります。** 頻度順の語は束ごとに並んでいて、
   束の中は頻度順です。`unit` を出題の間隔に使わないでください
+- **`pattern` は見出しの型です。** calima の型を書き換えずに載せています。
+  数字の位置に語根の子音が入り（`مَ1ْ2َ3َة` に `ك.ت.ب` で `مَكْتَبَة`）、
+  弱い子音（و ي ا ى とハムザ）は数字でなく文字で書かれます（`قالَ` は `1ا3َ`）。
+  `null` は約7%です。見出しと食い違う型・語根の位置を取り違えた型は載せず、
+  名詞・動詞・形容詞以外と `vocab:` のカードも `null` にしています（内訳は `REPORT.md` §3.1）。
+  型も表示のためだけにあり、出題の間隔に使わないでください
 
 ---
 
@@ -298,7 +307,7 @@ GPLv3 や CC BY-SA との混在はできません。
 
 **Arabic (MSA) vocabulary flashcards for Japanese speakers**, used by the spaced
 repetition feature at [darasa.jp/vocab](https://darasa.jp/vocab).
-4,495 cards keyed by lemma, with root and part-of-speech, plus a root index of 912 roots.
+4,495 cards keyed by lemma, with root, morphological pattern and part-of-speech, plus a root index of 912 roots.
 Frequency-ordered cards are grouped into topical bundles (`unit`, defined in `units.tsv`).
 
 **License: GPL v2.** This dataset is derived from the **calima-msa-r13**
