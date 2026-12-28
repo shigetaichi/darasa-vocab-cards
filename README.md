@@ -9,13 +9,13 @@
 
 | | |
 |---|---:|
-| カード | **4,494 枚** |
+| カード | **4,487 枚** |
 | ├ 教材に出てくる語 | 371 |
 | ├ 手で前に出した語 | 16 |
-| └ 頻度順で補った語 | 4,107 |
+| └ 頻度順で補った語 | 4,100 |
 | 語根の索引 | 912 語根 |
-| 語根が引けるカード | 2,735（60.9%） |
-| 日本語訳が付いているカード | **1,217**（→ [訳語の整備状況](#訳語の整備状況)） |
+| 語根が引けるカード | 2,733（60.9%） |
+| 日本語訳が付いているカード | **1,319**（→ [訳語の整備状況](#訳語の整備状況)） |
 
 ---
 
@@ -45,7 +45,7 @@ darasa.jp は文字の読み方から上級文法までを扱う学習サイト�
 
 ### 訳語の整備状況
 
-**現在、日本語訳が付いているのは 4,494 枚中 1,217 枚です。**
+**現在、日本語訳が付いているのは 4,487 枚中 1,319 枚です。**
 
 残りのカードは `gloss_ja` が `null` で、**出題されません。**
 機械翻訳による下訳は
@@ -111,7 +111,7 @@ darasa.jp は文字の読み方から上級文法までを扱う学習サイト�
 }
 ```
 
-品詞の内訳は名詞 2,867 / 動詞 789 / 形容詞 745 / 固有名詞 14 / 前置詞 12 ほか。
+品詞の内訳は名詞 2,862 / 動詞 788 / 形容詞 744 / 固有名詞 14 / 前置詞 12 ほか。
 `card_id` が `vocab:` で始まる 35 枚は、calima にレンマが無かった語（複合表現など）です。
 
 ### 知っておくべきこと
@@ -307,7 +307,7 @@ GPLv3 や CC BY-SA との混在はできません。
 
 **Arabic (MSA) vocabulary flashcards for Japanese speakers**, used by the spaced
 repetition feature at [darasa.jp/vocab](https://darasa.jp/vocab).
-4,494 cards keyed by lemma, with root, morphological pattern and part-of-speech, plus a root index of 912 roots.
+4,487 cards keyed by lemma, with root, morphological pattern and part-of-speech, plus a root index of 912 roots.
 Frequency-ordered cards are grouped into topical bundles (`unit`, defined in `units.tsv`).
 
 **License: GPL v2.** This dataset is derived from the **calima-msa-r13**
@@ -325,6 +325,6 @@ The "corresponding source" required by GPL v2 is the generator,
 [darasa-vocab-builder](https://github.com/shigetaichi/darasa-vocab-builder) (MIT);
 reproduction steps are in its README. Japanese glosses come from
 [darasa-gloss-ja](https://github.com/shigetaichi/darasa-gloss-ja) and are currently
-present on 1,217 of 4,494 cards — machine-translated drafts exist for the rest but are
+present on 1,319 of 4,487 cards — machine-translated drafts exist for the rest but are
 withheld until reviewed by a human, because spaced repetition entrenches wrong
 translations just as efficiently as right ones.
