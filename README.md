@@ -9,13 +9,13 @@
 
 | | |
 |---|---:|
-| カード | **4,487 枚** |
+| カード | **4,329 枚** |
 | ├ 教材に出てくる語 | 371 |
-| ├ 手で前に出した語 | 16 |
-| └ 頻度順で補った語 | 4,100 |
-| 語根の索引 | 912 語根 |
-| 語根が引けるカード | 2,733（60.9%） |
-| 日本語訳が付いているカード | **1,319**（→ [訳語の整備状況](#訳語の整備状況)） |
+| ├ 手で前に出した語 | 27 |
+| └ 頻度順で補った語 | 3,931 |
+| 語根の索引 | 888 語根 |
+| 語根が引けるカード | 2,658（61.4%） |
+| 日本語訳が付いているカード | **4,329**（→ [訳語の整備状況](#訳語の整備状況)） |
 
 ---
 
@@ -45,18 +45,18 @@ darasa.jp は文字の読み方から上級文法までを扱う学習サイト�
 
 ### 訳語の整備状況
 
-**現在、日本語訳が付いているのは 4,487 枚中 1,319 枚です。**
+**現在、4,329 枚のカードすべてに日本語訳が付いています。**
 
-残りのカードは `gloss_ja` が `null` で、**出題されません。**
 機械翻訳による下訳は
-[darasa-gloss-ja](https://github.com/shigetaichi/darasa-gloss-ja) にありますが、
-**人が確認したものだけをカードに載せる**方針です。
+[darasa-gloss-ja](https://github.com/shigetaichi/darasa-gloss-ja) に置き、
+**人が確認したものだけをカードに載せる**方針です。確認前の語は `gloss_ja` が `null` になり、
+**出題されません。**
 
 間隔反復は、誤った訳語も正しい訳語と同じ効率で定着させます。学習者はその語を
 初めて見るので誤りに気づけません。一度覚えた誤りを直すのは新しく覚えるより
 難しい — これが確認を挟んでいる理由です。
 
-確認が進むにつれてカードは増えます。訳語の追加・修正は
+訳語の追加・修正は
 [darasa-gloss-ja](https://github.com/shigetaichi/darasa-gloss-ja) へどうぞ。
 
 ---
@@ -111,7 +111,7 @@ darasa.jp は文字の読み方から上級文法までを扱う学習サイト�
 }
 ```
 
-品詞の内訳は名詞 2,862 / 動詞 788 / 形容詞 744 / 固有名詞 14 / 前置詞 12 ほか。
+品詞の内訳は名詞 2,781 / 動詞 721 / 形容詞 731 / 固有名詞 14 / 前置詞 13 ほか。
 `card_id` が `vocab:` で始まる 35 枚は、calima にレンマが無かった語（複合表現など）です。
 
 ### 知っておくべきこと
@@ -126,7 +126,7 @@ darasa.jp は文字の読み方から上級文法までを扱う学習サイト�
 - **`freq` / `freq_rank` はありません。** 意図的です（→ [ライセンス](#ライセンス--gpl-v2)）。
   頻度の情報は**カードの並び順**が担っています
   （`order: "vocab-first-then-frequency"`）
-- **`gloss_ja` が `null` のカードがあります。** 未確認の機械翻訳は載せていません
+- **`gloss_ja` は `null` になり得ます。** 未確認の機械翻訳は載せず、`null` にします（いまは 0 枚）
 - **`theme` は「同じ種類の語」の印です。** 色・身体・国籍・数のように、まとめて覚えると
   取り違えやすい語に付いています。サイトは同じ `theme` の新しいカードを1日に数枚までしか
   出しません。場面のページ（空港・病院…）の語は話題でまとまった組なので `null` です
@@ -307,7 +307,7 @@ GPLv3 や CC BY-SA との混在はできません。
 
 **Arabic (MSA) vocabulary flashcards for Japanese speakers**, used by the spaced
 repetition feature at [darasa.jp/vocab](https://darasa.jp/vocab).
-4,487 cards keyed by lemma, with root, morphological pattern and part-of-speech, plus a root index of 912 roots.
+4,329 cards keyed by lemma, with root, morphological pattern and part-of-speech, plus a root index of 888 roots.
 Frequency-ordered cards are grouped into topical bundles (`unit`, defined in `units.tsv`).
 
 **License: GPL v2.** This dataset is derived from the **calima-msa-r13**
@@ -325,6 +325,6 @@ The "corresponding source" required by GPL v2 is the generator,
 [darasa-vocab-builder](https://github.com/shigetaichi/darasa-vocab-builder) (MIT);
 reproduction steps are in its README. Japanese glosses come from
 [darasa-gloss-ja](https://github.com/shigetaichi/darasa-gloss-ja) and are currently
-present on 1,319 of 4,487 cards — machine-translated drafts exist for the rest but are
-withheld until reviewed by a human, because spaced repetition entrenches wrong
+present on all 4,329 cards. Machine-translated drafts are
+withheld (`gloss_ja: null`) until reviewed by a human, because spaced repetition entrenches wrong
 translations just as efficiently as right ones.
